@@ -47,7 +47,8 @@ export const navigationMenu = {
         // A collapsed menu renders the label's item empty.
         item: "empty:-mb-0.5 not-first:empty:mt-[22px] has-[>[data-slot=label]]:-mb-0.5 not-first:has-[>[data-slot=label]]:mt-[22px]",
         label: "h-8 gap-2 rounded-xl px-3 py-0 text-xs/4 font-medium text-sidebar-foreground/70",
-        link: "h-8 rounded-xl px-3 py-2 font-normal focus-visible:ring-sidebar-ring has-[>.iconify:first-child]:ps-2.5 has-[>[data-slot=linkLeadingChip]:first-child]:ps-2.5 has-[>[data-slot=linkTrailing]:not([aria-expanded])>[data-slot=linkTrailingIcon]:last-child]:pe-2.5",
+        // shadcn/ui trims the start for a first icon, and counts one that only follows the text.
+        link: "h-8 rounded-xl px-3 py-2 font-normal focus-visible:ring-sidebar-ring has-[>.iconify:first-child]:ps-2.5 has-[>[data-slot=linkLabel]:first-child+[data-slot=linkTrailing]:not([aria-expanded])>[data-slot=linkTrailingIcon]:last-child]:ps-2.5 has-[>[data-slot=linkLeadingChip]:first-child]:ps-2.5 has-[>[data-slot=linkTrailing]:not([aria-expanded])>[data-slot=linkTrailingIcon]:last-child]:pe-2.5",
         // shadcn/ui's menu action: a button in the trailing slot, or the toggle Nuxt UI puts there
         // when an item has both a link and children.
         linkTrailing:
