@@ -1,0 +1,93 @@
+{
+  "slug": "login-02",
+  "examples": {
+    "compared": [
+      "login-02"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 28,
+      "matchingStates": 0,
+      "checks": 12908,
+      "matchingChecks": 9336,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 28,
+      "matchingStates": 0,
+      "checks": 12908,
+      "matchingChecks": 10896,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 28,
+      "matchingStates": 28,
+      "checks": 12908,
+      "matchingChecks": 12908,
+      "examplesAtParity": [
+        "login-02"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [
+    "Nuxt UI resets the browser's outline offset of every link. The theme CSS restores it for plain links, which are not a component."
+  ],
+  "pixelsOnly": [
+    "shadcn/ui draws one line behind the text and hides its middle with a padded background. Nuxt UI draws a line on each side of the text, with a margin between them."
+  ],
+  "remaining": []
+}
