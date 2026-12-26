@@ -70,6 +70,7 @@ export async function captureApp(
         reducedMotion: "reduce",
       });
       await replaceRemoteImages(context);
+      if (spec.today) await setToday(context, spec.today);
       const queue = [...examples];
       const drainQueue = async () => {
         const page = await context.newPage();
@@ -171,6 +172,20 @@ async function sweepPart(
     await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
     await settle(page);
   }
+}
+
+/** Moves the clock, which keeps running: Vue drops an event that is not newer than its listener. */
+function setToday(context: BrowserContext, date: string) {
+  return context.addInitScript((noon) => {
+    const RealDate = Date;
+    const offset = new RealDate(noon).getTime() - RealDate.now();
+    const now = () => RealDate.now() + offset;
+    globalThis.Date = new Proxy(RealDate, {
+      construct: (target, args) =>
+        args.length > 0 ? Reflect.construct(target, args) : new target(now()),
+      get: (target, key) => (key === "now" ? now : Reflect.get(target, key)),
+    });
+  }, `${date}T12:00:00`);
 }
 
 /** The docs examples show photos from other sites, which a measurement must not depend on. */
