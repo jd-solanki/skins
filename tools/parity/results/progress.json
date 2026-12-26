@@ -1,0 +1,127 @@
+{
+  "slug": "progress",
+  "examples": {
+    "compared": [
+      "Default",
+      "Width",
+      "Empty and Full",
+      "With Value"
+    ],
+    "noCounterpart": {
+      "With Label": "Nuxt UI's Progress has no label. Its status slot takes free content, which the app has to style.",
+      "Indeterminate": "shadcn/ui's bar stays empty while the value is unknown. Nuxt UI animates it.",
+      "Steps": "shadcn/ui's Progress has no named steps.",
+      "Size": "shadcn/ui's Progress has one size, Nuxt UI's md.",
+      "Vertical": "shadcn/ui's Progress is horizontal only."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 8,
+      "matchingStates": 0,
+      "checks": 406,
+      "matchingChecks": 334,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "count",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textWidth",
+        "textX",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 8,
+      "matchingStates": 0,
+      "checks": 406,
+      "matchingChecks": 370,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "count",
+        "fontFamily",
+        "pixels",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 8,
+      "matchingStates": 0,
+      "checks": 406,
+      "matchingChecks": 392,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "count",
+        "width",
+        "x"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "indicator",
+      "property": "x",
+      "examples": [
+        "Width",
+        "With Value",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 40,
+        "skinned": -339.48
+      },
+      "gap": "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured."
+    },
+    {
+      "part": "indicator",
+      "property": "width",
+      "examples": [
+        "Width",
+        "With Value",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 186.91,
+        "skinned": 566.39
+      },
+      "gap": "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured."
+    },
+    {
+      "part": "indicator",
+      "property": "count",
+      "examples": [
+        "Empty and Full"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 3
+      },
+      "gap": "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured."
+    }
+  ]
+}
