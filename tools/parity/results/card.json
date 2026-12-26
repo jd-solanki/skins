@@ -2,25 +2,24 @@
   "slug": "card",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
+      "Size",
+      "Spacing",
+      "Edge to Edge",
+      "Image",
       "Title Only",
       "Content Only",
       "With Borders",
-      "Edge To Edge",
-      "Image",
-      "Custom Spacing"
+      "Image Without Overlay"
     ],
-    "noCounterpart": {
-      "Small": "Nuxt UI's Card has no size prop.",
-      "With Action": "Nuxt UI's Card has no action slot, and its header slot replaces the title and the description."
-    }
+    "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 14,
+      "states": 24,
       "matchingStates": 0,
-      "checks": 2352,
-      "matchingChecks": 1429,
+      "checks": 7596,
+      "matchingChecks": 4436,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -29,12 +28,15 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
+        "count",
         "fontFamily",
         "fontSize",
         "fontWeight",
         "height",
         "lineHeight",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -50,10 +52,10 @@
       ]
     },
     "config": {
-      "states": 14,
+      "states": 24,
       "matchingStates": 0,
-      "checks": 2352,
-      "matchingChecks": 2029,
+      "checks": 7596,
+      "matchingChecks": 6443,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -62,33 +64,73 @@
         "border-right",
         "border-top",
         "color",
+        "count",
         "fontFamily",
+        "height",
         "pixels",
+        "placeholderColor",
         "textHeight",
         "textWidth",
         "textX",
         "textY",
         "width",
-        "x"
+        "x",
+        "y"
       ]
     },
     "skin": {
-      "states": 14,
-      "matchingStates": 14,
-      "checks": 2352,
-      "matchingChecks": 2352,
+      "states": 24,
+      "matchingStates": 22,
+      "checks": 7596,
+      "matchingChecks": 7592,
       "examplesAtParity": [
-        "Default",
+        "Demo",
+        "Size",
+        "Spacing",
+        "Edge to Edge",
         "Title Only",
         "Content Only",
         "With Borders",
-        "Edge To Edge",
-        "Image",
-        "Custom Spacing"
+        "Image Without Overlay"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "count"
+      ]
     }
   },
   "beyondAppConfig": [],
-  "remaining": []
+  "remaining": [
+    {
+      "part": "header",
+      "property": "count",
+      "examples": [
+        "Image"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Not visible by itself: Card has no place for an image above its header, so the image takes the header slot. That slot replaces the title and description, which move to the body."
+    },
+    {
+      "part": "content",
+      "property": "count",
+      "examples": [
+        "Image"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "Not visible by itself: Card has no place for an image above its header, so the image takes the header slot. That slot replaces the title and description, which move to the body."
+    }
+  ]
 }
