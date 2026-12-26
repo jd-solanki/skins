@@ -1,0 +1,104 @@
+{
+  "slug": "breadcrumb",
+  "examples": {
+    "compared": [
+      "Default",
+      "Custom Separator",
+      "With Icon",
+      "Ellipsis",
+      "Dropdown"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 60,
+      "matchingStates": 0,
+      "checks": 7592,
+      "matchingChecks": 5128,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 60,
+      "matchingStates": 0,
+      "checks": 7592,
+      "matchingChecks": 6559,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 60,
+      "matchingStates": 58,
+      "checks": 7592,
+      "matchingChecks": 7592,
+      "examplesAtParity": [
+        "Default",
+        "Custom Separator",
+        "With Icon",
+        "Ellipsis"
+      ],
+      "differingProperties": [
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press menuTrigger 0",
+        "dark press menuTrigger 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2617
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
+    }
+  ]
+}
