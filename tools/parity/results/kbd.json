@@ -1,0 +1,91 @@
+{
+  "slug": "kbd",
+  "examples": {
+    "compared": [
+      "Default",
+      "Symbols",
+      "Group",
+      "In Button",
+      "In Tooltip"
+    ],
+    "noCounterpart": {
+      "Size": "shadcn/ui's Kbd has one size, Nuxt UI's md.",
+      "Variant": "shadcn/ui's Kbd has one look, Nuxt UI's soft neutral."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 970,
+      "matchingChecks": 488,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 970,
+      "matchingChecks": 736,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 14,
+      "matchingStates": 14,
+      "checks": 970,
+      "matchingChecks": 970,
+      "examplesAtParity": [
+        "Default",
+        "Symbols",
+        "Group",
+        "In Button",
+        "In Tooltip"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
