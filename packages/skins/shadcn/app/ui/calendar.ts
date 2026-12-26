@@ -15,7 +15,9 @@ export const calendar = {
     // `content` is Nuxt UI's popover and `body` its card: the calendar takes on their background.
     root: "group/calendar w-fit bg-background p-3 [--cell-radius:var(--radius-2xl)] in-data-[slot=body]:bg-transparent in-data-[slot=content]:bg-transparent",
     header: "gap-1 *:data-[slot=base]:size-(--cell-size)",
-    heading: "flex items-center justify-center",
+    // An app that puts Selects in the `heading` slot gets shadcn/ui's month and year dropdowns.
+    heading:
+      "flex items-center justify-center gap-1.5 [&_[role=combobox]]:h-auto [&_[role=combobox]]:gap-1 [&_[role=combobox]]:rounded-(--cell-radius) [&_[role=combobox]]:border-0 [&_[role=combobox]]:p-0 [&_[role=combobox]]:font-medium [&_[role=combobox]_.iconify]:size-3.5",
     headingLabel: "p-0 select-none",
     body: "gap-4 space-y-0 pt-4 sm:space-x-0",
     grid: "space-y-0",
@@ -64,7 +66,7 @@ export const calendar = {
         // Days at either end of a week stay rounded, also in the middle of a range.
         cell: "aspect-square rounded-(--cell-radius) select-none has-aria-pressed:not-has-data-selection-start:not-has-data-selection-end:rounded-none has-data-disabled:text-muted-foreground has-data-disabled:opacity-50 has-data-outside-view:text-muted-foreground has-data-unavailable:text-muted-foreground last:*:data-selected:rounded-r-(--cell-radius)! [&:nth-child(1_of_[data-slot=cell])]:*:data-selected:rounded-l-(--cell-radius)! has-data-today:bg-muted has-data-today:has-data-selected:rounded-none has-data-selection-end:isolate has-data-selection-end:z-0 has-data-selection-end:rounded-r-(--cell-radius) has-data-selection-end:bg-muted has-data-selection-end:after:absolute has-data-selection-end:after:inset-y-0 has-data-selection-end:after:left-0 has-data-selection-end:after:w-4 has-data-selection-end:after:bg-muted has-data-selection-start:isolate has-data-selection-start:z-0 has-data-selection-start:rounded-l-(--cell-radius) has-data-selection-start:bg-muted has-data-selection-start:after:absolute has-data-selection-start:after:inset-y-0 has-data-selection-start:after:right-0 has-data-selection-start:after:w-4 has-data-selection-start:after:bg-muted",
         cellTrigger:
-          "isolate z-10 m-0 rounded-(--cell-radius) leading-none font-normal data-today:font-normal",
+          "isolate z-10 m-0 flex-col gap-1 rounded-(--cell-radius) leading-none font-normal data-today:font-normal [&>span]:text-xs [&>span]:opacity-70",
       },
       month: { root: "min-w-[calc(var(--cell-size)*7+--spacing(6))]" },
       year: { root: "min-w-[calc(var(--cell-size)*7+--spacing(6))]" },
