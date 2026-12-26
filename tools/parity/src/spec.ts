@@ -1,0 +1,45 @@
+import type { Slug } from "@skins/catalog";
+import type { Locator, Page } from "playwright";
+
+export type AppName = "reference" | "skinned";
+
+/** A CSS selector per app, for the same visible piece of the component. */
+export type PartSelectors = Record<AppName, string>;
+
+export interface StateContext {
+  app: AppName;
+  page: Page;
+  example: Locator;
+}
+
+/** A state the pointer and keyboard sweep does not reach, such as an open menu. */
+export interface CustomState {
+  name: string;
+  examples: readonly string[];
+  enter: (context: StateContext) => Promise<void>;
+}
+
+/** Matches differences by every field it sets. An unset field matches anything. */
+export interface Gap {
+  examples?: readonly string[];
+  states?: readonly string[];
+  parts?: readonly string[];
+  properties?: readonly string[];
+  /** What the skin cannot change, and why. Shown in the results. */
+  reason: string;
+}
+
+export interface ParitySpec {
+  slug: Slug;
+  parts: Record<string, PartSelectors>;
+  /** Parts to hover, focus and press, one element at a time. */
+  interactive?: readonly string[];
+  states?: readonly CustomState[];
+  gaps?: readonly Gap[];
+  /** What the skin needs beyond the app config for this component, besides the theme tokens. */
+  beyondAppConfig?: readonly string[];
+}
+
+export function defineParity<const Spec extends ParitySpec>(spec: Spec): Spec {
+  return spec;
+}

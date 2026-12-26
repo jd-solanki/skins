@@ -1,0 +1,21 @@
+{
+  "name": "@skins/parity",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "parity": "node src/cli.ts",
+    "test": "vp test run"
+  },
+  "dependencies": {
+    "@skins/catalog": "workspace:*",
+    "playwright": "1.66.1",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

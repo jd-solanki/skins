@@ -1,7 +1,6 @@
 # Component pages
 
-confidence: provisional — the two-app comparison is decided; the page layout and the list of
-examples are not.
+confidence: provisional — the two-app comparison is decided; the list of examples is not.
 
 ## Rules
 
@@ -9,6 +8,9 @@ examples are not.
   in the same order. An example in only one app cannot be compared.
 - When a component or example has no counterpart in the other library, say so on the page.
   Leaving it out silently overstates parity.
+- An example uses the props a Nuxt UI user would reach for: shadcn/ui's `outline` button is
+  `color="neutral" variant="outline"`. The skin adapts to the library, not the other way round.
+- Parity is what the parity tool reports, never a judgement from reading the classes.
 
 ## Reasons
 
@@ -24,4 +26,4 @@ examples are not.
 
 ## Where it lives
 
-`apps/shadcn`, `apps/nuxt-ui`
+`apps/shadcn`, `apps/nuxt-ui`, `packages/catalog`

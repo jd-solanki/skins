@@ -1,0 +1,249 @@
+import { mkdir, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+
+import type { Browser, Locator, Page } from "playwright";
+import { PNG } from "pngjs";
+
+import { compareSnapshots, type Difference } from "./compare.ts";
+import { comparePixels } from "./pixels.ts";
+import type { SkinMode } from "./servers.ts";
+import { type Snapshot, takeSnapshot } from "./snapshot.ts";
+import type { AppName, ParitySpec } from "./spec.ts";
+
+const colorSchemes = ["light", "dark"] as const;
+type ColorScheme = (typeof colorSchemes)[number];
+
+interface Capture {
+  example: string;
+  state: string;
+  snapshot: Snapshot;
+  screenshot: Buffer;
+}
+
+export interface ExampleList {
+  compared: string[];
+  noCounterpart: Record<string, string>;
+}
+
+const screenshotRoot = fileURLToPath(new URL("../.parity/", import.meta.url));
+
+export async function listExamples(browser: Browser, url: string, slug: string) {
+  const page = await browser.newPage();
+  await openPage(page, `${url}/components/${slug}`);
+  const examples = await page.locator("[data-example]").evaluateAll((elements) =>
+    elements.map((element) => ({
+      name: element.getAttribute("data-example")!,
+      reason: element.getAttribute("data-no-counterpart"),
+    })),
+  );
+  await page.close();
+  return {
+    compared: examples.filter(({ reason }) => reason === null).map(({ name }) => name),
+    noCounterpart: Object.fromEntries(
+      examples.flatMap(({ name, reason }) => (reason === null ? [] : [[name, reason]])),
+    ),
+  } satisfies ExampleList;
+}
+
+const PAGES_PER_SCHEME = 4;
+
+/** Captures every example of a component page in every state, light and dark. */
+export async function captureApp(
+  browser: Browser,
+  url: string,
+  app: AppName,
+  spec: ParitySpec,
+  examples: readonly string[],
+): Promise<Capture[]> {
+  const captures = await Promise.all(
+    colorSchemes.map(async (scheme) => {
+      const context = await browser.newContext({
+        viewport: { width: 1024, height: 768 },
+        colorScheme: scheme,
+        reducedMotion: "reduce",
+      });
+      const queue = [...examples];
+      const drainQueue = async () => {
+        const page = await context.newPage();
+        const pageCaptures: Capture[] = [];
+        for (let example = queue.shift(); example !== undefined; example = queue.shift()) {
+          pageCaptures.push(...(await captureExample(page, url, app, spec, example, scheme)));
+        }
+        return pageCaptures;
+      };
+      const perPage = await Promise.all(Array.from({ length: PAGES_PER_SCHEME }, drainQueue));
+      await context.close();
+      return perPage.flat();
+    }),
+  );
+  return captures.flat();
+}
+
+async function captureExample(
+  page: Page,
+  url: string,
+  app: AppName,
+  spec: ParitySpec,
+  name: string,
+  scheme: ColorScheme,
+): Promise<Capture[]> {
+  const captures: Capture[] = [];
+  const open = async () => {
+    const query = new URLSearchParams({ example: name });
+    await openPage(page, `${url}/components/${spec.slug}?${query}`);
+    return page.locator("[data-example]");
+  };
+  const capture = async (state: string) => {
+    captures.push({
+      example: name,
+      state: `${scheme} ${state}`,
+      snapshot: await takeSnapshot(page, app, spec.parts),
+      screenshot: await page.screenshot({ animations: "disabled" }),
+    });
+  };
+
+  const example = await open();
+  await capture("rest");
+  for (const part of spec.interactive ?? []) {
+    await sweepPart(page, example.locator(spec.parts[part]![app]), part, capture);
+  }
+  for (const state of spec.states ?? []) {
+    if (!state.examples.includes(name)) continue;
+    const freshExample = await open();
+    try {
+      await state.enter({ app, page, example: freshExample });
+    } catch (cause) {
+      throw new Error(`${app}: could not enter "${state.name}" in "${name}"`, { cause });
+    }
+    await settle(page);
+    await capture(state.name);
+  }
+  return captures;
+}
+
+async function sweepPart(
+  page: Page,
+  elements: Locator,
+  part: string,
+  capture: (state: string) => Promise<void>,
+) {
+  for (const [index, element] of (await elements.all()).entries()) {
+    const box = await element.boundingBox();
+    if (!box) continue;
+    const label = `${part} ${index}`;
+
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await settle(page);
+    await capture(`hover ${label}`);
+    await page.mouse.down();
+    await settle(page);
+    await capture(`press ${label}`);
+    // Released elsewhere, so the press never becomes a click.
+    await page.mouse.move(0, 0);
+    await page.mouse.up();
+
+    // A key press first makes the browser treat the focus as keyboard focus.
+    await page.keyboard.press("Shift");
+    const focused = await element.evaluate((node: HTMLElement) => {
+      node.focus();
+      return document.activeElement === node;
+    });
+    if (focused) {
+      await settle(page);
+      await capture(`focus ${label}`);
+    }
+    await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+    await settle(page);
+  }
+}
+
+async function openPage(page: Page, url: string) {
+  await page.goto(url);
+  await page.waitForSelector("[data-example]");
+  await page.waitForFunction(isHydrated);
+  await page.addStyleTag({
+    content:
+      "*, *::before, *::after { transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }",
+  });
+  await page.evaluate(() => document.fonts.ready);
+  await page.mouse.move(0, 0);
+  await settle(page);
+}
+
+/** The skinned app arrives rendered, before its components can react. */
+function isHydrated() {
+  const nuxt = (window as { useNuxtApp?: () => { isHydrating?: boolean } }).useNuxtApp;
+  const isNuxtPage = document.getElementById("__nuxt") !== null;
+  return !isNuxtPage || nuxt?.().isHydrating === false;
+}
+
+function settle(page: Page) {
+  return page.evaluate(
+    () =>
+      new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      ),
+  );
+}
+
+export async function compareCaptures(
+  spec: ParitySpec,
+  mode: SkinMode,
+  reference: Capture[],
+  skinned: Capture[],
+): Promise<{ checks: number; differences: Difference[] }> {
+  let checks = 0;
+  const key = ({ example, state }: Capture) => `${example} | ${state}`;
+  const skinnedByKey = new Map(skinned.map((capture) => [key(capture), capture]));
+  const referenceKeys = new Set(reference.map(key));
+
+  const missingInReference = skinned
+    .filter((capture) => !referenceKeys.has(key(capture)))
+    .map((capture) => missingState(capture, "missing", "present"));
+
+  const compared = await Promise.all(
+    reference.map(async (capture) => {
+      const counterpart = skinnedByKey.get(key(capture));
+      if (!counterpart) return [missingState(capture, "present", "missing")];
+
+      const { example, state } = capture;
+      const looks = compareSnapshots(capture.snapshot, counterpart.snapshot);
+      checks += looks.checks;
+      const pixels = await compareScreenshots(spec.slug, mode, capture, counterpart);
+      return [...looks.differences, ...pixels].map((difference) => ({
+        example,
+        state,
+        ...difference,
+      }));
+    }),
+  );
+  return { checks, differences: [...missingInReference, ...compared.flat()] };
+}
+
+function missingState({ example, state }: Capture, reference: string, skinned: string) {
+  return { example, state, part: "example", property: "state", reference, skinned };
+}
+
+async function compareScreenshots(
+  slug: string,
+  mode: SkinMode,
+  reference: Capture,
+  skinned: Capture,
+) {
+  if (reference.screenshot.equals(skinned.screenshot)) return [];
+  const { count, diff } = comparePixels(
+    PNG.sync.read(reference.screenshot),
+    PNG.sync.read(skinned.screenshot),
+  );
+  if (count === 0) return [];
+
+  const folder = `${screenshotRoot}${slug}/${mode}/`;
+  const file = `${reference.example} ${reference.state}`.replaceAll(/[^a-zA-Z0-9]+/g, "-");
+  await mkdir(folder, { recursive: true });
+  await Promise.all([
+    writeFile(`${folder}${file}.reference.png`, reference.screenshot),
+    writeFile(`${folder}${file}.skinned.png`, skinned.screenshot),
+    writeFile(`${folder}${file}.diff.png`, PNG.sync.write(diff)),
+  ]);
+  return [{ part: "screenshot", property: "pixels", reference: 0, skinned: count }];
+}

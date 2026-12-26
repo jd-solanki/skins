@@ -1,0 +1,32 @@
+{
+  "name": "@jd-solanki/skins",
+  "version": "0.0.0",
+  "description": "Skins that give Nuxt UI the look of another design system",
+  "files": [
+    "shadcn"
+  ],
+  "type": "module",
+  "exports": {
+    "./shadcn": "./shadcn/nuxt.config.ts",
+    "./shadcn/theme.css": "./shadcn/theme.css"
+  },
+  "scripts": {
+    "prepare": "nuxt prepare shadcn",
+    "test": "vp test run"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "catalog:"
+  },
+  "devDependencies": {
+    "@nuxt/ui": "catalog:",
+    "nuxt": "catalog:",
+    "tailwindcss": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "peerDependencies": {
+    "@nuxt/ui": "^4.13.0",
+    "nuxt": "^4.0.0"
+  }
+}

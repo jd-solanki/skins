@@ -6,10 +6,19 @@ packages:
 catalogMode: prefer
 
 catalog:
+  "@fontsource-variable/inter": ^6.0.0
+  "@nuxt/ui": 4.13.3
+  "@tailwindcss/vite": ^4.3.5
   "@types/node": ^24
+  nuxt: ^4.7.1
+  tailwindcss: ^4.3.5
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@1.0.0
   vite-plus: 1.0.0
+catalogs:
+  # vue-tsc loads the compiler API that TypeScript 7 no longer ships.
+  vue:
+    typescript: ^6.0.2
 overrides:
   vite@*: "catalog:"
 peerDependencyRules:
@@ -17,3 +26,9 @@ peerDependencyRules:
     - vite
   allowedVersions:
     vite: "*"
+allowBuilds:
+  esbuild: true
+  vue-demi: true
+minimumReleaseAgeExclude:
+  - "@vue/language-core@3.4.5"
+  - vue-tsc@3.4.5

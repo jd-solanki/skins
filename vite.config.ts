@@ -6,10 +6,18 @@ export default defineConfig({
   },
   fmt: {
     // The skills CLI hashes every installed skill, so formatting one marks it as edited.
-    ignorePatterns: ["skills/**", ".agents/**", ".claude/**", "skills-lock.json"],
+    // The shadcn CLI owns the reference app's components, and the parity tool its results.
+    ignorePatterns: [
+      "skills/**",
+      ".agents/**",
+      ".claude/**",
+      "skills-lock.json",
+      "apps/shadcn/src/components/ui/**",
+      "tools/parity/results/**",
+    ],
   },
   lint: {
-    ignorePatterns: [".agents/**", ".claude/**"],
+    ignorePatterns: [".agents/**", ".claude/**", "apps/shadcn/src/components/ui/**"],
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
     options: { typeAware: true, typeCheck: true },

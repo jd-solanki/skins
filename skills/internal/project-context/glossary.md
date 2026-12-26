@@ -29,6 +29,11 @@ An example that looks the same in the reference app and the skinned app, in ever
 interaction state and in light and dark mode.
 _Avoid_: Pixel perfect, sync
 
+**Theme CSS**:
+The part of a skin that is not app config: the reference design system's tokens, and the rules
+that point Nuxt UI's own tokens at them.
+_Avoid_: Global styles
+
 **Gap**:
-A visual difference that `defineAppConfig.ui` cannot close.
+A visual difference that the skin leaves open, with the reason nothing in it can close it.
 _Avoid_: Bug, limitation

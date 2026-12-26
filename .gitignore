@@ -31,3 +31,10 @@ dist-ssr
 
 # AI agent worktrees
 .claude/worktrees/
+
+# Nuxt
+.nuxt
+.output
+
+# Parity tool screenshots
+.parity

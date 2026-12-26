@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "vp run -r --parallel dev",
+    "parity": "vp run @skins/parity#parity",
     "ready": "vp check && vp run -r test && vp run -r build",
     "prepare": "vp config"
   },
