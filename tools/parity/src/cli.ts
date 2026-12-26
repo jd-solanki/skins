@@ -4,7 +4,7 @@ import { parseArgs } from "node:util";
 import { type Browser, chromium } from "playwright";
 
 import type { Difference } from "./compare.ts";
-import { captureApp, compareCaptures, listExamples } from "./measure.ts";
+import { captureApp, compareCaptures, findIdleParts, listExamples } from "./measure.ts";
 import { writeReport } from "./report.ts";
 import {
   type ComponentResult,
@@ -81,6 +81,8 @@ async function measureComponent(browser: Browser, spec: ParitySpec): Promise<num
     examples.compared,
   );
 
+  const idleParts = findIdleParts(spec, "reference", referenceCaptures);
+
   const results: Partial<Record<SkinMode, ModeResult>> = {};
   let differences: Difference[] = [];
   for (const [mode, { url }] of skinned) {
@@ -91,10 +93,13 @@ async function measureComponent(browser: Browser, spec: ParitySpec): Promise<num
       );
     }
     const captures = await captureApp(browser, url, "skinned", spec, examples.compared);
+    if (mode === "skin") idleParts.push(...findIdleParts(spec, "skinned", captures));
     const comparison = await compareCaptures(spec, mode, referenceCaptures, captures);
     results[mode] = summarizeMode(examples.compared, referenceCaptures.length, comparison);
     differences = comparison.differences;
   }
+
+  if (idleParts.length > 0) throw new Error(`${spec.slug}\n${idleParts.join("\n")}`);
 
   // The finished skin is measured last, so these are the differences it leaves.
   const remaining = groupDifferences(spec, differences);
