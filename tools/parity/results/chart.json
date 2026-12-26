@@ -1,0 +1,1453 @@
+{
+  "slug": "chart",
+  "examples": {
+    "compared": [
+      "Bar",
+      "No Grid Or Axis",
+      "Y Axis",
+      "Legend",
+      "Legend On Top",
+      "Line",
+      "Stacked Area",
+      "Donut"
+    ],
+    "noCounterpart": {
+      "Radar": "Nuxt UI's Chart has four types: line, area, bar and donut. Radar, radial and horizontal bar charts need a TanStack Charts definition written by hand.",
+      "Tooltip Indicators": "shadcn/ui's tooltip marks a series with a dot, a line or a dashed line. Nuxt UI's tooltip has only the dot."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 36,
+      "matchingStates": 0,
+      "checks": 12458,
+      "matchingChecks": 8150,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "count",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 36,
+      "matchingStates": 0,
+      "checks": 13038,
+      "matchingChecks": 10284,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 36,
+      "matchingStates": 0,
+      "checks": 13038,
+      "matchingChecks": 11264,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "container",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 71.16,
+        "skinned": 76.24
+      },
+      "gap": "The box itself matches. The text inside it is the axis, legend and tooltip text of the gaps below."
+    },
+    {
+      "part": "container",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 241.52,
+        "skinned": 41.28
+      },
+      "gap": "The box itself matches. The text inside it is the axis, legend and tooltip text of the gaps below."
+    },
+    {
+      "part": "container",
+      "property": "textWidth",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 385.87,
+        "skinned": 375.71
+      },
+      "gap": "The box itself matches. The text inside it is the axis, legend and tooltip text of the gaps below."
+    },
+    {
+      "part": "container",
+      "property": "textHeight",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 44.48,
+        "skinned": 247.43
+      },
+      "gap": "The box itself matches. The text inside it is the axis, legend and tooltip text of the gaps below."
+    },
+    {
+      "part": "xTick",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 71.16,
+        "skinned": 76.24
+      },
+      "gap": "A script places the plot. recharts keeps a 5px margin and 30px for the axis, TanStack Charts measures the labels and leaves 4px. Only a hand-written `definition` can set other margins. The colour differs too, which the tool cannot read from SVG text: shadcn/ui asks for muted-foreground, but its selector misses the class names of recharts 3.8, so recharts' own #666 shows. The skin uses the colour shadcn/ui asks for."
+    },
+    {
+      "part": "xTick",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 241.52,
+        "skinned": 273.71
+      },
+      "gap": "A script places the plot. recharts keeps a 5px margin and 30px for the axis, TanStack Charts measures the labels and leaves 4px. Only a hand-written `definition` can set other margins. The colour differs too, which the tool cannot read from SVG text: shadcn/ui asks for muted-foreground, but its selector misses the class names of recharts 3.8, so recharts' own #666 shows. The skin uses the colour shadcn/ui asks for."
+    },
+    {
+      "part": "xTick",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 71.16,
+        "skinned": 76.24
+      },
+      "gap": "A script places the plot. recharts keeps a 5px margin and 30px for the axis, TanStack Charts measures the labels and leaves 4px. Only a hand-written `definition` can set other margins. The colour differs too, which the tool cannot read from SVG text: shadcn/ui asks for muted-foreground, but its selector misses the class names of recharts 3.8, so recharts' own #666 shows. The skin uses the colour shadcn/ui asks for."
+    },
+    {
+      "part": "xTick",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "light focus",
+        "dark rest",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 241.52,
+        "skinned": 273.71
+      },
+      "gap": "A script places the plot. recharts keeps a 5px margin and 30px for the axis, TanStack Charts measures the labels and leaves 4px. Only a hand-written `definition` can set other margins. The colour differs too, which the tool cannot read from SVG text: shadcn/ui asks for muted-foreground, but its selector misses the class names of recharts 3.8, so recharts' own #666 shows. The skin uses the colour shadcn/ui asks for."
+    },
+    {
+      "part": "legend",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 45,
+        "skinned": 203.5
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legend",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 259,
+        "skinned": 41.28
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legend",
+      "property": "width",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 438,
+        "skinned": 124.73
+      },
+      "gap": "The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle."
+    },
+    {
+      "part": "legend",
+      "property": "height",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 28,
+        "skinned": 15
+      },
+      "gap": "The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle."
+    },
+    {
+      "part": "legend",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 213.42,
+        "skinned": 219.53
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legend",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 271,
+        "skinned": 41.28
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legend",
+      "property": "textWidth",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 115.14,
+        "skinned": 108.7
+      },
+      "gap": "The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle."
+    },
+    {
+      "part": "legendLabel",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 199.42,
+        "skinned": 219.53
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendLabel",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 271,
+        "skinned": 41.28
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendLabel",
+      "property": "width",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 60.94,
+        "skinned": 46.94
+      },
+      "gap": "The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle."
+    },
+    {
+      "part": "legendLabel",
+      "property": "height",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 16,
+        "skinned": 15
+      },
+      "gap": "The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle."
+    },
+    {
+      "part": "legendLabel",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 213.42,
+        "skinned": 219.53
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendLabel",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 271,
+        "skinned": 41.28
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 199.42,
+        "skinned": 203.5
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 275,
+        "skinned": 44
+      },
+      "gap": "A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "width",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 8,
+        "skinned": 12
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "height",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 8,
+        "skinned": 12
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "background",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": "[212 212 212 / 212 212 212]",
+        "skinned": "[255 255 255 / 0 0 0]"
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "radius-top-left",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 0
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "radius-top-right",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 0
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "radius-bottom-right",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 0
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "legendSwatch",
+      "property": "radius-bottom-left",
+      "examples": [
+        "Legend",
+        "Legend On Top"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 0
+      },
+      "gap": "Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Legend",
+        "Bar",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 36754
+      },
+      "gap": "A script draws the bars. shadcn/ui's have four round corners, a 4px gap in a group and a grey band behind the hovered group. Nuxt UI's have two round corners, other widths and heights, and no band."
+    },
+    {
+      "part": "tooltip",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 237.5,
+        "skinned": 151
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltip",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 92,
+        "skinned": 83
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltip",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 247.5,
+        "skinned": 161
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltip",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 98,
+        "skinned": 89
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipTitle",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 247.5,
+        "skinned": 161
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipTitle",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 98,
+        "skinned": 89
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipTitle",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 247.5,
+        "skinned": 161
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipTitle",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 98,
+        "skinned": 89
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipRow",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 247.5,
+        "skinned": 161
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipRow",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 120,
+        "skinned": 111
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipRow",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 265.5,
+        "skinned": 179
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipRow",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 118,
+        "skinned": 109
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipIndicator",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 247.5,
+        "skinned": 161
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipIndicator",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 121,
+        "skinned": 112
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipLabel",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 265.5,
+        "skinned": 179
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipLabel",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 120,
+        "skinned": 111
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipLabel",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 265.5,
+        "skinned": 179
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipLabel",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 118,
+        "skinned": 109
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipValue",
+      "property": "x",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 333.81,
+        "skinned": 247.31
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipValue",
+      "property": "y",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 120,
+        "skinned": 111
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipValue",
+      "property": "textX",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 333.81,
+        "skinned": 247.31
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "tooltipValue",
+      "property": "textY",
+      "examples": [
+        "Legend",
+        "Stacked Area",
+        "Bar",
+        "Donut",
+        "No Grid Or Axis",
+        "Legend On Top",
+        "Y Axis",
+        "Line"
+      ],
+      "states": [
+        "light hover",
+        "light focus",
+        "dark hover",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 119,
+        "skinned": 110
+      },
+      "gap": "recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Stacked Area",
+        "Line"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 9389
+      },
+      "gap": "A script draws the curves on a scale with other steps and another height. On hover, shadcn/ui puts a dot on every line and Nuxt UI only on the nearest one."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Bar",
+        "Line"
+      ],
+      "states": [
+        "light focus",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 40153
+      },
+      "gap": "shadcn/ui turns off the outline of a focused chart and shows only the tooltip. The skin keeps Nuxt UI's focus ring, in shadcn/ui's ring colour, so keyboard users can see where they are."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Donut"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 32508
+      },
+      "gap": "A script draws the ring. recharts fills 80% of the box and starts at the right, counterclockwise. Nuxt UI fills the whole box and starts at the top, clockwise, and its `thickness` prop only moves the inner edge."
+    },
+    {
+      "part": "yTick",
+      "property": "x",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 81.42,
+        "skinned": 56.76
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    },
+    {
+      "part": "yTick",
+      "property": "y",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 249.26,
+        "skinned": 260.19
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    },
+    {
+      "part": "yTick",
+      "property": "textX",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 81.42,
+        "skinned": 56.76
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    },
+    {
+      "part": "yTick",
+      "property": "textY",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 249.26,
+        "skinned": 260.19
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    },
+    {
+      "part": "yTick",
+      "property": "width",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 15,
+        "skinned": 20.03
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    },
+    {
+      "part": "yTick",
+      "property": "textWidth",
+      "examples": [
+        "Y Axis"
+      ],
+      "states": [
+        "light rest",
+        "light hover",
+        "dark rest",
+        "dark hover"
+      ],
+      "sample": {
+        "reference": 15,
+        "skinned": 20.03
+      },
+      "gap": "recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps."
+    }
+  ]
+}

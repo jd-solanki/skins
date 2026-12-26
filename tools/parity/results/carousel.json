@@ -1,0 +1,182 @@
+{
+  "slug": "carousel",
+  "examples": {
+    "compared": [
+      "Default",
+      "Start Index",
+      "Sizes",
+      "Spacing",
+      "Vertical",
+      "Uneven Slides"
+    ],
+    "noCounterpart": {
+      "Dots": "shadcn/ui's Carousel has no dots."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 86,
+      "matchingStates": 0,
+      "checks": 35614,
+      "matchingChecks": 26837,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 86,
+      "matchingStates": 0,
+      "checks": 35614,
+      "matchingChecks": 30484,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX"
+      ]
+    },
+    "skin": {
+      "states": 86,
+      "matchingStates": 72,
+      "checks": 35614,
+      "matchingChecks": 35558,
+      "examplesAtParity": [
+        "Default",
+        "Start Index",
+        "Sizes",
+        "Spacing",
+        "Vertical"
+      ],
+      "differingProperties": [
+        "height",
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "slide",
+      "property": "height",
+      "examples": [
+        "Uneven Slides"
+      ],
+      "states": [
+        "light rest",
+        "light hover previous 0",
+        "light press previous 0",
+        "light hover next 0",
+        "light press next 0",
+        "light focus next 0",
+        "light next slide",
+        "dark rest",
+        "dark hover previous 0",
+        "dark press previous 0",
+        "dark hover next 0",
+        "dark press next 0",
+        "dark focus next 0",
+        "dark next slide"
+      ],
+      "sample": {
+        "reference": 134,
+        "skinned": 54
+      },
+      "gap": "shadcn/ui stretches slides to the tallest one. Nuxt UI aligns them to the top, because its `autoHeight` prop measures each slide's own height. The theme gets no variant for that prop, so stretching slides in the skin would break it."
+    },
+    {
+      "part": "slideContent",
+      "property": "height",
+      "examples": [
+        "Uneven Slides"
+      ],
+      "states": [
+        "light rest",
+        "light hover previous 0",
+        "light press previous 0",
+        "light hover next 0",
+        "light press next 0",
+        "light focus next 0",
+        "light next slide",
+        "dark rest",
+        "dark hover previous 0",
+        "dark press previous 0",
+        "dark hover next 0",
+        "dark press next 0",
+        "dark focus next 0",
+        "dark next slide"
+      ],
+      "sample": {
+        "reference": 134,
+        "skinned": 54
+      },
+      "gap": "shadcn/ui stretches slides to the tallest one. Nuxt UI aligns them to the top, because its `autoHeight` prop measures each slide's own height. The theme gets no variant for that prop, so stretching slides in the skin would break it."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Uneven Slides"
+      ],
+      "states": [
+        "light rest",
+        "light hover previous 0",
+        "light press previous 0",
+        "light hover next 0",
+        "light press next 0",
+        "light focus next 0",
+        "light next slide",
+        "dark rest",
+        "dark hover previous 0",
+        "dark press previous 0",
+        "dark hover next 0",
+        "dark press next 0",
+        "dark focus next 0",
+        "dark next slide"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 536
+      },
+      "gap": "The pixels of the gaps above."
+    }
+  ]
+}
