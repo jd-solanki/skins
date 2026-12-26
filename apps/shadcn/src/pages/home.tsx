@@ -1,4 +1,4 @@
-import { catalog, notCompared, shadcnOnly } from "@skins/catalog";
+import { catalog, shadcnOnly } from "@skins/catalog";
 import { Link } from "react-router";
 
 export function HomePage() {
@@ -19,12 +19,6 @@ export function HomePage() {
             </li>
           ))}
         </ul>
-      </section>
-      <section>
-        <h2 className="mb-4 font-medium">In both libraries, not compared yet</h2>
-        <p className="text-sm text-muted-foreground">
-          {notCompared.map(({ shadcn }) => shadcn).join(", ")}
-        </p>
       </section>
       <section>
         <h2 className="mb-4 font-medium">Without a counterpart in Nuxt UI</h2>

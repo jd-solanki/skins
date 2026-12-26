@@ -1,6 +1,6 @@
 import { writeFile } from "node:fs/promises";
 
-import { catalog, findEntry, notCompared, shadcnOnly } from "@skins/catalog";
+import { catalog, findEntry, shadcnOnly } from "@skins/catalog";
 
 import { type ComponentResult, type ModeResult, readResult } from "./results.ts";
 
@@ -23,8 +23,6 @@ export function renderReport(results: readonly ComponentResult[]): string {
     "## Per component",
     ...results.map(renderComponent),
     "## Not compared",
-    "Both libraries have these, but there is no component page for them yet:",
-    notCompared.map(({ shadcn, nuxt }) => `- ${shadcn} (${nuxt.join(", ")})`).join("\n") || "None.",
     "Only shadcn/ui has these:",
     shadcnOnly.map(({ name, reason }) => `- ${name}: ${reason}`).join("\n"),
   ].join("\n\n")}\n`;

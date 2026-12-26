@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { catalog, notCompared, shadcnOnly } from "@skins/catalog";
+import { catalog, shadcnOnly } from "@skins/catalog";
 </script>
 
 <template>
@@ -17,12 +17,6 @@ import { catalog, notCompared, shadcnOnly } from "@skins/catalog";
           <NuxtLink :to="`/components/${slug}`">{{ shadcn }}</NuxtLink>
         </li>
       </ul>
-    </section>
-    <section>
-      <h2 class="mb-4 font-medium">In both libraries, not compared yet</h2>
-      <p class="text-sm text-muted">
-        {{ notCompared.map(({ nuxt }) => nuxt.join(" + ")).join(", ") }}
-      </p>
     </section>
     <section>
       <h2 class="mb-4 font-medium">Without a counterpart in Nuxt UI</h2>

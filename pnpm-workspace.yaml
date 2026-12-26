@@ -7,10 +7,21 @@ catalogMode: prefer
 
 catalog:
   "@fontsource-variable/inter": ^6.0.0
+  "@internationalized/date": ^3.12.4
   "@nuxt/ui": 4.13.3
+  "@shadcn/react": ^0.3.1
   "@tailwindcss/vite": ^4.3.5
+  "@tanstack/charts": ^1.6.1
   "@types/node": ^24
+  ai: ^7.1.20
+  cmdk: ^1.1.1
+  date-fns: ^4.4.0
+  embla-carousel-react: ^8.6.0
+  input-otp: ^1.5.0
   nuxt: ^4.7.1
+  react-day-picker: ^10.0.3
+  react-resizable-panels: ^4.28.1
+  recharts: 3.8.0
   tailwindcss: ^4.3.5
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@1.0.0
