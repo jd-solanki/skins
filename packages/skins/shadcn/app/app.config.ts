@@ -52,6 +52,7 @@ import { toaster } from "./ui/toaster";
 import { toggle } from "./ui/toggle";
 import { toggleGroup } from "./ui/toggle-group";
 import { tooltip } from "./ui/tooltip";
+import { tree } from "./ui/tree";
 
 export default defineAppConfig({
   ui: {
@@ -114,5 +115,6 @@ export default defineAppConfig({
     toggle,
     toggleGroup,
     tooltip,
+    tree,
   },
 });

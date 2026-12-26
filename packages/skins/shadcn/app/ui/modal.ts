@@ -11,9 +11,10 @@ export const modal = {
   slots: {
     content:
       "gap-6 divide-y-0 bg-popover p-6 text-sm text-popover-foreground outline-none [&[role=alertdialog]]:@container/alert-dialog [&[role=alertdialog]]:text-base [&[role=alertdialog]]:max-sm:max-w-xs",
-    // Without a title the header only holds the absolute close button, and must not take a gap.
+    // Without a title, or with one for screen readers only, the header holds nothing but the absolute
+    // close button, and must not take a gap.
     header: [
-      "min-h-auto p-0 sm:px-0 has-[>[data-slot=close]:only-child]:contents",
+      "min-h-auto p-0 sm:px-0 has-[>[data-slot=close]:only-child]:contents has-[>.sr-only]:contents",
       "@max-xs/alert-dialog:flex-col @xs/alert-dialog:items-start @xs/alert-dialog:gap-6",
       "@min-[0px]/alert-dialog:*:data-[slot=root]:order-first @min-[0px]/alert-dialog:*:data-[slot=root]:mb-2 @min-[0px]/alert-dialog:*:data-[slot=root]:size-16 @min-[0px]/alert-dialog:*:data-[slot=root]:after:hidden @min-[0px]/alert-dialog:*:data-[slot=root]:[--muted-foreground:var(--popover-foreground)] @min-[0px]/alert-dialog:*:data-[slot=root]:*:data-[slot=icon]:size-8",
     ],

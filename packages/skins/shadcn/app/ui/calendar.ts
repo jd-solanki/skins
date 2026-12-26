@@ -61,6 +61,8 @@ export const calendar = {
     },
     view: {
       day: {
+        // The days keep their size, also where the calendar does not fit.
+        grid: "min-w-[calc(var(--cell-size)*7)]",
         gridRow: "mt-2 place-items-stretch",
         // The cell paints today and the band behind a range, the day inside it paints itself.
         // Days at either end of a week stay rounded, also in the middle of a range.

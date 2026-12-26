@@ -1,0 +1,205 @@
+{
+  "slug": "sidebar-13",
+  "examples": {
+    "compared": [
+      "sidebar-13"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 22,
+      "matchingStates": 0,
+      "checks": 17764,
+      "matchingChecks": 10298,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 22,
+      "matchingStates": 0,
+      "checks": 17784,
+      "matchingChecks": 14307,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 22,
+      "matchingStates": 20,
+      "checks": 17784,
+      "matchingChecks": 17772,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui's link is inline, so its box is as tall as the letters. Nuxt UI's is as tall as the line. The text is in the same place."
+  ],
+  "remaining": [
+    {
+      "part": "menuButton",
+      "property": "shadow",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "close",
+      "property": "shadow",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "close",
+      "property": "border-top",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "close",
+      "property": "border-right",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "close",
+      "property": "border-bottom",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "close",
+      "property": "border-left",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-13"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2092
+      },
+      "gap": "The focus of the dialog as it opens. It goes to the first button, which is the close button in Nuxt UI and the first link of the menu in shadcn/ui, where the close button comes last."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "sidebar-15",
+  "examples": {
+    "compared": [
+      "sidebar-15"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 48,
+      "matchingStates": 0,
+      "checks": 119712,
+      "matchingChecks": 69707,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 48,
+      "matchingStates": 0,
+      "checks": 168432,
+      "matchingChecks": 140336,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 48,
+      "matchingStates": 0,
+      "checks": 168432,
+      "matchingChecks": 168432,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "Nothing to see: every link of a submenu sets its own text size."
+  ],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-15"
+      ],
+      "states": [
+        "light rest",
+        "light hover team",
+        "light focus team",
+        "light hover active link",
+        "light press active link",
+        "light focus active link",
+        "light hover favorite",
+        "light press favorite",
+        "light focus favorite",
+        "light hover workspace",
+        "light press workspace",
+        "light focus workspace",
+        "light hover workspace toggle",
+        "light press workspace toggle",
+        "light focus workspace toggle",
+        "light workspace opened",
+        "light group opened",
+        "light team menu",
+        "light user menu",
+        "light favorite menu",
+        "light sidebar collapsed",
+        "dark rest",
+        "dark hover team",
+        "dark focus team",
+        "dark hover active link",
+        "dark press active link",
+        "dark focus active link",
+        "dark hover favorite",
+        "dark press favorite",
+        "dark focus favorite",
+        "dark hover workspace",
+        "dark press workspace",
+        "dark focus workspace",
+        "dark hover workspace toggle",
+        "dark press workspace toggle",
+        "dark focus workspace toggle",
+        "dark workspace opened",
+        "dark group opened",
+        "dark team menu",
+        "dark user menu",
+        "dark favorite menu",
+        "dark sidebar collapsed"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 5
+      },
+      "gap": "Nothing to see: the days are 33.6px wide in these blocks, and the browser shades a few pixels of one number another way."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-15"
+      ],
+      "states": [
+        "light hover workspace page",
+        "light press workspace page",
+        "light focus workspace page",
+        "dark hover workspace page",
+        "dark press workspace page",
+        "dark focus workspace page"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 24
+      },
+      "gap": "The chevron of the open workspace. The block asks for a turned one with `data-open`, which Base UI never sets on a trigger, so shadcn/ui's keeps pointing right. Nuxt UI's turns."
+    }
+  ]
+}

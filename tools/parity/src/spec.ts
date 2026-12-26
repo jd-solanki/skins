@@ -41,6 +41,8 @@ export interface ParitySpec {
   /** A block page has one example, named like the block. */
   slug: Slug | BlockSlug;
   parts: Record<string, PartSelectors>;
+  /** The date both apps take for today, for a page that shows it. */
+  today?: string;
   /** Parts to hover, focus and press, one element at a time. */
   interactive?: readonly string[];
   states?: readonly CustomState[];

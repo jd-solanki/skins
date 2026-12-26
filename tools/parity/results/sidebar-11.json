@@ -1,0 +1,161 @@
+{
+  "slug": "sidebar-11",
+  "examples": {
+    "compared": [
+      "sidebar-11"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 26,
+      "matchingStates": 0,
+      "checks": 31892,
+      "matchingChecks": 19548,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 26,
+      "matchingStates": 0,
+      "checks": 31892,
+      "matchingChecks": 26394,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 26,
+      "matchingStates": 0,
+      "checks": 31892,
+      "matchingChecks": 31814,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "pixels",
+        "textWidth"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui's link is inline, so its box is as tall as the letters. Nuxt UI's is as tall as the line. The text is in the same place."
+  ],
+  "remaining": [
+    {
+      "part": "file",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-11"
+      ],
+      "states": [
+        "light rest",
+        "light hover changed file",
+        "light press changed file",
+        "light focus changed file",
+        "light hover folder",
+        "light press folder",
+        "light focus folder",
+        "light hover active file",
+        "light press active file",
+        "light focus active file",
+        "light hover rail",
+        "light folder closed",
+        "light sidebar collapsed",
+        "dark rest",
+        "dark hover changed file",
+        "dark press changed file",
+        "dark focus changed file",
+        "dark hover folder",
+        "dark press folder",
+        "dark focus folder",
+        "dark hover active file",
+        "dark press active file",
+        "dark focus active file",
+        "dark hover rail",
+        "dark folder closed",
+        "dark sidebar collapsed"
+      ],
+      "sample": {
+        "reference": 83.13,
+        "skinned": 196.48
+      },
+      "gap": "Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-11"
+      ],
+      "states": [
+        "light rest",
+        "light hover changed file",
+        "light press changed file",
+        "light focus changed file",
+        "light hover folder",
+        "light press folder",
+        "light focus folder",
+        "light hover active file",
+        "light press active file",
+        "light focus active file",
+        "light hover rail",
+        "dark rest",
+        "dark hover changed file",
+        "dark press changed file",
+        "dark focus changed file",
+        "dark hover folder",
+        "dark press folder",
+        "dark focus folder",
+        "dark hover active file",
+        "dark press active file",
+        "dark focus active file",
+        "dark hover rail"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 30
+      },
+      "gap": "The chevron of an open folder. The block asks for a turned one with `data-[state=open]`, which Base UI never sets, so shadcn/ui's keeps pointing right. Nuxt UI's turns."
+    }
+  ]
+}

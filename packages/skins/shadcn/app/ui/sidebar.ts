@@ -13,7 +13,7 @@ const menuButton =
 
 // A `block` button that opens a Collapsible in the body is shadcn/ui's group label as its trigger.
 const groupTrigger =
-  "[:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:rounded-xl [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:border-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:px-3 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:hover:bg-sidebar-accent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:active:not-aria-[haspopup]:translate-y-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:not-hover:bg-transparent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:hover:text-sidebar-accent-foreground";
+  "[:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:rounded-xl [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:border-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:px-3 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:hover:bg-sidebar-accent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:hover:text-sidebar-accent-foreground [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:active:not-aria-[haspopup]:translate-y-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:not-hover:bg-transparent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:hover:text-sidebar-accent-foreground";
 
 // Any other button that opens a menu is shadcn/ui's menu button of the default size: in a list, or in
 // the header without `block`.
@@ -31,9 +31,11 @@ export const sidebar = {
       menuTrigger,
     ],
     // The gap is shadcn/ui's between two groups, with the padding of both.
-    // shadcn/ui's separator runs to the edge of the sidebar.
+    // shadcn/ui's separator runs to the edge of the sidebar. A Separator between two groups stands
+    // closer to them than they do to each other.
     body: [
       "gap-6 p-2 [--radius:var(--radius-xl)] [scrollbar-width:none] [&_[data-slot=separator]]:-me-2",
+      "[&>[role=separator]]:-my-2 [&>[role=separator]]:w-auto [&>[role=separator]>*]:bg-sidebar-border",
       groupTrigger,
       menuTrigger,
     ],
@@ -60,6 +62,8 @@ export const sidebar = {
     },
   },
   compoundVariants: [
+    // The border of a sidebar that cannot collapse is see-through in dark mode.
+    { variant: "sidebar", collapsible: "none", class: { root: "bg-sidebar" } },
     { side: "left", collapsible: "none", class: { root: "border-e-0" } },
     { side: "right", collapsible: "none", class: { root: "border-s-0" } },
     {
