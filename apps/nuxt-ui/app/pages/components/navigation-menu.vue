@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from "@nuxt/ui";
 
-const defaultItems: NavigationMenuItem[] = [
+const demoItems: NavigationMenuItem[] = [
   {
     label: "Getting started",
     ui: { content: "w-auto", childList: "w-96" },
@@ -9,45 +9,61 @@ const defaultItems: NavigationMenuItem[] = [
       {
         label: "Introduction",
         description: "Re-usable components built with Tailwind CSS.",
-        to: "/components/card",
+        to: "/docs",
       },
       {
         label: "Installation",
         description: "How to install dependencies and structure your app.",
-        to: "/components/button",
+        to: "/docs/installation",
       },
       {
         label: "Typography",
         description: "Styles for headings, paragraphs, lists...etc",
-        to: "/components/badge",
+        to: "/docs/primitives/typography",
       },
     ],
   },
   {
     label: "Components",
-    ui: { content: "w-auto", childList: "w-[600px] grid-cols-2 gap-2" },
+    ui: {
+      item: "hidden md:flex",
+      content: "w-auto",
+      childList: "w-[400px] gap-2 md:w-[500px] md:grid-cols-2 lg:w-[600px]",
+    },
     children: [
       {
         label: "Alert Dialog",
         description:
           "A modal dialog that interrupts the user with important content and expects a response.",
-        to: "/components/alert-dialog",
+        to: "/docs/primitives/alert-dialog",
       },
       {
         label: "Hover Card",
         description: "For sighted users to preview content available behind a link.",
-        to: "/components/hover-card",
+        to: "/docs/primitives/hover-card",
       },
       {
         label: "Progress",
         description:
           "Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
-        to: "/components/progress",
+        to: "/docs/primitives/progress",
       },
       {
-        label: "Scroll Area",
+        label: "Scroll-area",
         description: "Visually or semantically separates content.",
-        to: "/components/scroll-area",
+        to: "/docs/primitives/scroll-area",
+      },
+      {
+        label: "Tabs",
+        description:
+          "A set of layered sections of content—known as tab panels—that are displayed one at a time.",
+        to: "/docs/primitives/tabs",
+      },
+      {
+        label: "Tooltip",
+        description:
+          "A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.",
+        to: "/docs/primitives/tooltip",
       },
     ],
   },
@@ -55,12 +71,12 @@ const defaultItems: NavigationMenuItem[] = [
     label: "With Icon",
     ui: { content: "w-auto", childList: "w-[200px]" },
     children: [
-      { label: "Backlog", icon: "i-lucide-circle-alert", to: "/components/alert" },
-      { label: "To Do", icon: "i-lucide-circle-dashed", to: "/components/progress" },
-      { label: "Done", icon: "i-lucide-circle-check", to: "/components/checkbox" },
+      { label: "Backlog", icon: "i-lucide-circle-alert", to: "#", active: false },
+      { label: "To Do", icon: "i-lucide-circle-dashed", to: "#", active: false },
+      { label: "Done", icon: "i-lucide-circle-check", to: "#", active: false },
     ],
   },
-  { label: "Docs", to: "/components/button" },
+  { label: "Docs", to: "/docs" },
 ];
 
 const activeItems: NavigationMenuItem[] = [
@@ -104,8 +120,8 @@ const alignItems: NavigationMenuItem[] = [
 
 <template>
   <ComponentPage slug="navigation-menu">
-    <Example name="Default">
-      <UNavigationMenu content-orientation="vertical" :items="defaultItems" />
+    <Example name="Demo" docs="navigation-menu-demo">
+      <UNavigationMenu content-orientation="vertical" :items="demoItems" />
     </Example>
     <Example name="Active">
       <UNavigationMenu content-orientation="vertical" :items="activeItems" />

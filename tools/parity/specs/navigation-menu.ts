@@ -71,9 +71,9 @@ async function waitForPopup({ app, page }: StateContext, text?: string) {
 const trigger = ({ example }: StateContext, name: string) => example.getByRole("button", { name });
 
 const menus = [
-  { example: "Default", name: "Getting started", links: 3 },
-  { example: "Default", name: "Components", links: 4 },
-  { example: "Default", name: "With Icon", links: 3 },
+  { example: "Demo", name: "Getting started", links: 3 },
+  { example: "Demo", name: "Components", links: 6 },
+  { example: "Demo", name: "With Icon", links: 3 },
   { example: "Active", name: "Issues", links: 2 },
   { example: "Align End", name: "Resources", links: 2 },
 ];
@@ -137,7 +137,7 @@ export default defineParity({
     }),
     {
       name: "switch menu",
-      examples: ["Default"],
+      examples: ["Demo"],
       enter: async (context) => {
         await trigger(context, "Getting started").hover();
         await waitForPopup(context);
@@ -155,7 +155,7 @@ export default defineParity({
   ],
   gaps: [
     {
-      examples: ["Default", "Active"],
+      examples: ["Demo", "Active"],
       states: ["Icon", "Issues", "menu"],
       parts: ["screenshot"],
       properties: ["pixels"],
