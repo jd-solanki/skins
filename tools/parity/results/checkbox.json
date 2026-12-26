@@ -1,0 +1,115 @@
+{
+  "slug": "checkbox",
+  "examples": {
+    "compared": [
+      "Default",
+      "Checked",
+      "With Label",
+      "Description",
+      "Choice Card",
+      "Invalid",
+      "Disabled"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 90,
+      "matchingStates": 0,
+      "checks": 9352,
+      "matchingChecks": 5510,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "state",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 90,
+      "matchingStates": 0,
+      "checks": 9352,
+      "matchingChecks": 7939,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "state",
+        "textWidth",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 90,
+      "matchingStates": 86,
+      "checks": 9352,
+      "matchingChecks": 9352,
+      "examplesAtParity": [
+        "Default",
+        "Checked",
+        "With Label",
+        "Description",
+        "Choice Card",
+        "Invalid"
+      ],
+      "differingProperties": [
+        "state"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "example",
+      "property": "state",
+      "examples": [
+        "Disabled"
+      ],
+      "states": [
+        "light focus control 0",
+        "light focus control 1",
+        "dark focus control 0",
+        "dark focus control 1"
+      ],
+      "sample": {
+        "reference": "present",
+        "skinned": "missing"
+      },
+      "gap": "Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
+    }
+  ]
+}
