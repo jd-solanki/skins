@@ -2,20 +2,21 @@
   "slug": "alert-dialog",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
+      "Basic",
       "Small",
       "Media",
-      "Small With Media",
+      "Small with Media",
       "Destructive"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 46,
+      "states": 58,
       "matchingStates": 0,
-      "checks": 10730,
-      "matchingChecks": 6566,
+      "checks": 12094,
+      "matchingChecks": 7392,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -48,10 +49,10 @@
       ]
     },
     "config": {
-      "states": 46,
+      "states": 58,
       "matchingStates": 0,
-      "checks": 10730,
-      "matchingChecks": 9292,
+      "checks": 12094,
+      "matchingChecks": 10444,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -71,15 +72,16 @@
       ]
     },
     "skin": {
-      "states": 46,
-      "matchingStates": 46,
-      "checks": 10730,
-      "matchingChecks": 10730,
+      "states": 58,
+      "matchingStates": 58,
+      "checks": 12094,
+      "matchingChecks": 12094,
       "examplesAtParity": [
-        "Default",
+        "Demo",
+        "Basic",
         "Small",
         "Media",
-        "Small With Media",
+        "Small with Media",
         "Destructive"
       ],
       "differingProperties": []

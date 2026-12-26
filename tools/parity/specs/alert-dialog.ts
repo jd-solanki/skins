@@ -31,7 +31,7 @@ const parts = {
   },
 } satisfies Record<string, PartSelectors>;
 
-const examples = ["Default", "Small", "Media", "Small With Media", "Destructive"];
+const examples = ["Demo", "Basic", "Small", "Media", "Small with Media", "Destructive"];
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
@@ -68,16 +68,24 @@ const focus = async (element: Locator, page: Page) => {
   await element.focus();
 };
 
+const actOnTrigger =
+  (act: (element: Locator, page: Page) => Promise<unknown>) =>
+  async ({ page, example }: StateContext) => {
+    await act(example.getByRole("button"), page);
+  };
+
 export default defineParity({
   slug: "alert-dialog",
   parts,
-  interactive: ["trigger"],
   states: [
+    { name: "hover trigger", examples: ["Demo"], enter: actOnTrigger(hover) },
+    { name: "press trigger", examples: ["Demo"], enter: actOnTrigger(press) },
+    { name: "focus trigger", examples: ["Demo"], enter: actOnTrigger(focus) },
     { name: "open", examples, enter: open },
     { name: "open by keyboard", examples, enter: openByKeyboard },
-    { name: "hover footer button", examples: ["Default"], enter: openThen("footerButton", hover) },
-    { name: "press footer button", examples: ["Default"], enter: openThen("footerButton", press) },
-    { name: "focus footer button", examples: ["Default"], enter: openThen("footerButton", focus) },
+    { name: "hover footer button", examples: ["Demo"], enter: openThen("footerButton", hover) },
+    { name: "press footer button", examples: ["Demo"], enter: openThen("footerButton", press) },
+    { name: "focus footer button", examples: ["Demo"], enter: openThen("footerButton", focus) },
     {
       name: "hover footer button",
       examples: ["Destructive"],
