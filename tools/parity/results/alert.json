@@ -1,0 +1,132 @@
+{
+  "slug": "alert",
+  "examples": {
+    "compared": [
+      "Default",
+      "Destructive",
+      "Without Icon",
+      "Title Only",
+      "Description Only",
+      "With Link",
+      "Action"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 44,
+      "matchingStates": 0,
+      "checks": 10424,
+      "matchingChecks": 6403,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 44,
+      "matchingStates": 0,
+      "checks": 10424,
+      "matchingChecks": 8825,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 44,
+      "matchingStates": 22,
+      "checks": 10424,
+      "matchingChecks": 10424,
+      "examplesAtParity": [
+        "Default",
+        "Without Icon",
+        "Title Only",
+        "Description Only",
+        "Action"
+      ],
+      "differingProperties": [
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "With Link",
+        "Destructive"
+      ],
+      "states": [
+        "light rest",
+        "light hover link 0",
+        "light press link 0",
+        "light focus link 0",
+        "light hover link 1",
+        "light press link 1",
+        "light focus link 1",
+        "light hover link 2",
+        "light press link 2",
+        "light focus link 2",
+        "dark rest",
+        "dark hover link 0",
+        "dark press link 0",
+        "dark focus link 0",
+        "dark hover link 1",
+        "dark press link 1",
+        "dark focus link 1",
+        "dark hover link 2",
+        "dark press link 2",
+        "dark focus link 2"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2
+      },
+      "gap": "Two pixels of the circle-alert icon are shaded differently: Nuxt UI draws an icon as a mask, shadcn/ui as an SVG. The app config cannot change the icon's drawing."
+    }
+  ]
+}
