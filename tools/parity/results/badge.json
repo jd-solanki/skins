@@ -2,25 +2,23 @@
   "slug": "badge",
   "examples": {
     "compared": [
-      "Default",
-      "Secondary",
-      "Destructive",
-      "Outline",
-      "Ghost",
-      "Link",
+      "Demo",
+      "Variants",
       "With Icon",
-      "Spinner",
-      "Invalid",
-      "As Link"
+      "With Spinner",
+      "Link",
+      "Custom Colors",
+      "Variants As Links",
+      "Invalid"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 104,
+      "states": 132,
       "matchingStates": 0,
-      "checks": 10072,
-      "matchingChecks": 5616,
+      "checks": 15632,
+      "matchingChecks": 8928,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -48,10 +46,10 @@
       ]
     },
     "config": {
-      "states": 104,
+      "states": 132,
       "matchingStates": 0,
-      "checks": 10072,
-      "matchingChecks": 8682,
+      "checks": 15632,
+      "matchingChecks": 13659,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -71,21 +69,19 @@
       ]
     },
     "skin": {
-      "states": 104,
-      "matchingStates": 104,
-      "checks": 10072,
-      "matchingChecks": 10072,
+      "states": 132,
+      "matchingStates": 132,
+      "checks": 15632,
+      "matchingChecks": 15632,
       "examplesAtParity": [
-        "Default",
-        "Secondary",
-        "Destructive",
-        "Outline",
-        "Ghost",
-        "Link",
+        "Demo",
+        "Variants",
         "With Icon",
-        "Spinner",
-        "Invalid",
-        "As Link"
+        "With Spinner",
+        "Link",
+        "Custom Colors",
+        "Variants As Links",
+        "Invalid"
       ],
       "differingProperties": []
     }
