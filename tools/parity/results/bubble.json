@@ -2,27 +2,25 @@
   "slug": "bubble",
   "examples": {
     "compared": [
-      "Default",
-      "Secondary",
-      "Muted",
-      "Tinted",
-      "Outline",
-      "Destructive",
-      "Ghost",
-      "Long Text",
-      "Group"
+      "Demo",
+      "Variants",
+      "Alignment",
+      "Group Demo",
+      "Links and Buttons",
+      "Reactions",
+      "Show More / Collapsible",
+      "Tooltip",
+      "Popover",
+      "Long Text"
     ],
-    "noCounterpart": {
-      "Reactions": "Nuxt UI's ChatMessage has no reactions, and no slot that sits on the edge of its box.",
-      "Button": "Nuxt UI's ChatMessage cannot turn its box into a link or a button. Its as prop changes the whole row."
-    }
+    "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 18,
+      "states": 44,
       "matchingStates": 0,
-      "checks": 1120,
-      "matchingChecks": 532,
+      "checks": 6380,
+      "matchingChecks": 3347,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -35,6 +33,38 @@
         "fontSize",
         "height",
         "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 44,
+      "matchingStates": 0,
+      "checks": 6380,
+      "matchingChecks": 5159,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
@@ -50,50 +80,22 @@
         "y"
       ]
     },
-    "config": {
-      "states": 18,
-      "matchingStates": 0,
-      "checks": 1120,
-      "matchingChecks": 886,
-      "examplesAtParity": [],
-      "differingProperties": [
-        "background",
-        "border-bottom",
-        "border-left",
-        "border-right",
-        "border-top",
-        "color",
-        "fontFamily",
-        "height",
-        "pixels",
-        "radius-bottom-left",
-        "radius-bottom-right",
-        "radius-top-left",
-        "radius-top-right",
-        "textHeight",
-        "textWidth",
-        "textX",
-        "textY",
-        "width",
-        "x",
-        "y"
-      ]
-    },
     "skin": {
-      "states": 18,
-      "matchingStates": 9,
-      "checks": 1120,
-      "matchingChecks": 1104,
+      "states": 44,
+      "matchingStates": 16,
+      "checks": 6380,
+      "matchingChecks": 6293,
       "examplesAtParity": [
-        "Default",
-        "Outline",
-        "Destructive",
-        "Group"
+        "Links and Buttons",
+        "Popover",
+        "Long Text"
       ],
       "differingProperties": [
         "color",
         "pixels",
+        "textHeight",
         "textWidth",
+        "textY",
         "width"
       ]
     }
@@ -104,44 +106,38 @@
       "part": "content",
       "property": "textWidth",
       "examples": [
-        "Muted",
-        "Tinted",
-        "Long Text"
+        "Alignment",
+        "Variants",
+        "Demo",
+        "Reactions",
+        "Group Demo"
       ],
       "states": [
         "light rest",
-        "dark rest"
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "dark rest",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused"
       ],
       "sample": {
-        "reference": 280.38,
-        "skinned": 284.31
+        "reference": 270.91,
+        "skinned": 274.84
       },
       "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
     },
     {
       "part": "content",
-      "property": "width",
+      "property": "color",
       "examples": [
-        "Ghost"
+        "Tooltip",
+        "Variants"
       ],
       "states": [
         "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 200.91,
-        "skinned": 384
-      },
-      "gap": "Nuxt UI stretches a message without a frame over the whole row, so the tool calls and code inside can fill it. The box is invisible."
-    },
-    {
-      "part": "content",
-      "property": "color",
-      "examples": [
-        "Secondary"
-      ],
-      "states": [
-        "light rest"
+        "light tooltip open"
       ],
       "sample": {
         "reference": "[23 23 23 / 23 23 23]",
@@ -153,16 +149,127 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Secondary"
+        "Tooltip",
+        "Variants"
       ],
       "states": [
-        "light rest"
+        "light rest",
+        "light tooltip open"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 497
+        "skinned": 265
       },
       "gap": "The lighter text of the secondary bubble, as above."
+    },
+    {
+      "part": "content",
+      "property": "textHeight",
+      "examples": [
+        "Variants",
+        "Demo",
+        "Reactions",
+        "Group Demo"
+      ],
+      "states": [
+        "light rest",
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "dark rest",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused"
+      ],
+      "sample": {
+        "reference": 39.75,
+        "skinned": 68.5
+      },
+      "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
+    },
+    {
+      "part": "button",
+      "property": "width",
+      "examples": [
+        "Show More / Collapsible"
+      ],
+      "states": [
+        "light rest",
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "light expanded",
+        "dark rest",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused",
+        "dark expanded"
+      ],
+      "sample": {
+        "reference": 107.3,
+        "skinned": 97.3
+      },
+      "gap": "The example gives a link button no padding and a grey text. In shadcn/ui a `has` variant keeps the space after the icon, and no hover colour replaces the grey. In Nuxt UI the class removes the space, and its link has a hover colour of its own."
+    },
+    {
+      "part": "button",
+      "property": "color",
+      "examples": [
+        "Show More / Collapsible"
+      ],
+      "states": [
+        "light button hovered",
+        "light button pressed",
+        "dark button hovered",
+        "dark button pressed"
+      ],
+      "sample": {
+        "reference": "[115 115 115 / 115 115 115]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The example gives a link button no padding and a grey text. In shadcn/ui a `has` variant keeps the space after the icon, and no hover colour replaces the grey. In Nuxt UI the class removes the space, and its link has a hover colour of its own."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Show More / Collapsible"
+      ],
+      "states": [
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 303
+      },
+      "gap": "The example gives a link button no padding and a grey text. In shadcn/ui a `has` variant keeps the space after the icon, and no hover colour replaces the grey. In Nuxt UI the class removes the space, and its link has a hover colour of its own."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "Reactions"
+      ],
+      "states": [
+        "light rest",
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "dark rest",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused"
+      ],
+      "sample": {
+        "reference": 309.25,
+        "skinned": 281.25
+      },
+      "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
     }
   ]
 }

@@ -10,6 +10,17 @@ import {
   MessageScrollerProvider,
   MessageScrollerViewport,
 } from "@/components/ui/message-scroller";
+import { MessageScrollerAnchoring } from "@/examples/message-scroller/message-scroller-anchoring";
+import { MessageScrollerAnimation } from "@/examples/message-scroller/message-scroller-animation";
+import { MessageScrollerCommands } from "@/examples/message-scroller/message-scroller-commands";
+import { MessageScrollerDemo } from "@/examples/message-scroller/message-scroller-demo";
+import { MessageScrollerGroupChat } from "@/examples/message-scroller/message-scroller-group-chat";
+import { MessageScrollerLoadHistory } from "@/examples/message-scroller/message-scroller-load-history";
+import { MessageScrollerOpeningPosition } from "@/examples/message-scroller/message-scroller-opening-position";
+import { MessageScrollerPreviousContext } from "@/examples/message-scroller/message-scroller-previous-context";
+import { MessageScrollerScrollable } from "@/examples/message-scroller/message-scroller-scrollable";
+import { MessageScrollerStreaming } from "@/examples/message-scroller/message-scroller-streaming";
+import { MessageScrollerVisibility } from "@/examples/message-scroller/message-scroller-visibility";
 
 const conversation = [
   { role: "user", text: "We're seeing activation dip. Can you help me find the likely step?" },
@@ -30,20 +41,18 @@ const conversation = [
 ] as const;
 
 interface ScrollerProps {
-  messages: readonly (typeof conversation)[number][];
-  userVariant?: "muted" | "default";
   avatars?: boolean;
   direction?: "start" | "end";
 }
 
-function Scroller({ messages, userVariant = "muted", avatars, direction }: ScrollerProps) {
+function Scroller({ avatars, direction }: ScrollerProps) {
   return (
     <div className="h-80 w-full max-w-sm">
       <MessageScrollerProvider defaultScrollPosition="end">
         <MessageScroller>
           <MessageScrollerViewport>
             <MessageScrollerContent className="p-4">
-              {messages.map(({ role, text }) => (
+              {conversation.map(({ role, text }) => (
                 <MessageScrollerItem key={text} messageId={text}>
                   <Message align={role === "user" ? "end" : "start"}>
                     {avatars && (
@@ -54,7 +63,7 @@ function Scroller({ messages, userVariant = "muted", avatars, direction }: Scrol
                       </MessageAvatar>
                     )}
                     <MessageContent>
-                      <Bubble variant={role === "user" ? userVariant : "ghost"}>
+                      <Bubble variant={role === "user" ? "muted" : "ghost"}>
                         <BubbleContent>
                           <p className="whitespace-pre-wrap">{text}</p>
                         </BubbleContent>
@@ -75,23 +84,47 @@ function Scroller({ messages, userVariant = "muted", avatars, direction }: Scrol
 export default function MessageScrollerPage() {
   return (
     <ComponentPage slug="message-scroller">
-      <Example name="Default">
-        <Scroller messages={conversation} />
+      <Example name="Demo" docs="message-scroller-demo">
+        <MessageScrollerDemo />
       </Example>
-      <Example name="Short">
-        <Scroller messages={conversation.slice(0, 2)} />
+      <Example name="Anchoring Turns" docs="message-scroller-anchoring">
+        <MessageScrollerAnchoring />
+      </Example>
+      <Example name="Group Chat" docs="message-scroller-group-chat">
+        <MessageScrollerGroupChat />
+      </Example>
+      <Example name="Keeping Context Visible" docs="message-scroller-previous-context">
+        <MessageScrollerPreviousContext />
+      </Example>
+      <Example name="Following the Live Edge" docs="message-scroller-streaming">
+        <MessageScrollerStreaming />
+      </Example>
+      <Example name="Opening Saved Threads" docs="message-scroller-opening-position">
+        <MessageScrollerOpeningPosition />
+      </Example>
+      <Example name="Loading Earlier Messages" docs="message-scroller-load-history">
+        <MessageScrollerLoadHistory />
+      </Example>
+      <Example name="Animating New Messages" docs="message-scroller-animation">
+        <MessageScrollerAnimation />
+      </Example>
+      <Example name="Jumping to Messages" docs="message-scroller-commands">
+        <MessageScrollerCommands />
+      </Example>
+      <Example name="Tracking the Reader's Position" docs="message-scroller-visibility">
+        <MessageScrollerVisibility />
+      </Example>
+      <Example name="Reading Scroll State" docs="message-scroller-scrollable">
+        <MessageScrollerScrollable />
       </Example>
       <Example name="With Avatars">
-        <Scroller messages={conversation} avatars />
-      </Example>
-      <Example name="Primary User Messages">
-        <Scroller messages={conversation} userVariant="default" />
+        <Scroller avatars />
       </Example>
       <Example
         name="Scroll to Start"
         noCounterpart="Nuxt UI's ChatMessages only has a button that scrolls to the end."
       >
-        <Scroller messages={conversation} direction="start" />
+        <Scroller direction="start" />
       </Example>
       <Example
         name="Indicator"

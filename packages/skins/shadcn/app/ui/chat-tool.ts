@@ -16,7 +16,7 @@ export const chatTool = {
         label:
           "leading-5 group-hover:not-group-disabled:[--ui-text-muted:var(--foreground)] [--ui-text-highlighted:color-mix(in_oklab,var(--ui-text-muted)_20%,var(--ui-bg))] dark:[--ui-text-highlighted:white]",
         content: "overflow-hidden",
-        body: "ms-[calc(--spacing(2)-1px)] mt-2 mb-1 min-w-0 border-s ps-4 pe-1 pt-0 leading-relaxed wrap-break-word text-muted-foreground",
+        body: "ms-[calc(--spacing(2)-1px)] mt-2 mb-1 min-w-0 border-s ps-4 pe-1 pt-0 text-[length:inherit] leading-relaxed wrap-break-word text-muted-foreground",
       },
     },
   },
