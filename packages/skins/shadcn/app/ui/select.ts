@@ -2,7 +2,7 @@ import type { SkinConfig } from "../../types";
 
 export const select = {
   slots: {
-    base: "flex w-fit justify-between rounded-2xl border border-transparent whitespace-nowrap transition-[color,box-shadow] duration-200 disabled:cursor-not-allowed disabled:opacity-50 has-data-[slot=placeholder]:text-muted-foreground aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40",
+    base: "flex w-fit justify-between rounded-2xl border border-transparent whitespace-nowrap transition-[color,box-shadow] duration-200 disabled:cursor-not-allowed disabled:opacity-50 data-placeholder:text-muted-foreground aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40",
     value: "flex-1 text-left text-clip",
     placeholder: "flex-1 text-left text-clip text-muted-foreground",
     trailingIcon: "text-muted-foreground",
