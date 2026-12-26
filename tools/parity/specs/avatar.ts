@@ -114,12 +114,5 @@ export default defineParity({
       reason:
         "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place.",
     },
-    {
-      examples: ["Group Count with Icon Sizes", "Avatar Group with Icon"],
-      parts: ["screenshot"],
-      properties: ["pixels"],
-      reason:
-        "Two pixels of the plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing.",
-    },
   ],
 });

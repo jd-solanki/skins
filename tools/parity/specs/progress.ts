@@ -16,6 +16,15 @@ export default defineParity({
     sliderTrack: { reference: '[data-slot="slider-track"]', skinned: '[data-slot="track"]' },
     sliderThumb: { reference: '[data-slot="slider-thumb"]', skinned: '[data-slot="thumb"]' },
   },
+  gaps: [
+    {
+      examples: ["Controlled"],
+      parts: ["sliderThumb"],
+      properties: ["count"],
+      reason:
+        "The docs give the slider one number, for which shadcn/ui's Slider draws two thumbs in the same place. Only the doubled shadow shows. Nuxt UI's Slider draws one.",
+    },
+  ],
   pixelsOnly: [
     {
       examples: ["Label"],
@@ -23,13 +32,6 @@ export default defineParity({
       properties: ["width", "height", "lineHeight"],
       reason:
         "Not visible. Nuxt UI's Progress has no label, so the example puts it in a FormField, whose label fills the row and has a tighter line height. The text is in the same place.",
-    },
-    {
-      examples: ["Controlled"],
-      parts: ["sliderThumb"],
-      properties: ["count"],
-      reason:
-        "The docs give the slider one number, for which shadcn/ui's Slider draws two thumbs in the same place. Only the doubled shadow shows. Nuxt UI's Slider draws one.",
     },
     {
       parts: ["indicator"],
