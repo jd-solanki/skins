@@ -3,6 +3,9 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { catalog } from "@skins/catalog";
 import { describe, expect, test } from "vite-plus/test";
 
+import { renderReport } from "../src/report.ts";
+import { readResult } from "../src/results.ts";
+
 const workspace = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(new URL(path, workspace), "utf8");
 
@@ -34,4 +37,9 @@ test("every component page is in the catalog", () => {
     readdirSync(new URL(folder, workspace)).map((file) => file.replace(/\.\w+$/, ""));
   for (const folder of ["apps/shadcn/src/pages/components/", "apps/nuxt-ui/app/pages/components/"])
     expect(slugs).toEqual(expect.arrayContaining(pages(folder)));
+});
+
+test("the written report shows the latest results", async () => {
+  const results = await Promise.all(catalog.map(({ slug }) => readResult(slug)));
+  expect(read("docs/parity-results.md")).toBe(renderReport(results));
 });

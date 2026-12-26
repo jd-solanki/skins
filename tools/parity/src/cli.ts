@@ -5,6 +5,7 @@ import { type Browser, chromium } from "playwright";
 
 import type { Difference } from "./compare.ts";
 import { captureApp, compareCaptures, listExamples } from "./measure.ts";
+import { writeReport } from "./report.ts";
 import {
   type ComponentResult,
   groupDifferences,
@@ -47,6 +48,8 @@ try {
   await browser.close();
   for (const server of [reference, ...skinned.values()]) server.stop();
 }
+
+if (!options.quick) await writeReport();
 
 console.log(`\nScreenshots of every difference: ${screenshotFolder}`);
 if (unexplained > 0) {
