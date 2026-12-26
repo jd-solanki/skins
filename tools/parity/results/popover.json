@@ -2,10 +2,11 @@
   "slug": "popover",
   "examples": {
     "compared": [
-      "Default",
-      "Alignments",
+      "Demo",
+      "Basic",
+      "Align",
+      "With Form",
       "Sides",
-      "Form",
       "With Actions"
     ],
     "noCounterpart": {
@@ -14,10 +15,10 @@
   },
   "modes": {
     "stock": {
-      "states": 36,
+      "states": 42,
       "matchingStates": 0,
-      "checks": 4680,
-      "matchingChecks": 2433,
+      "checks": 6146,
+      "matchingChecks": 3304,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -49,10 +50,10 @@
       ]
     },
     "config": {
-      "states": 36,
+      "states": 42,
       "matchingStates": 0,
-      "checks": 4680,
-      "matchingChecks": 3837,
+      "checks": 6146,
+      "matchingChecks": 5068,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -61,6 +62,7 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
         "fontFamily",
         "pixels",
         "placeholderColor",
@@ -78,12 +80,12 @@
       ]
     },
     "skin": {
-      "states": 36,
-      "matchingStates": 30,
-      "checks": 4680,
-      "matchingChecks": 4670,
+      "states": 42,
+      "matchingStates": 32,
+      "checks": 6146,
+      "matchingChecks": 6104,
       "examplesAtParity": [
-        "Alignments",
+        "Align",
         "Sides",
         "With Actions"
       ],
@@ -92,18 +94,40 @@
         "border-left",
         "border-right",
         "border-top",
+        "contentX",
         "pixels",
-        "shadow"
+        "shadow",
+        "width",
+        "x"
       ]
     }
   },
   "beyondAppConfig": [],
   "remaining": [
     {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo",
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 465
+      },
+      "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
+    },
+    {
       "part": "trigger",
       "property": "shadow",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -119,7 +143,7 @@
       "part": "trigger",
       "property": "border-top",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -135,7 +159,7 @@
       "part": "trigger",
       "property": "border-right",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -151,7 +175,7 @@
       "part": "trigger",
       "property": "border-bottom",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -167,7 +191,7 @@
       "part": "trigger",
       "property": "border-left",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -183,7 +207,7 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Default"
+        "Basic"
       ],
       "states": [
         "light open by keyboard",
@@ -191,15 +215,15 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 715
+        "skinned": 1187
       },
       "gap": "The pixels of the gaps above."
     },
     {
-      "part": "screenshot",
-      "property": "pixels",
+      "part": "label",
+      "property": "width",
       "examples": [
-        "Form"
+        "With Form"
       ],
       "states": [
         "light open by pointer",
@@ -208,10 +232,64 @@
         "dark open by keyboard"
       ],
       "sample": {
-        "reference": 0,
-        "skinned": 452
+        "reference": 67.77,
+        "skinned": 70.67
       },
-      "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "x",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 135.77,
+        "skinned": 138.67
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "width",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 144.23,
+        "skinned": 141.33
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "contentX",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 146.77,
+        "skinned": 149.67
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
     }
   ]
 }

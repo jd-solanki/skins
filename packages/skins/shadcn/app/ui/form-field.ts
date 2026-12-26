@@ -30,7 +30,9 @@ export const formField = {
       vertical: { label: "flex-auto", description: "-mt-1", container: "mt-3" },
       horizontal: {
         root: "place-items-center gap-3 has-[>[data-slot=wrapper]>[data-slot=description]]:place-items-start",
-        wrapper: "flex-1 gap-1",
+        // With a description the wrapper is shadcn/ui's FieldContent, without one its FieldLabel.
+        wrapper: "flex-auto gap-1 has-[>[data-slot=description]]:flex-1",
+        container: "has-[>[data-slot=root]>input[data-slot=base]]:w-full",
         label: "group-not-has-[[data-slot=description]]/field:flex-auto",
       },
     },
