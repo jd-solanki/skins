@@ -17,7 +17,17 @@ export function ComponentPage({ slug, children }: { slug: Slug; children: ReactN
     <div className="flex max-w-3xl flex-col gap-10">
       <header>
         <h1 className="text-2xl font-semibold">{shadcn}</h1>
-        <p className="text-sm text-muted-foreground">Nuxt UI: {nuxt.join(", ")}</p>
+        <p className="text-sm text-muted-foreground">
+          Nuxt UI: {nuxt.join(", ")}.{" "}
+          <a
+            className="underline"
+            href={`https://ui.shadcn.com/docs/components/base/${slug}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            shadcn/ui docs
+          </a>
+        </p>
       </header>
       {children}
     </div>
@@ -26,12 +36,14 @@ export function ComponentPage({ slug, children }: { slug: Slug; children: ReactN
 
 interface ExampleProps {
   name: string;
+  /** The id of the same example in the shadcn/ui docs. Absent on this project's own examples. */
+  docs?: string;
   /** Why the other library cannot show this example. Set it in both apps. */
   noCounterpart?: string;
   children?: ReactNode;
 }
 
-export function Example({ name, noCounterpart, children }: ExampleProps) {
+export function Example({ name, docs, noCounterpart, children }: ExampleProps) {
   const isolated = useIsolatedExample();
   if (isolated !== null && isolated !== name) return null;
 
@@ -44,7 +56,12 @@ export function Example({ name, noCounterpart, children }: ExampleProps) {
 
   return (
     <section className="flex flex-col gap-4">
-      <h2 className="text-sm font-medium">{name}</h2>
+      <h2 className="text-sm font-medium">
+        {name}{" "}
+        <span className="font-normal text-muted-foreground">
+          {docs ? "from the shadcn/ui docs" : "our own"}
+        </span>
+      </h2>
       {noCounterpart && (
         <p className="text-sm text-muted-foreground">No counterpart: {noCounterpart}</p>
       )}

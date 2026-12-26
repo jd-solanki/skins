@@ -1,12 +1,13 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-import type { Browser, Locator, Page } from "playwright";
+import { blocks } from "@skins/catalog";
+import type { Browser, BrowserContext, Locator, Page } from "playwright";
 import { PNG } from "pngjs";
 
 import { compareSnapshots, type Difference } from "./compare.ts";
-import { comparePixels } from "./pixels.ts";
-import type { SkinMode } from "./servers.ts";
+import { comparePixels, type PixelBox } from "./pixels.ts";
+import { type SkinMode, waitUntilReady } from "./servers.ts";
 import { type Snapshot, takeSnapshot } from "./snapshot.ts";
 import type { AppName, ParitySpec } from "./spec.ts";
 
@@ -18,6 +19,7 @@ interface Capture {
   state: string;
   snapshot: Snapshot;
   screenshot: Buffer;
+  icons: PixelBox[];
 }
 
 export interface ExampleList {
@@ -27,16 +29,21 @@ export interface ExampleList {
 
 const screenshotRoot = fileURLToPath(new URL("../.parity/", import.meta.url));
 
+const isBlock = (slug: string) => blocks.some((block) => block.slug === slug);
+const pagePath = (slug: string) => `${isBlock(slug) ? "/blocks" : "/components"}/${slug}`;
+
 export async function listExamples(browser: Browser, url: string, slug: string) {
-  const page = await browser.newPage();
-  await openPage(page, `${url}/components/${slug}`);
+  const context = await browser.newContext();
+  await replaceRemoteImages(context);
+  const page = await context.newPage();
+  await openPage(page, `${url}${pagePath(slug)}`);
   const examples = await page.locator("[data-example]").evaluateAll((elements) =>
     elements.map((element) => ({
       name: element.getAttribute("data-example")!,
       reason: element.getAttribute("data-no-counterpart"),
     })),
   );
-  await page.close();
+  await context.close();
   return {
     compared: examples.filter(({ reason }) => reason === null).map(({ name }) => name),
     noCounterpart: Object.fromEntries(
@@ -58,10 +65,11 @@ export async function captureApp(
   const captures = await Promise.all(
     colorSchemes.map(async (scheme) => {
       const context = await browser.newContext({
-        viewport: { width: 1024, height: 768 },
+        viewport: isBlock(spec.slug) ? { width: 1280, height: 800 } : { width: 1024, height: 768 },
         colorScheme: scheme,
         reducedMotion: "reduce",
       });
+      await replaceRemoteImages(context);
       const queue = [...examples];
       const drainQueue = async () => {
         const page = await context.newPage();
@@ -90,7 +98,7 @@ async function captureExample(
   const captures: Capture[] = [];
   const open = async () => {
     const query = new URLSearchParams({ example: name });
-    await openPage(page, `${url}/components/${spec.slug}?${query}`);
+    await openPage(page, `${url}${pagePath(spec.slug)}?${query}`);
     return page.locator("[data-example]");
   };
   const capture = async (state: string) => {
@@ -99,10 +107,15 @@ async function captureExample(
       state: `${scheme} ${state}`,
       snapshot: await takeSnapshot(page, app, spec.parts),
       screenshot: await page.screenshot({ animations: "disabled" }),
+      icons: await page.evaluate(readIconBoxes),
     });
   };
 
   const example = await open();
+  const brokenClass = page.locator('[class*="[object Object]"]');
+  if ((await brokenClass.count()) > 0) {
+    throw new Error(`${app}: "${name}" has a skin class of the wrong shape for its slot`);
+  }
   await capture("rest");
   for (const part of spec.interactive ?? []) {
     await sweepPart(page, example.locator(spec.parts[part]![app]), part, capture);
@@ -159,8 +172,33 @@ async function sweepPart(
   }
 }
 
+/** The docs examples show photos from other sites, which a measurement must not depend on. */
+async function replaceRemoteImages(context: BrowserContext) {
+  const isRemote = (url: URL) => url.protocol.startsWith("http") && url.hostname !== "localhost";
+  await context.route(isRemote, (route) =>
+    route.request().resourceType() === "image"
+      ? route.fulfill({
+          contentType: "image/svg+xml",
+          body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#7c9cbf"/></svg>',
+        })
+      : route.abort(),
+  );
+}
+
+function readIconBoxes(): PixelBox[] {
+  return [...document.querySelectorAll("svg, .iconify")]
+    .map((icon) => icon.getBoundingClientRect())
+    .filter(({ width, height }) => width > 0 && width <= 48 && height > 0 && height <= 48)
+    .map(({ left, top, right, bottom }) => ({ left, top, right, bottom }));
+}
+
 async function openPage(page: Page, url: string) {
-  await page.goto(url);
+  try {
+    await page.goto(url);
+  } catch {
+    await waitUntilReady(new URL(url).origin);
+    await page.goto(url);
+  }
   await page.waitForSelector("[data-example]");
   await page.waitForFunction(isHydrated);
   // Nuxt UI tells the browser about dark mode. shadcn/ui leaves that to the app, and the Vite
@@ -239,6 +277,7 @@ async function compareScreenshots(
   const { count, diff } = comparePixels(
     PNG.sync.read(reference.screenshot),
     PNG.sync.read(skinned.screenshot),
+    reference.icons,
   );
   if (count === 0) return [];
 

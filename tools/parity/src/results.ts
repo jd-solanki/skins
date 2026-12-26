@@ -1,8 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-import type { Slug } from "@skins/catalog";
-
 import { type Difference, findGap } from "./compare.ts";
 import type { ExampleList } from "./measure.ts";
 import type { SkinMode } from "./servers.ts";
@@ -32,7 +30,7 @@ export interface ModeResult {
 }
 
 export interface ComponentResult {
-  slug: Slug;
+  slug: ParitySpec["slug"];
   examples: ExampleList;
   modes: Record<SkinMode, ModeResult>;
   beyondAppConfig: readonly string[];
@@ -103,7 +101,7 @@ export async function writeResult(result: ComponentResult) {
   );
 }
 
-export async function readResult(slug: Slug): Promise<ComponentResult> {
+export async function readResult(slug: ParitySpec["slug"]): Promise<ComponentResult> {
   return JSON.parse(await readFile(new URL(`${slug}.json`, resultsFolder), "utf8"));
 }
 

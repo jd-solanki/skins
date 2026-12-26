@@ -1,13 +1,36 @@
 import { PNG } from "pngjs";
 
 const CHANNEL_TOLERANCE = 8;
+/** Where strokes of an icon meet, an SVG and a mask blend differently, beyond their edges. */
+const PIXELS_PER_ICON = 8;
+
+export interface PixelBox {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
 
 /**
  * Finds the pixels no antialiasing explains. The two apps draw the same icon as an SVG and as
  * a mask, which shades its edges differently, so a pixel only counts when its colour falls
  * outside the range of colours around the same spot in the other image.
  */
-export function comparePixels(reference: PNG, skinned: PNG): { count: number; diff: PNG } {
+export function comparePixels(
+  reference: PNG,
+  skinned: PNG,
+  icons: readonly PixelBox[] = [],
+): { count: number; diff: PNG } {
+  const pixelsLeft = icons.map(() => PIXELS_PER_ICON);
+  const isIconShading = (x: number, y: number) => {
+    const icon = icons.findIndex(
+      ({ left, top, right, bottom }, index) =>
+        pixelsLeft[index]! > 0 && x >= left - 1 && x <= right && y >= top - 1 && y <= bottom,
+    );
+    if (icon === -1) return false;
+    pixelsLeft[icon]!--;
+    return true;
+  };
   const { width, height } = reference;
   if (skinned.width !== width || skinned.height !== height) {
     throw new Error("The screenshots have different sizes");
@@ -22,7 +45,8 @@ export function comparePixels(reference: PNG, skinned: PNG): { count: number; di
       const differs =
         referencePixels[index] !== skinnedPixels[index] &&
         (!isWithinSurroundings(reference, skinned, x, y) ||
-          !isWithinSurroundings(skinned, reference, x, y));
+          !isWithinSurroundings(skinned, reference, x, y)) &&
+        !isIconShading(x, y);
       if (differs) count++;
       if (differs) diff.data.set([255, 0, 0, 255], index * 4);
     }

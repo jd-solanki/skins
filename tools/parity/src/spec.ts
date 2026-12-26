@@ -1,4 +1,4 @@
-import type { Slug } from "@skins/catalog";
+import type { BlockSlug, Slug } from "@skins/catalog";
 import type { Locator, Page } from "playwright";
 
 export type AppName = "reference" | "skinned";
@@ -30,7 +30,8 @@ export interface Gap {
 }
 
 export interface ParitySpec {
-  slug: Slug;
+  /** A block page has one example, named like the block. */
+  slug: Slug | BlockSlug;
   parts: Record<string, PartSelectors>;
   /** Parts to hover, focus and press, one element at a time. */
   interactive?: readonly string[];

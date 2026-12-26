@@ -41,32 +41,40 @@ async function run(command: string, args: string[], cwd: string, env = {}) {
 }
 
 async function serve(command: string, args: string[], cwd: string, port: number, env = {}) {
-  // Its own process group, so stopping it also stops the server the wrapper started.
-  const child = spawn(command, args, {
-    cwd,
-    env: { ...process.env, ...env },
-    stdio: "ignore",
-    detached: true,
-  });
-  const server = { url: `http://localhost:${port}`, stop: () => stopGroup(child) };
-  process.once("exit", server.stop);
-  await waitUntilReady(server.url, child);
-  return server;
+  let stopped = false;
+  let child: ChildProcess;
+  const start = () => {
+    // Its own process group, so stopping it also stops the server the wrapper started.
+    child = spawn(command, args, {
+      cwd,
+      env: { ...process.env, ...env },
+      stdio: "ignore",
+      detached: true,
+    });
+    // Under heavy load Node sometimes ends a server on a refused socket option.
+    child.once("exit", () => {
+      if (!stopped) start();
+    });
+  };
+  const stop = () => {
+    stopped = true;
+    if (child.exitCode !== null || child.pid === undefined) return;
+    try {
+      process.kill(-child.pid);
+    } catch {
+      // Already gone.
+    }
+  };
+  process.once("exit", stop);
+  start();
+  const url = `http://localhost:${port}`;
+  await waitUntilReady(url);
+  return { url, stop };
 }
 
-function stopGroup(child: ChildProcess) {
-  if (child.exitCode !== null || child.pid === undefined) return;
-  try {
-    process.kill(-child.pid);
-  } catch {
-    // Already gone.
-  }
-}
-
-async function waitUntilReady(url: string, child: ChildProcess) {
+export async function waitUntilReady(url: string) {
   const deadline = Date.now() + 30_000;
   while (Date.now() < deadline) {
-    if (child.exitCode !== null) throw new Error(`The server for ${url} exited`);
     try {
       await fetch(url);
       return;

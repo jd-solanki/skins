@@ -72,6 +72,16 @@ describe("comparePixels", () => {
     expect(comparePixels(edge(90), edge(160)).count).toBe(0);
   });
 
+  test("forgives a few differing pixels inside an icon, not a different icon", () => {
+    const blank = draw(() => 255);
+    const icon = { left: 0, top: 0, right: 12, bottom: 12 };
+    const few = draw((x, y) => (x === 6 && y === 6 ? 0 : 255));
+    const many = draw((x) => (x > 6 ? 0 : 255));
+    expect(comparePixels(blank, few, []).count).toBeGreaterThan(0);
+    expect(comparePixels(blank, few, [icon]).count).toBe(0);
+    expect(comparePixels(blank, many, [icon]).count).toBeGreaterThan(0);
+  });
+
   test("counts a flat colour that is slightly off", () => {
     const { count } = comparePixels(
       draw(() => 255),
