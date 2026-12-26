@@ -1,0 +1,61 @@
+{
+  "slug": "skeleton",
+  "examples": {
+    "compared": [
+      "Default",
+      "Avatar",
+      "Text",
+      "Image",
+      "Form"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 10,
+      "matchingStates": 0,
+      "checks": 550,
+      "matchingChecks": 416,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right"
+      ]
+    },
+    "config": {
+      "states": 10,
+      "matchingStates": 0,
+      "checks": 550,
+      "matchingChecks": 527,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right"
+      ]
+    },
+    "skin": {
+      "states": 10,
+      "matchingStates": 10,
+      "checks": 550,
+      "matchingChecks": 550,
+      "examplesAtParity": [
+        "Default",
+        "Avatar",
+        "Text",
+        "Image",
+        "Form"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

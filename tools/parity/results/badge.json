@@ -1,0 +1,95 @@
+{
+  "slug": "badge",
+  "examples": {
+    "compared": [
+      "Default",
+      "Secondary",
+      "Destructive",
+      "Outline",
+      "Ghost",
+      "Link",
+      "With Icon",
+      "Spinner",
+      "Invalid",
+      "As Link"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 104,
+      "matchingStates": 0,
+      "checks": 10072,
+      "matchingChecks": 5616,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 104,
+      "matchingStates": 0,
+      "checks": 10072,
+      "matchingChecks": 8682,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 104,
+      "matchingStates": 104,
+      "checks": 10072,
+      "matchingChecks": 10072,
+      "examplesAtParity": [
+        "Default",
+        "Secondary",
+        "Destructive",
+        "Outline",
+        "Ghost",
+        "Link",
+        "With Icon",
+        "Spinner",
+        "Invalid",
+        "As Link"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
