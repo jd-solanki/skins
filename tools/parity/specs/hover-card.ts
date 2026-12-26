@@ -1,7 +1,7 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
 /** How many triggers each example has. */
-const triggerCounts = { Default: 1, Sides: 4, Alignments: 3, "With Avatar": 1 };
+const triggerCounts = { Demo: 1, Sides: 4, Alignments: 3, "With Avatar": 1 };
 
 const content = { reference: '[data-slot="hover-card-content"]', skinned: '[data-slot="content"]' };
 

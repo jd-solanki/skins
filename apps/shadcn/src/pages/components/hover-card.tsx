@@ -9,25 +9,29 @@ const alignments = ["start", "center", "end"] as const;
 export default function HoverCardPage() {
   return (
     <ComponentPage slug="hover-card">
-      <Example name="Default">
+      <Example name="Demo" docs="hover-card-demo">
         <div className="flex justify-center">
           <HoverCard>
-            <HoverCardTrigger delay={10} render={<Button variant="link" />}>
+            <HoverCardTrigger delay={10} closeDelay={100} render={<Button variant="link" />}>
               Hover Here
             </HoverCardTrigger>
             <HoverCardContent className="flex w-64 flex-col gap-0.5">
               <div className="font-semibold">@nextjs</div>
-              <div>The React Framework, created and maintained by @vercel.</div>
+              <div>The React Framework – created and maintained by @vercel.</div>
               <div className="mt-1 text-xs text-muted-foreground">Joined December 2021</div>
             </HoverCardContent>
           </HoverCard>
         </div>
       </Example>
-      <Example name="Sides">
-        <div className="flex justify-center gap-2 py-32">
+      <Example name="Sides" docs="hover-card-sides">
+        <div className="flex flex-wrap justify-center gap-2 py-32">
           {sides.map((side) => (
             <HoverCard key={side}>
-              <HoverCardTrigger delay={10} render={<Button variant="outline" />}>
+              <HoverCardTrigger
+                delay={100}
+                closeDelay={100}
+                render={<Button variant="outline" className="capitalize" />}
+              >
                 {side}
               </HoverCardTrigger>
               <HoverCardContent side={side}>
