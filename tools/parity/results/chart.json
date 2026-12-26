@@ -23,8 +23,8 @@
     "stock": {
       "states": 42,
       "matchingStates": 0,
-      "checks": 13166,
-      "matchingChecks": 8772,
+      "checks": 13124,
+      "matchingChecks": 8730,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -54,8 +54,8 @@
     "config": {
       "states": 42,
       "matchingStates": 0,
-      "checks": 13746,
-      "matchingChecks": 10958,
+      "checks": 13704,
+      "matchingChecks": 10916,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -82,8 +82,8 @@
     "skin": {
       "states": 42,
       "matchingStates": 0,
-      "checks": 13746,
-      "matchingChecks": 12084,
+      "checks": 13704,
+      "matchingChecks": 12042,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -212,10 +212,10 @@
       "examples": [
         "Demo",
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top",
         "Donut"
@@ -227,8 +227,8 @@
         "light focus",
         "dark rest",
         "dark hover",
-        "dark focus",
-        "dark mobile chosen"
+        "dark mobile chosen",
+        "dark focus"
       ],
       "sample": {
         "reference": 133.2,
@@ -242,10 +242,10 @@
       "examples": [
         "Demo",
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top",
         "Donut"
@@ -257,8 +257,8 @@
         "light focus",
         "dark rest",
         "dark hover",
-        "dark focus",
-        "dark mobile chosen"
+        "dark mobile chosen",
+        "dark focus"
       ],
       "sample": {
         "reference": 413.52,
@@ -272,10 +272,10 @@
       "examples": [
         "Demo",
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top"
       ],
@@ -286,8 +286,8 @@
         "light focus",
         "dark rest",
         "dark hover",
-        "dark focus",
-        "dark mobile chosen"
+        "dark mobile chosen",
+        "dark focus"
       ],
       "sample": {
         "reference": 819.53,
@@ -320,11 +320,11 @@
       "property": "pixels",
       "examples": [
         "Demo",
-        "Your First Chart",
-        "Y Axis",
-        "Add a Grid",
-        "Add Tooltip",
         "Add an Axis",
+        "Y Axis",
+        "Your First Chart",
+        "Add Tooltip",
+        "Add a Grid",
         "Add Legend",
         "Legend On Top"
       ],
@@ -933,10 +933,10 @@
       "property": "x",
       "examples": [
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top"
       ],
@@ -959,10 +959,10 @@
       "property": "y",
       "examples": [
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top"
       ],
@@ -985,10 +985,10 @@
       "property": "textX",
       "examples": [
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top"
       ],
@@ -1011,10 +1011,10 @@
       "property": "textY",
       "examples": [
         "Stacked Area",
+        "Add an Axis",
         "Y Axis",
         "Line",
         "Add Tooltip",
-        "Add an Axis",
         "Add Legend",
         "Legend On Top"
       ],

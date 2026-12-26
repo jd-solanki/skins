@@ -79,10 +79,6 @@ export default defineParity({
       reference: ".recharts-legend-wrapper > div > div > div",
       skinned: '[data-ts-key="legend"] circle',
     },
-    gridLine: {
-      reference: ".recharts-cartesian-grid-horizontal line",
-      skinned: '[data-ts-key="grid"] line',
-    },
     tooltip,
     tooltipTitle: {
       reference: ".recharts-tooltip-wrapper > div > .font-medium",
