@@ -1,14 +1,18 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-/** How many items the menu of each example has. */
-const itemCounts = {
-  Default: 3,
-  Icons: 4,
-  Shortcuts: 3,
-  Checkboxes: 3,
-  Submenu: 3,
+/** The items to hover in each example, by their index. An item seen in one is left out of the next. */
+const hoveredItems: Record<string, readonly number[]> = {
+  Demo: [0, 1, 2, 3, 4, 5, 6, 7],
+  Submenu: [2],
+  Shortcuts: [4],
+  Groups: [4, 8],
+  Icons: [0, 3],
+  Checkboxes: [0],
+  Radio: [0, 3],
+  Destructive: [2],
+  "Disabled Checkbox": [1],
 };
-const examples = Object.keys(itemCounts);
+const examples = ["Basic", ...Object.keys(hoveredItems)];
 
 async function open({ page, example }: StateContext) {
   await example.getByText("Right click here").click({ button: "right" });
@@ -21,9 +25,9 @@ async function openSubmenu(context: StateContext) {
   await context.page.getByRole("menuitem", { name: "Save Page..." }).waitFor();
 }
 
-const hoverItems = Array.from({ length: Math.max(...Object.values(itemCounts)) }, (_, index) => ({
+const hoverItems = [...new Set(Object.values(hoveredItems).flat())].map((index) => ({
   name: `hover item ${index}`,
-  examples: examples.filter((name) => itemCounts[name as keyof typeof itemCounts] > index),
+  examples: examples.filter((name) => hoveredItems[name]?.includes(index)),
   enter: async (context: StateContext) => {
     await open(context);
     const item = context.page.locator('[role^="menuitem"]').nth(index);
@@ -32,6 +36,15 @@ const hoverItems = Array.from({ length: Math.max(...Object.values(itemCounts)) }
     if ((await item.getAttribute("aria-haspopup")) !== null) {
       await context.page.getByRole("menu").nth(1).waitFor();
     }
+  },
+}));
+
+const openSides = ["top", "right", "bottom", "left"].map((side) => ({
+  name: `open ${side}`,
+  examples: ["Sides"],
+  enter: async ({ page, example }: StateContext) => {
+    await example.getByText(`Right click (${side})`).click({ button: "right" });
+    await page.getByRole("menu").waitFor();
   },
 }));
 
@@ -60,7 +73,7 @@ export default defineParity({
       skinned: '[data-slot="itemLeadingIcon"]',
     },
     checkOrChevron: {
-      reference: '[role="menuitemcheckbox"] > span svg, [role="menuitem"] > .lucide-chevron-right',
+      reference: '[role^="menuitem"] > span svg, [role="menuitem"] > .lucide-chevron-right',
       skinned: '[data-slot="itemTrailingIcon"]',
     },
     shortcut: {
@@ -82,9 +95,18 @@ export default defineParity({
       },
     },
     ...hoverItems,
+    ...openSides,
+    {
+      name: "open, another radio item chosen",
+      examples: ["Radio"],
+      enter: async (context) => {
+        await open(context);
+        await context.page.locator('[role^="menuitem"]', { hasText: "Colm Tuite" }).click();
+      },
+    },
     {
       name: "press item",
-      examples: ["Default"],
+      examples: ["Basic"],
       enter: async (context) => {
         await open(context);
         await context.page.getByRole("menuitem").first().hover();
@@ -109,12 +131,22 @@ export default defineParity({
     },
     {
       name: "open at the right edge",
-      examples: ["Default"],
+      examples: ["Basic"],
       enter: async ({ page, example }) => {
         // Without this much room the menu has to open to the left of the pointer.
         await example.evaluate((node: HTMLElement) => (node.style.marginInlineStart = "680px"));
         await open({ app: "reference", page, example });
       },
+    },
+  ],
+  gaps: [
+    {
+      examples: ["Sides"],
+      states: ["top", "bottom", "left"],
+      parts: ["content", "item", "screenshot"],
+      properties: ["x", "y", "textX", "textY", "pixels"],
+      reason:
+        "Nuxt UI's context menu has no side to choose: Reka UI fixes it to the right of the pointer, and to the left only when there is no room. A class cannot know which side an example asks for.",
     },
   ],
 });
