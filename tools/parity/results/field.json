@@ -1,0 +1,98 @@
+{
+  "slug": "field",
+  "examples": {
+    "compared": [
+      "Default",
+      "Description",
+      "Textarea",
+      "Invalid",
+      "Disabled",
+      "Horizontal"
+    ],
+    "noCounterpart": {
+      "Fieldset": "Nuxt UI's FormField wraps one control. It has no fieldset, legend or field group.",
+      "Responsive": "Nuxt UI's FormField is vertical or horizontal. It cannot switch with the width of its container.",
+      "Hint and Required": "shadcn/ui's Field has no hint beside the label and no mark for a required field.",
+      "Size": "shadcn/ui's Field has one size, Nuxt UI's md."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 110,
+      "matchingStates": 0,
+      "checks": 20812,
+      "matchingChecks": 14649,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 110,
+      "matchingStates": 0,
+      "checks": 20812,
+      "matchingChecks": 18583,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 110,
+      "matchingStates": 110,
+      "checks": 20812,
+      "matchingChecks": 20812,
+      "examplesAtParity": [
+        "Default",
+        "Description",
+        "Textarea",
+        "Invalid",
+        "Disabled",
+        "Horizontal"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
