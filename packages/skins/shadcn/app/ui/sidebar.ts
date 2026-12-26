@@ -9,7 +9,11 @@ const propDefaults = {
 // A `block` button in the header or the footer is shadcn/ui's large menu button, which opens its team
 // switcher and its user menu. `:where` keeps the button's own classes stronger.
 const menuButton =
-  "[:where(&>.w-full)[data-slot=base]]:h-12 [:where(&>.w-full)[data-slot=base]]:justify-start [:where(&>.w-full)[data-slot=base]]:gap-2 [:where(&>.w-full)[data-slot=base]]:overflow-hidden [:where(&>.w-full)[data-slot=base]]:rounded-xl [:where(&>.w-full)[data-slot=base]]:border-0 [:where(&>.w-full)[data-slot=base]]:px-3 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=leadingIcon]:first-child]:ps-2.5 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=trailingIcon]:last-child]:pe-2.5 [:where(&>.w-full)[data-slot=base]]:font-normal [:where(&>.w-full)[data-slot=base]]:text-sidebar-foreground [:where(&>.w-full)[data-slot=base]]:hover:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:hover:text-sidebar-accent-foreground [:where(&>.w-full)[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&>.w-full)[data-slot=base]]:active:translate-y-0 [:where(&>.w-full)[data-slot=base]]:active:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:active:text-sidebar-accent-foreground group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:size-8 group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:p-0";
+  "[:where(&>.w-full)[data-slot=base]]:h-12 [:where(&>.w-full)[data-slot=base]]:justify-start [:where(&>.w-full)[data-slot=base]]:text-start [:where(&>.w-full)[data-slot=base]]:gap-2 [:where(&>.w-full)[data-slot=base]]:overflow-hidden [:where(&>.w-full)[data-slot=base]]:rounded-xl [:where(&>.w-full)[data-slot=base]]:border-0 [:where(&>.w-full)[data-slot=base]]:px-3 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=leadingIcon]:first-child]:ps-2.5 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=trailingIcon]:last-child]:pe-2.5 [:where(&>.w-full)[data-slot=base]]:font-normal [:where(&>.w-full)[data-slot=base]]:text-sidebar-foreground [:where(&>.w-full)[data-slot=base]]:hover:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:hover:text-sidebar-accent-foreground [:where(&>.w-full)[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&>.w-full)[data-slot=base]]:active:not-aria-[haspopup]:translate-y-0 [:where(&>.w-full)[data-slot=base]]:active:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:active:text-sidebar-accent-foreground group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:size-8 group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:p-0";
+
+// A `block` button that opens a Collapsible in the body is shadcn/ui's group label as its trigger.
+const groupTrigger =
+  "[:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:rounded-xl [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:border-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:px-3 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:hover:bg-sidebar-accent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:active:not-aria-[haspopup]:translate-y-0 [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:not-hover:bg-transparent [:where(&_.w-full[aria-expanded]:not([aria-haspopup]))[data-slot=base]]:aria-expanded:hover:text-sidebar-accent-foreground";
 
 /** The menu inside is a vertical NavigationMenu, so its look is in `navigation-menu.ts`. */
 export const sidebar = {
@@ -19,7 +23,10 @@ export const sidebar = {
     header: ["min-h-0 flex-col items-stretch gap-2 p-2 [--radius:var(--radius-xl)]", menuButton],
     // The gap is shadcn/ui's between two groups, with the padding of both.
     // shadcn/ui's separator runs to the edge of the sidebar.
-    body: "gap-6 p-2 [--radius:var(--radius-xl)] [scrollbar-width:none] [&_[data-slot=separator]]:-me-2",
+    body: [
+      "gap-6 p-2 [--radius:var(--radius-xl)] [scrollbar-width:none] [&_[data-slot=separator]]:-me-2",
+      groupTrigger,
+    ],
     footer: ["flex-col items-stretch gap-2 p-2", menuButton],
     rail: "after:w-[2px] hover:after:bg-sidebar-border",
   },

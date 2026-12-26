@@ -1,0 +1,84 @@
+{
+  "slug": "sidebar-03",
+  "examples": {
+    "compared": [
+      "sidebar-03"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 34,
+      "matchingStates": 0,
+      "checks": 49980,
+      "matchingChecks": 31714,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontWeight",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 34,
+      "matchingStates": 0,
+      "checks": 49980,
+      "matchingChecks": 39969,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 34,
+      "matchingStates": 34,
+      "checks": 49980,
+      "matchingChecks": 49980,
+      "examplesAtParity": [
+        "sidebar-03"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "The link of the breadcrumb. The block shows its item with `md:block`, which leaves shadcn/ui's link inline, so its box is as tall as the letters (17px). Nuxt UI's link is a flex box, as tall as the line (20px). The text is at the same place, and only the focus outline shows the box."
+  ],
+  "remaining": []
+}
