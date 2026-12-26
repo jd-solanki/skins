@@ -1,0 +1,87 @@
+{
+  "slug": "signup-04",
+  "examples": {
+    "compared": [
+      "signup-04"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 46,
+      "matchingStates": 0,
+      "checks": 31004,
+      "matchingChecks": 21158,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 46,
+      "matchingStates": 0,
+      "checks": 31004,
+      "matchingChecks": 26800,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 46,
+      "matchingStates": 46,
+      "checks": 31004,
+      "matchingChecks": 31004,
+      "examplesAtParity": [
+        "signup-04"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui draws one line and covers it with the padded, filled label of the separator. Nuxt UI draws a line on each side of the label, so it needs no fill and its space is a margin."
+  ],
+  "remaining": []
+}
