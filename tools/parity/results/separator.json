@@ -2,8 +2,7 @@
   "slug": "separator",
   "examples": {
     "compared": [
-      "Default",
-      "Between Text",
+      "Demo",
       "Vertical",
       "Menu",
       "List"
@@ -15,10 +14,10 @@
   },
   "modes": {
     "stock": {
-      "states": 10,
+      "states": 8,
       "matchingStates": 0,
-      "checks": 226,
-      "matchingChecks": 196,
+      "checks": 188,
+      "matchingChecks": 162,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -30,10 +29,10 @@
       ]
     },
     "config": {
-      "states": 10,
-      "matchingStates": 1,
-      "checks": 262,
-      "matchingChecks": 249,
+      "states": 8,
+      "matchingStates": 0,
+      "checks": 260,
+      "matchingChecks": 245,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -42,13 +41,12 @@
       ]
     },
     "skin": {
-      "states": 10,
-      "matchingStates": 10,
-      "checks": 262,
-      "matchingChecks": 262,
+      "states": 8,
+      "matchingStates": 8,
+      "checks": 260,
+      "matchingChecks": 260,
       "examplesAtParity": [
-        "Default",
-        "Between Text",
+        "Demo",
         "Vertical",
         "Menu",
         "List"
