@@ -1,0 +1,105 @@
+{
+  "slug": "input-group",
+  "examples": {
+    "compared": [
+      "Icon",
+      "Text",
+      "Button",
+      "Loading",
+      "Disabled",
+      "Invalid",
+      "Textarea",
+      "Textarea With Icon"
+    ],
+    "noCounterpart": {
+      "Input With Rows": "Nuxt UI's Input places its slots only beside the text, never above or below it.",
+      "Size": "shadcn/ui's Input Group has one size, Nuxt UI's md."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 116,
+      "matchingStates": 0,
+      "checks": 21188,
+      "matchingChecks": 12700,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 116,
+      "matchingStates": 0,
+      "checks": 21188,
+      "matchingChecks": 19067,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 116,
+      "matchingStates": 116,
+      "checks": 21188,
+      "matchingChecks": 21188,
+      "examplesAtParity": [
+        "Icon",
+        "Text",
+        "Button",
+        "Loading",
+        "Disabled",
+        "Invalid",
+        "Textarea",
+        "Textarea With Icon"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

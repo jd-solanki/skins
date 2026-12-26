@@ -1,4 +1,5 @@
 import type { SkinConfig } from "../../types";
+import { addon, control, group, invalidGroup } from "./input-group";
 
 export const input = {
   slots: {
@@ -41,6 +42,62 @@ export const input = {
       highlight: true,
       class:
         "border-destructive ring-3 ring-destructive/20 [--tw-ring-inset:initial]! dark:border-destructive/50 dark:ring-destructive/40",
+    },
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      leading: true,
+      class: {
+        root: group,
+        base: [control, "-my-px ps-1.5"],
+        leading: [
+          addon,
+          "order-first -my-2 ps-2 has-[>button]:ms-[-0.3rem] has-[>kbd]:ms-[-0.15rem]",
+        ],
+      },
+    },
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      trailing: true,
+      class: {
+        root: group,
+        base: [control, "-my-px pe-1.5"],
+        trailing: [
+          addon,
+          "order-last -my-2 pe-2 has-[>button]:me-[-0.3rem] has-[>kbd]:me-[-0.15rem]",
+        ],
+      },
+    },
+    {
+      color: "error",
+      highlight: true,
+      variant: "outline",
+      leading: true,
+      class: { root: invalidGroup },
+    },
+    {
+      color: "error",
+      highlight: true,
+      variant: "outline",
+      trailing: true,
+      class: { root: invalidGroup },
+    },
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      fieldGroup: "horizontal",
+      class: {
+        root: "not-only:first:rounded-e-none not-only:last:rounded-s-none not-last:not-first:rounded-none",
+      },
+    },
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      fieldGroup: "vertical",
+      class: {
+        root: "not-only:first:rounded-b-none not-only:last:rounded-t-none not-last:not-first:rounded-none",
+      },
     },
   ],
 } satisfies SkinConfig["input"];

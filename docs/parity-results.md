@@ -17,7 +17,11 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 | [Checkbox](#checkbox) | 58% | 84% | 100% | 86 of 90 | 6 of 7 | No | 1 |
 | [Dialog](#dialog) | 58% | 85% | 99% | 50 of 58 | 3 of 7 | No | 1 |
 | [Dropdown Menu](#dropdown-menu) | 57% | 79% | 99% | 88 of 112 | 0 of 8 | No | 3 |
+| [Field](#field) | 70% | 89% | 100% | 110 of 110 | 6 of 6 | No | 0 |
 | [Input](#input) | 52% | 79% | 100% | 72 of 72 | 7 of 7 | No | 0 |
+| [Input Group](#input-group) | 59% | 89% | 100% | 116 of 116 | 8 of 8 | No | 0 |
+| [Input OTP](#input-otp) | 43% | 62% | 78% | 0 of 42 | 0 of 6 | No | 6 |
+| [Progress](#progress) | 82% | 91% | 96% | 0 of 8 | 0 of 4 | No | 1 |
 | [Radio Group](#radio-group) | 68% | 88% | 100% | 150 of 158 | 5 of 7 | No | 1 |
 | [Select](#select) | 62% | 80% | 99% | 118 of 126 | 8 of 10 | Yes | 3 |
 | [Separator](#separator) | 86% | 95% | 100% | 10 of 10 | 5 of 5 | No | 0 |
@@ -121,6 +125,19 @@ No counterpart:
 
 - Radio Group: Nuxt UI's menu has no radio item. Checkbox items with one checked stand in for it.
 
+### Field
+
+Nuxt UI: FormField. Examples: Default, Description, Textarea, Invalid, Disabled, Horizontal.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, placeholderColor, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, width.
+
+No counterpart:
+
+- Fieldset: Nuxt UI's FormField wraps one control. It has no fieldset, legend or field group.
+- Responsive: Nuxt UI's FormField is vertical or horizontal. It cannot switch with the width of its container.
+- Hint and Required: shadcn/ui's Field has no hint beside the label and no mark for a required field.
+- Size: shadcn/ui's Field has one size, Nuxt UI's md.
+
 ### Input
 
 Nuxt UI: Input. Examples: Default, With Value, Password, File, Width, Disabled, Invalid.
@@ -131,6 +148,55 @@ No counterpart:
 
 - With Icon: shadcn/ui's Input takes no icon. Its Input Group, a separate component, adds one.
 - Size: shadcn/ui's Input has one size, Nuxt UI's md.
+
+### Input Group
+
+Nuxt UI: Input, Textarea. Examples: Icon, Text, Button, Loading, Disabled, Invalid, Textarea, Textarea With Icon.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, contentX, fontFamily, pixels, placeholderColor, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
+
+No counterpart:
+
+- Input With Rows: Nuxt UI's Input places its slots only beside the text, never above or below it.
+- Size: shadcn/ui's Input Group has one size, Nuxt UI's md.
+
+### Input OTP
+
+Nuxt UI: PinInput. Examples: Default, With Value, Separator, Pairs, Disabled, Invalid.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, contentX, fontFamily, fontSize, fontWeight, letterSpacing, lineHeight, pixels, placeholderColor, shadow, textDecoration, textHeight, textWidth, textX, textY.
+
+Gaps:
+
+- shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots.
+- An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character.
+- shadcn/ui draws its own caret in the empty slot, 16px high. Nuxt UI shows the browser's caret there, which screenshots leave out. No other pixel differs.
+- shadcn/ui draws the error ring around a group of slots. Nuxt UI has no element for that group, so the skin draws the ring on the slots and clips it to the outside of the group.
+- Three edge pixels on the round corner of a group, shaded differently because the skin clips the ring there.
+- shadcn/ui stacks two translucent rings on the focused slot of an invalid group: its own, over the one of the group. Nuxt UI has one element for both, so the ring there is lighter.
+
+No counterpart:
+
+- Size: shadcn/ui's Input OTP has one size, Nuxt UI's md.
+- Masked: shadcn/ui's Input OTP always shows what the user typed.
+
+### Progress
+
+Nuxt UI: Progress. Examples: Default, Width, Empty and Full, With Value.
+
+With the app config only, these still differ: background, count, fontFamily, pixels, textWidth, textX, width, x.
+
+Gaps:
+
+- No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured.
+
+No counterpart:
+
+- With Label: Nuxt UI's Progress has no label. Its status slot takes free content, which the app has to style.
+- Indeterminate: shadcn/ui's bar stays empty while the value is unknown. Nuxt UI animates it.
+- Steps: shadcn/ui's Progress has no named steps.
+- Size: shadcn/ui's Progress has one size, Nuxt UI's md.
+- Vertical: shadcn/ui's Progress is horizontal only.
 
 ### Radio Group
 
@@ -236,44 +302,6 @@ Nuxt UI: Tooltip. Examples: Default, Sides, Icon Button, Long Text, Disabled But
 With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
 
 ## Not compared
-
-Both libraries have these, but there is no component page for them yet:
-
-- Alert Dialog (Modal)
-- Attachment (ChatAttachment)
-- Breadcrumb (Breadcrumb)
-- Bubble (ChatMessage)
-- Button Group (FieldGroup)
-- Calendar (Calendar)
-- Carousel (Carousel)
-- Chart (Chart)
-- Collapsible (Collapsible)
-- Combobox (InputMenu, SelectMenu)
-- Command (CommandPalette)
-- Context Menu (ContextMenu)
-- Data Table (Table)
-- Date Picker (Popover, Calendar)
-- Drawer (Drawer)
-- Empty (Empty)
-- Field (FormField)
-- Hover Card (Popover)
-- Input Group (Input, Textarea)
-- Input OTP (PinInput)
-- Kbd (Kbd)
-- Message (ChatMessage)
-- Message Scroller (ChatMessages)
-- Navigation Menu (NavigationMenu)
-- Pagination (Pagination)
-- Popover (Popover)
-- Progress (Progress)
-- Resizable (Splitter)
-- Scroll Area (ScrollArea)
-- Sheet (Slideover)
-- Sidebar (Sidebar, NavigationMenu)
-- Toast (Toast)
-- Toggle (Toggle)
-- Toggle Group (ToggleGroup)
-- Trace (ChatTool, ChatReasoning)
 
 Only shadcn/ui has these:
 

@@ -1,4 +1,5 @@
 import type { SkinConfig } from "../../types";
+import { addon, control, group, invalidGroup } from "./input-group";
 
 export const textarea = {
   slots: {
@@ -36,6 +37,47 @@ export const textarea = {
       highlight: true,
       class:
         "border-destructive ring-3 ring-destructive/20 [--tw-ring-inset:initial]! dark:border-destructive/50 dark:ring-destructive/40",
+    },
+    // As in shadcn/ui, content takes a row above or below the text. An icon stays beside it.
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      leading: true,
+      class: {
+        root: [group, "flex-wrap"],
+        base: [control, "ps-2.5 py-2"],
+        leading: [
+          addon,
+          "order-first w-full justify-start px-2.5 pt-2 has-[>[data-slot^=leading]]:w-auto has-[>[data-slot^=leading]]:py-1.5 has-[>[data-slot^=leading]]:ps-2 has-[>[data-slot^=leading]]:pe-0",
+        ],
+      },
+    },
+    {
+      color: ["primary", "neutral", "error"],
+      variant: "outline",
+      trailing: true,
+      class: {
+        root: [group, "flex-wrap"],
+        base: [control, "pe-2.5 py-2"],
+        trailing: [
+          addon,
+          "order-last w-full justify-start px-2.5 pb-2 has-[>[data-slot^=trailing]]:w-auto has-[>[data-slot^=trailing]]:py-1.5 has-[>[data-slot^=trailing]]:ps-0 has-[>[data-slot^=trailing]]:pe-2",
+        ],
+      },
+    },
+    {
+      color: "error",
+      highlight: true,
+      variant: "outline",
+      leading: true,
+      class: { root: invalidGroup },
+    },
+    {
+      color: "error",
+      highlight: true,
+      variant: "outline",
+      trailing: true,
+      class: { root: invalidGroup },
     },
   ],
 } satisfies SkinConfig["textarea"];
