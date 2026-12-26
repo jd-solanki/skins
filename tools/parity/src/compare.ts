@@ -1,4 +1,4 @@
-import type { ElementLook, Snapshot } from "./snapshot.ts";
+import type { Snapshot } from "./snapshot.ts";
 import type { Gap } from "./spec.ts";
 
 export interface Difference {
@@ -15,6 +15,8 @@ export type Comparison = Pick<Difference, "part" | "property" | "reference" | "s
 
 /** Layout rounds to device pixels, so a smaller shift cannot be seen. */
 const PIXEL_TOLERANCE = 0.5;
+/** Opacity runs from 0 to 1, where half a pixel would hide any difference. */
+const OPACITY_TOLERANCE = 0.01;
 /** Canvas readback rounds each channel. */
 const CHANNEL_TOLERANCE = 1;
 
@@ -26,7 +28,7 @@ export function compareSnapshots(
   const differences: Comparison[] = [];
   const check = (comparison: Comparison) => {
     checks++;
-    if (!isSameValue(comparison.reference, comparison.skinned)) differences.push(comparison);
+    if (!isSameValue(comparison)) differences.push(comparison);
   };
 
   for (const [part, referenceLooks] of Object.entries(reference)) {
@@ -45,10 +47,11 @@ export function compareSnapshots(
   return { checks, differences };
 }
 
-function isSameValue(reference: ElementLook[string] | undefined, skinned: typeof reference) {
+function isSameValue({ property, reference, skinned }: Comparison) {
   if (reference === skinned) return true;
   if (typeof reference === "number" && typeof skinned === "number") {
-    return Math.abs(reference - skinned) <= PIXEL_TOLERANCE;
+    const tolerance = property === "opacity" ? OPACITY_TOLERANCE : PIXEL_TOLERANCE;
+    return Math.abs(reference - skinned) <= tolerance;
   }
   if (typeof reference === "string" && typeof skinned === "string") {
     return isSameColorText(reference, skinned);

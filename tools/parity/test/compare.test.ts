@@ -15,6 +15,10 @@ describe("compareSnapshots", () => {
     expect(differingProperties({ x: 10, y: 10 }, { x: 10.4, y: 11 })).toEqual(["y"]);
   });
 
+  test("does not take a faded element for an opaque one", () => {
+    expect(differingProperties({ opacity: 0.5 }, { opacity: 1 })).toEqual(["opacity"]);
+  });
+
   test("accepts canvas rounding inside a colour only", () => {
     const border = (width: number, channel: number) =>
       `${width}px solid [${channel} 0 0 / ${channel} 0 0]`;
