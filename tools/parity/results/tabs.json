@@ -16,7 +16,7 @@
       "states": 98,
       "matchingStates": 0,
       "checks": 18528,
-      "matchingChecks": 11456,
+      "matchingChecks": 11442,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -27,6 +27,7 @@
         "fontSize",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",
@@ -93,13 +94,33 @@
   "remaining": [
     {
       "part": "trigger",
+      "property": "background",
+      "examples": [
+        "Default",
+        "Icons",
+        "Vertical"
+      ],
+      "states": [
+        "light press-inactive",
+        "light focus-inactive",
+        "dark press-inactive",
+        "dark focus-inactive"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 255 255 255]",
+        "skinned": "[255 255 255 / 0 0 0]"
+      },
+      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
+    },
+    {
+      "part": "trigger",
       "property": "color",
       "examples": [
-        "Line",
-        "Vertical",
+        "Default",
         "Vertical Line",
+        "Line",
         "Icons",
-        "Default"
+        "Vertical"
       ],
       "states": [
         "light press-inactive",
@@ -117,9 +138,9 @@
       "part": "activeTrigger",
       "property": "x",
       "examples": [
+        "Default",
         "Line",
-        "Icons",
-        "Default"
+        "Icons"
       ],
       "states": [
         "light press-inactive",
@@ -129,7 +150,7 @@
       ],
       "sample": {
         "reference": 43,
-        "skinned": 124.53
+        "skinned": 120.53
       },
       "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
     },
@@ -137,9 +158,9 @@
       "part": "activeTrigger",
       "property": "width",
       "examples": [
+        "Default",
         "Line",
-        "Icons",
-        "Default"
+        "Icons"
       ],
       "states": [
         "light press-inactive",
@@ -157,9 +178,9 @@
       "part": "activeTrigger",
       "property": "textX",
       "examples": [
+        "Default",
         "Line",
-        "Icons",
-        "Default"
+        "Icons"
       ],
       "states": [
         "light press-inactive",
@@ -169,7 +190,7 @@
       ],
       "sample": {
         "reference": 50,
-        "skinned": 131.53
+        "skinned": 127.53
       },
       "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
     },
@@ -177,11 +198,11 @@
       "part": "activeTrigger",
       "property": "textWidth",
       "examples": [
-        "Line",
-        "Vertical",
+        "Default",
         "Vertical Line",
+        "Line",
         "Icons",
-        "Default"
+        "Vertical"
       ],
       "states": [
         "light press-inactive",
@@ -196,15 +217,34 @@
       "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
     },
     {
+      "part": "content",
+      "property": "textWidth",
+      "examples": [
+        "Default",
+        "Vertical"
+      ],
+      "states": [
+        "light press-inactive",
+        "light focus-inactive",
+        "dark press-inactive",
+        "dark focus-inactive"
+      ],
+      "sample": {
+        "reference": 183.8,
+        "skinned": 159.86
+      },
+      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
+    },
+    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Line",
-        "Disabled",
-        "Vertical",
+        "Default",
         "Vertical Line",
+        "Disabled",
+        "Line",
         "Icons",
-        "Default"
+        "Vertical"
       ],
       "states": [
         "light press-inactive",
@@ -216,7 +256,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 497
+        "skinned": 3531
       },
       "gap": "The pixels of the gaps above."
     },
@@ -224,11 +264,11 @@
       "part": "activeTrigger",
       "property": "shadow",
       "examples": [
-        "Line",
-        "Vertical",
+        "Default",
         "Vertical Line",
+        "Line",
         "Icons",
-        "Default"
+        "Vertical"
       ],
       "states": [
         "light focus-inactive",
@@ -244,11 +284,11 @@
       "part": "activeTrigger",
       "property": "outline",
       "examples": [
-        "Line",
-        "Vertical",
+        "Default",
         "Vertical Line",
+        "Line",
         "Icons",
-        "Default"
+        "Vertical"
       ],
       "states": [
         "light focus-inactive",
@@ -257,6 +297,44 @@
       "sample": {
         "reference": "none",
         "skinned": "1px solid 0px [161 161 161 / 161 161 161]"
+      },
+      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
+    },
+    {
+      "part": "activeTrigger",
+      "property": "y",
+      "examples": [
+        "Vertical Line",
+        "Vertical"
+      ],
+      "states": [
+        "light press-inactive",
+        "light focus-inactive",
+        "dark press-inactive",
+        "dark focus-inactive"
+      ],
+      "sample": {
+        "reference": 44,
+        "skinned": 74
+      },
+      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
+    },
+    {
+      "part": "activeTrigger",
+      "property": "textY",
+      "examples": [
+        "Vertical Line",
+        "Vertical"
+      ],
+      "states": [
+        "light press-inactive",
+        "light focus-inactive",
+        "dark press-inactive",
+        "dark focus-inactive"
+      ],
+      "sample": {
+        "reference": 48,
+        "skinned": 78
       },
       "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
     },
@@ -293,101 +371,6 @@
       "gap": "Base UI keeps a disabled tab focusable, so it can show a focus ring. Reka UI sets the native disabled attribute, and the browser never focuses it."
     },
     {
-      "part": "root",
-      "property": "textWidth",
-      "examples": [
-        "Vertical"
-      ],
-      "states": [
-        "light press-inactive",
-        "light focus-inactive",
-        "dark press-inactive",
-        "dark focus-inactive"
-      ],
-      "sample": {
-        "reference": 351.81,
-        "skinned": 301.06
-      },
-      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
-    },
-    {
-      "part": "trigger",
-      "property": "background",
-      "examples": [
-        "Vertical",
-        "Icons",
-        "Default"
-      ],
-      "states": [
-        "light press-inactive",
-        "light focus-inactive",
-        "dark press-inactive",
-        "dark focus-inactive"
-      ],
-      "sample": {
-        "reference": "[255 255 255 / 255 255 255]",
-        "skinned": "[255 255 255 / 0 0 0]"
-      },
-      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
-    },
-    {
-      "part": "activeTrigger",
-      "property": "y",
-      "examples": [
-        "Vertical",
-        "Vertical Line"
-      ],
-      "states": [
-        "light press-inactive",
-        "light focus-inactive",
-        "dark press-inactive",
-        "dark focus-inactive"
-      ],
-      "sample": {
-        "reference": 44,
-        "skinned": 70
-      },
-      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
-    },
-    {
-      "part": "activeTrigger",
-      "property": "textY",
-      "examples": [
-        "Vertical",
-        "Vertical Line"
-      ],
-      "states": [
-        "light press-inactive",
-        "light focus-inactive",
-        "dark press-inactive",
-        "dark focus-inactive"
-      ],
-      "sample": {
-        "reference": 48,
-        "skinned": 74
-      },
-      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
-    },
-    {
-      "part": "content",
-      "property": "textWidth",
-      "examples": [
-        "Vertical",
-        "Default"
-      ],
-      "states": [
-        "light press-inactive",
-        "light focus-inactive",
-        "dark press-inactive",
-        "dark focus-inactive"
-      ],
-      "sample": {
-        "reference": 241.72,
-        "skinned": 190.97
-      },
-      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
-    },
-    {
       "part": "icon",
       "property": "color",
       "examples": [
@@ -419,6 +402,24 @@
         "skinned": 14
       },
       "gap": "An inactive tab's icon is translucent in light mode. shadcn/ui draws an SVG whose strokes darken where they overlap; Nuxt UI paints the icon as one mask, which stays even."
+    },
+    {
+      "part": "root",
+      "property": "textWidth",
+      "examples": [
+        "Vertical"
+      ],
+      "states": [
+        "light press-inactive",
+        "light focus-inactive",
+        "dark press-inactive",
+        "dark focus-inactive"
+      ],
+      "sample": {
+        "reference": 351.81,
+        "skinned": 301.06
+      },
+      "gap": "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus."
     }
   ]
 }

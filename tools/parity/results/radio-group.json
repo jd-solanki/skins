@@ -17,7 +17,7 @@
       "states": 158,
       "matchingStates": 0,
       "checks": 30136,
-      "matchingChecks": 20796,
+      "matchingChecks": 20676,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -30,6 +30,7 @@
         "fontWeight",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",
@@ -74,47 +75,23 @@
     },
     "skin": {
       "states": 158,
-      "matchingStates": 134,
+      "matchingStates": 150,
       "checks": 30136,
       "matchingChecks": 30136,
       "examplesAtParity": [
         "Default",
+        "Description",
+        "Fieldset",
         "Choice Card",
         "Invalid"
       ],
       "differingProperties": [
-        "pixels",
         "state"
       ]
     }
   },
   "beyondAppConfig": [],
   "remaining": [
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Fieldset",
-        "Description"
-      ],
-      "states": [
-        "light focus control 0",
-        "light hover control 1",
-        "light focus control 1",
-        "light hover control 2",
-        "light focus control 2",
-        "dark focus control 1",
-        "dark hover control 2",
-        "dark focus control 2",
-        "dark focus control 0",
-        "dark hover control 1"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1771
-      },
-      "gap": "The sweep presses one radio, releases elsewhere, then moves on to the next. A drag that starts on Base UI's span selects the text it passes; one that starts on Reka UI's button does not. No CSS lets a button start a selection."
-    },
     {
       "part": "example",
       "property": "state",

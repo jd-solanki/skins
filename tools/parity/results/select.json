@@ -20,7 +20,7 @@
       "states": 126,
       "matchingStates": 0,
       "checks": 27686,
-      "matchingChecks": 17427,
+      "matchingChecks": 17361,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -34,6 +34,7 @@
         "fontWeight",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",
@@ -54,7 +55,7 @@
       "states": 126,
       "matchingStates": 0,
       "checks": 27686,
-      "matchingChecks": 22340,
+      "matchingChecks": 22342,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -140,10 +141,10 @@
         "light open",
         "light open, scrolled to the end",
         "light reopened on the second item",
-        "dark reopened on the second item",
         "dark press trigger 0",
         "dark open",
-        "dark open, scrolled to the end"
+        "dark open, scrolled to the end",
+        "dark reopened on the second item"
       ],
       "sample": {
         "reference": 0,

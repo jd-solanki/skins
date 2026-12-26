@@ -53,7 +53,7 @@
       "states": 58,
       "matchingStates": 0,
       "checks": 14570,
-      "matchingChecks": 12508,
+      "matchingChecks": 12530,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -94,9 +94,7 @@
       ]
     }
   },
-  "beyondAppConfig": [
-    "In dark mode, an outline button that has its dialog open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`."
-  ],
+  "beyondAppConfig": [],
   "remaining": [
     {
       "part": "footerButton",

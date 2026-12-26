@@ -17,7 +17,7 @@
       "states": 90,
       "matchingStates": 0,
       "checks": 9352,
-      "matchingChecks": 5510,
+      "matchingChecks": 5460,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -31,6 +31,7 @@
         "fontWeight",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",

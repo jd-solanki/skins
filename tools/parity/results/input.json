@@ -20,7 +20,7 @@
       "states": 72,
       "matchingStates": 0,
       "checks": 2718,
-      "matchingChecks": 1434,
+      "matchingChecks": 1414,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -31,6 +31,7 @@
         "color",
         "contentX",
         "fontFamily",
+        "opacity",
         "outline",
         "pixels",
         "placeholderColor",

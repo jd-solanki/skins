@@ -17,7 +17,7 @@
       "states": 44,
       "matchingStates": 0,
       "checks": 10424,
-      "matchingChecks": 6403,
+      "matchingChecks": 6301,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -30,6 +30,7 @@
         "fontSize",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",
@@ -97,8 +98,8 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "With Link",
-        "Destructive"
+        "Destructive",
+        "With Link"
       ],
       "states": [
         "light rest",

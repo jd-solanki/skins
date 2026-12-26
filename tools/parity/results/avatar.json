@@ -94,22 +94,6 @@
   "beyondAppConfig": [],
   "remaining": [
     {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Group Count with Icon"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 2
-      },
-      "gap": "Two pixels of the plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
-    },
-    {
       "part": "group",
       "property": "textY",
       "examples": [
@@ -284,6 +268,22 @@
         "skinned": 242
       },
       "gap": "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group Count with Icon"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2
+      },
+      "gap": "Two pixels of the plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
     }
   ]
 }

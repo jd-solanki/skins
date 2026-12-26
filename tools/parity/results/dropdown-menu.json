@@ -20,7 +20,7 @@
       "states": 112,
       "matchingStates": 0,
       "checks": 23354,
-      "matchingChecks": 13375,
+      "matchingChecks": 13323,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -35,6 +35,7 @@
         "height",
         "letterSpacing",
         "lineHeight",
+        "opacity",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
@@ -54,7 +55,7 @@
       "states": 112,
       "matchingStates": 0,
       "checks": 23354,
-      "matchingChecks": 18570,
+      "matchingChecks": 18610,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -91,9 +92,7 @@
       ]
     }
   },
-  "beyondAppConfig": [
-    "In dark mode, an outline button that has its menu open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`."
-  ],
+  "beyondAppConfig": [],
   "remaining": [
     {
       "part": "screenshot",
@@ -145,14 +144,14 @@
       "part": "trigger",
       "property": "background",
       "examples": [
-        "Default",
-        "Long Text",
-        "Destructive",
-        "Checkboxes",
         "Icons",
         "Submenu",
+        "Destructive",
+        "Checkboxes With Icons",
+        "Default",
+        "Long Text",
         "Shortcuts",
-        "Checkboxes With Icons"
+        "Checkboxes"
       ],
       "states": [
         "dark open by pointer"
@@ -167,12 +166,12 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
+        "Icons",
+        "Submenu",
+        "Destructive",
         "Default",
         "Long Text",
-        "Destructive",
-        "Checkboxes",
-        "Icons",
-        "Submenu"
+        "Checkboxes"
       ],
       "states": [
         "dark open by pointer"

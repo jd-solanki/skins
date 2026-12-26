@@ -16,12 +16,13 @@
       "states": 82,
       "matchingStates": 0,
       "checks": 7338,
-      "matchingChecks": 5411,
+      "matchingChecks": 5393,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
         "count",
         "height",
+        "opacity",
         "outline",
         "pixels",
         "radius-bottom-left",
@@ -38,7 +39,7 @@
       "states": 82,
       "matchingStates": 0,
       "checks": 7842,
-      "matchingChecks": 7562,
+      "matchingChecks": 7540,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -48,20 +49,67 @@
     },
     "skin": {
       "states": 82,
-      "matchingStates": 82,
+      "matchingStates": 60,
       "checks": 7842,
-      "matchingChecks": 7842,
+      "matchingChecks": 7820,
       "examplesAtParity": [
-        "Default",
-        "Range",
-        "Multiple",
-        "Minimum and Maximum",
-        "Vertical",
         "Disabled"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "pixels",
+        "shadow"
+      ]
     }
   },
   "beyondAppConfig": [],
-  "remaining": []
+  "remaining": [
+    {
+      "part": "thumb",
+      "property": "shadow",
+      "examples": [
+        "Minimum and Maximum",
+        "Default",
+        "Vertical",
+        "Range",
+        "Multiple"
+      ],
+      "states": [
+        "light focus thumb 0",
+        "light focus thumb 1",
+        "light focus thumb 2",
+        "dark focus thumb 0",
+        "dark focus thumb 1",
+        "dark focus thumb 2"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 1px [229 229 229 / 0 0 0], 0px 4px 6px -1px [229 229 229 / 0 0 0], 0px 2px 4px -2px [229 229 229 / 0 0 0]",
+        "skinned": "0px 0px 0px 4px [227 227 227 / 49 49 49], 0px 4px 6px -1px [229 229 229 / 0 0 0], 0px 2px 4px -2px [229 229 229 / 0 0 0]"
+      },
+      "gap": "On purpose: shadcn/ui's thumb has a focus ring in its classes, but Base UI focuses an input inside the thumb, so the ring never shows. The skin shows it, because without it keyboard users cannot see where they are."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Minimum and Maximum",
+        "Default",
+        "Vertical",
+        "Range",
+        "Multiple"
+      ],
+      "states": [
+        "light focus thumb 0",
+        "light focus thumb 1",
+        "light focus thumb 2",
+        "dark focus thumb 0",
+        "dark focus thumb 1",
+        "dark focus thumb 2"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 191
+      },
+      "gap": "The pixels of the gaps above."
+    }
+  ]
 }
