@@ -1,0 +1,243 @@
+{
+  "skills": {
+    "audit-project-context": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "3b735e8db40b192bf71a1501d19154e9c2bdf47fe61fb7ac34340076e51ae315",
+      "skillPath": "skills/context-engineering/audit-project-context/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "capture-media": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "79f0af3610aef7ae01baadafd21166cfc3da9851b941993a499bb71fef74f5b4",
+      "skillPath": "skills/qa/capture-media/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "clean-code": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "8054672ffca206bce7898b7f88e77364cf590650b009efa363b88e2ce57bca96",
+      "skillPath": "skills/coding/clean-code/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "code-organisation": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "21ada538ce751f8ab0cd044ff373ae5a2b1655f6759e3f0e2968346fe1b6af93",
+      "skillPath": "skills/coding/code-organisation/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "code-review": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "61a857f5287d5c7700708e3fc0eecb120f5e77957e444db756a8398635385253",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "codebase-design": {
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "computedHash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "context-engineering": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "f09c7dc9ecb3830998e1065a42c5a8293cd44b7d2eb592385bf05d2692ae8189",
+      "skillPath": "skills/context-engineering/context-engineering/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "context7-cli": {
+      "commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8",
+      "computedHash": "e66515158ade1b2b2199019287469a70beb4f06174561183291b43650fe2ff3a",
+      "skillPath": "skills/context7-cli/SKILL.md",
+      "source": "upstash/context7",
+      "sourceType": "github"
+    },
+    "create-pr": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "5dbc50139e35e320c17cb1c82225ad1e34e20b804b06f08e3a6538b4a5f31826",
+      "skillPath": "skills/engineering/create-pr/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "create-ticket": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "59302ad246b07ed3f8a452527cbc3c68421f5c506bd8769779ffeddeae4e50f5",
+      "skillPath": "skills/engineering/create-ticket/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "domain-modeling": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "90e497b3b9d4394b87f2eacfcb1f82a4d0427715f475919d28c634696ecacef8",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "find-docs": {
+      "commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8",
+      "computedHash": "afc855bea55d79370dbf8c5680d41e3e0d228cb5d70c359de3f5468624b07d2d",
+      "skillPath": "skills/find-docs/SKILL.md",
+      "source": "upstash/context7",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "d187cb8c7a4ea05afa1c58df12bd253cd9eab96697e1b13d9254974118dc3694",
+      "skillPath": "skills/engineering/grilling/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "humanizer": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "e67dc55bc25008d840c59c4b432b588e2691b7e4ab9a3fb1a82eac3c59304861",
+      "skillPath": "skills/third-party/humanizer/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "improve-codebase-architecture": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "00acc4a8321ac331475d0bda2528782f9f0a4aac17a23a9fcfbfafec20afbb19",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "link-skills": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "2bb6c9fcb34bdbd88c498fc33f55c5ee33bab9e0805ca4b15a2feb458f22b90e",
+      "skillPath": "skills/productivity/link-skills/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "ponytail": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "ponytail-audit": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "computedHash": "20dca08a5d047285c61702d496317eb84f501bbd573a45f3c8f93fdb3cecde4c",
+      "skillPath": "skills/ponytail-audit/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "ponytail-review": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "computedHash": "d3129d8175cfd80911ffae9c0ee8685688a679dbe5c02428fc2bbce6de8e900d",
+      "skillPath": "skills/ponytail-review/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "prototype": {
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "computedHash": "3401d13909707b567ebffae8759651699929ab1a4a771b71a2de9730712c6361",
+      "skillPath": "skills/engineering/prototype/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "report-upstream-bug": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "9f4334812e4190a72a91a5d1ee73cc5f998935900dfb8bbc7126975456bf4cb9",
+      "skillPath": "skills/engineering/report-upstream-bug/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "research": {
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "run-qa": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "dc13c67c1b4056f58dfcc4c96f9513d4aa6d1f605f28e34038ff910939f7ef5b",
+      "skillPath": "skills/qa/run-qa/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "security-audit": {
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "computedHash": "df23e2827245d1e3128c698319ab88fbda0837053ba5d91ef08df8e4bb3211f7",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "source": "cloudflare/security-audit-skill",
+      "sourceType": "github"
+    },
+    "setup-jd-solanki-skills": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "1dd1410aa7cbd8b8c811885afd3439b9448d078f59cee901db9114b875c8364d",
+      "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "setup-project-context": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "ee8565003b2f22cd6cb592e0b9a59499b6c093799008686f2982fc36a81975ef",
+      "skillPath": "skills/context-engineering/setup-project-context/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "054e6156b3f82f2ecd1a22547104cf60b62c9049d64027658040c55e501dc108",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "ui": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "1db9af66a032200fdeb22c8e149a968fca9ba69789e996aed657dbd939b0aeb1",
+      "skillPath": "skills/design/ui/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "ui-prototype": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "560e0c6e057b3407bc52a759a396aaf7924d3f1591d5e947afbb7906b829a28a",
+      "skillPath": "skills/design/ui-prototype/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "ux": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "2029ca837af9310ebf439bc1de95ab2ed0263cdfa023ca1de8dbd45dfe2c7aec",
+      "skillPath": "skills/design/ux/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "verify-pr": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "9e2fff7c0228a9652ca0623a57515ab2cc96680f5b1808a1079fcda308378271",
+      "skillPath": "skills/qa/verify-pr/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "write-qa-scenarios": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "619f7894cea0dcd1b313ba46b4db62cd7ff0ad3b3dc278ac207aa8b501307f32",
+      "skillPath": "skills/qa/write-qa-scenarios/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "writing-for-agents": {
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "writing-for-humans": {
+      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
+      "computedHash": "04d65cb2c40d270dd622a7fda1dcdf25b56a515c4c222c45c94452725e2e7ab8",
+      "skillPath": "skills/productivity/writing-for-humans/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
