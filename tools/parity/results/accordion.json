@@ -2,10 +2,12 @@
   "slug": "accordion",
   "examples": {
     "compared": [
+      "Demo",
       "Basic",
       "Multiple",
-      "Borders",
       "Disabled",
+      "Borders",
+      "Card",
       "Long Label",
       "Rich Content"
     ],
@@ -13,10 +15,10 @@
   },
   "modes": {
     "stock": {
-      "states": 118,
+      "states": 82,
       "matchingStates": 0,
-      "checks": 31640,
-      "matchingChecks": 18848,
+      "checks": 20848,
+      "matchingChecks": 12158,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -47,10 +49,10 @@
       ]
     },
     "config": {
-      "states": 118,
+      "states": 82,
       "matchingStates": 0,
-      "checks": 31640,
-      "matchingChecks": 27668,
+      "checks": 20848,
+      "matchingChecks": 18119,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -73,15 +75,17 @@
       ]
     },
     "skin": {
-      "states": 118,
-      "matchingStates": 118,
-      "checks": 31640,
-      "matchingChecks": 31640,
+      "states": 82,
+      "matchingStates": 82,
+      "checks": 20848,
+      "matchingChecks": 20848,
       "examplesAtParity": [
+        "Demo",
         "Basic",
         "Multiple",
-        "Borders",
         "Disabled",
+        "Borders",
+        "Card",
         "Long Label",
         "Rich Content"
       ],

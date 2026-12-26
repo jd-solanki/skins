@@ -6,14 +6,17 @@ export default defineParity({
     // The dot is a pseudo-element in Nuxt UI, so only the screenshots compare it.
     control: { reference: '[data-slot="radio-group-item"]', skinned: '[data-slot="base"]' },
     label: {
-      reference: '[data-slot="field-label"]:not(:has(> [data-slot="field"]))',
-      skinned: '[data-slot="label"]',
+      reference: '[data-slot="field-label"]:not(:has(> [data-slot="field"])), [data-slot="label"]',
+      skinned: '[data-slot="wrapper"] > [data-slot="label"]',
     },
     description: {
       reference: '[data-slot="field-description"]',
       skinned: '[data-slot="description"]',
     },
-    legend: { reference: '[data-slot="field-legend"]', skinned: '[data-slot="legend"]' },
+    legend: {
+      reference: '[data-slot="field-legend"]',
+      skinned: '[data-slot="legend"], [data-slot="labelWrapper"] > [data-slot="label"]',
+    },
     card: {
       reference: '[data-slot="field-label"]:has(> [data-slot="field"])',
       skinned: 'label[data-slot="item"]',
@@ -23,13 +26,20 @@ export default defineParity({
   states: [
     {
       name: "another picked",
-      examples: ["Default", "Choice Card", "Invalid"],
+      examples: ["Demo", "Choice Card", "Invalid"],
       enter: ({ example }) => example.getByRole("radio").last().click(),
     },
   ],
   gaps: [
     {
-      examples: ["Disabled", "Disabled Item"],
+      examples: ["Demo"],
+      parts: ["control", "label"],
+      properties: ["y", "width", "height", "textY", "lineHeight"],
+      reason:
+        "This example uses shadcn/ui's Label, with a line height of 1, and every other one its FieldLabel, with 1.375. Nuxt UI's RadioGroup has one label for both, and the skin matches the FieldLabel, so each row is 3.25px taller.",
+    },
+    {
+      examples: ["Disabled", "Disabled Group"],
       states: ["focus"],
       parts: ["example"],
       properties: ["state"],

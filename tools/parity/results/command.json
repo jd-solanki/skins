@@ -1,0 +1,132 @@
+{
+  "slug": "command",
+  "examples": {
+    "compared": [
+      "Default",
+      "Checked",
+      "Scrollable",
+      "Dialog"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 76,
+      "matchingStates": 0,
+      "checks": 28822,
+      "matchingChecks": 16576,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "letterSpacing",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 76,
+      "matchingStates": 0,
+      "checks": 28822,
+      "matchingChecks": 23849,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 76,
+      "matchingStates": 70,
+      "checks": 28822,
+      "matchingChecks": 28816,
+      "examplesAtParity": [
+        "Dialog"
+      ],
+      "differingProperties": [
+        "background",
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "item",
+      "property": "background",
+      "examples": [
+        "Default",
+        "Scrollable",
+        "Checked"
+      ],
+      "states": [
+        "light focus input 0",
+        "dark focus input 0"
+      ],
+      "sample": {
+        "reference": "[245 245 245 / 245 245 245]",
+        "skinned": "[255 255 255 / 0 0 0]"
+      },
+      "gap": "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Default",
+        "Scrollable",
+        "Checked"
+      ],
+      "states": [
+        "light focus input 0",
+        "dark focus input 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 11029
+      },
+      "gap": "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was."
+    }
+  ]
+}

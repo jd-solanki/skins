@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
-import { catalog } from "@skins/catalog";
+import { catalog, docsExamples } from "@skins/catalog";
 import { describe, expect, test } from "vite-plus/test";
 
 import { renderReport } from "../src/report.ts";
@@ -28,6 +28,22 @@ describe.each(catalog.map(({ slug }) => slug))("%s", (slug) => {
       [...read(path).matchAll(/<Example\s+name="([^"]+)"/g)].map(([, name]) => name);
     expect(exampleNames(referencePage)).not.toEqual([]);
     expect(exampleNames(skinnedPage)).toEqual(exampleNames(referencePage));
+  });
+
+  test("starts with the examples of the shadcn/ui docs, in their order", () => {
+    const examples = (path: string) =>
+      [...read(path).matchAll(/<Example\s+name="([^"]+)"(?:\s+docs="([^"]+)")?/g)].map(
+        ([, name, id]) => ({ name, id }),
+      );
+    for (const page of [referencePage, skinnedPage]) {
+      const fromDocs = docsExamples[slug];
+      expect(examples(page).slice(0, fromDocs.length)).toEqual(fromDocs);
+      expect(
+        examples(page)
+          .slice(fromDocs.length)
+          .filter(({ id }) => id),
+      ).toEqual([]);
+    }
   });
 });
 

@@ -1,17 +1,47 @@
 <template>
   <ComponentPage slug="switch">
-    <Example name="Default">
-      <USwitch aria-label="Airplane Mode" />
+    <Example name="Demo" docs="switch-demo">
+      <USwitch label="Airplane Mode" />
+    </Example>
+    <Example name="Description" docs="switch-description">
+      <UFormField
+        orientation="horizontal"
+        label="Share across devices"
+        description="Focus is shared across devices, and turns off when you leave the app."
+        class="max-w-sm"
+      >
+        <USwitch />
+      </UFormField>
+    </Example>
+    <Example
+      name="Choice Card"
+      docs="switch-choice-card"
+      no-counterpart="Nuxt UI's Switch has no card variant. A FormField puts the label before the switch, but has no card either."
+    />
+    <Example name="Disabled" docs="switch-disabled">
+      <USwitch disabled label="Disabled" class="w-fit" />
+    </Example>
+    <Example name="Invalid" docs="switch-invalid">
+      <UFormField
+        orientation="horizontal"
+        label="Accept terms and conditions"
+        description="You must accept the terms and conditions to continue."
+        error
+        class="max-w-sm"
+      >
+        <USwitch />
+      </UFormField>
+    </Example>
+    <Example name="Size" docs="switch-sizes">
+      <div class="flex w-full max-w-[10rem] flex-col gap-6">
+        <USwitch size="sm" label="Small" />
+        <USwitch label="Default" />
+      </div>
     </Example>
     <Example name="Checked">
       <USwitch :default-value="true" aria-label="Airplane Mode" />
     </Example>
-    <Example name="With Label">
-      <div class="w-72">
-        <USwitch label="Airplane Mode" />
-      </div>
-    </Example>
-    <Example name="Description">
+    <Example name="Switch First">
       <div class="w-72">
         <USwitch
           :default-value="true"
@@ -20,32 +50,17 @@
         />
       </div>
     </Example>
-    <Example name="Size">
-      <div class="flex w-72 flex-col gap-3">
-        <USwitch size="sm" label="Small" />
-        <USwitch size="sm" :default-value="true" label="Small, checked" />
-        <USwitch label="Default" />
-      </div>
-    </Example>
-    <Example name="Invalid">
-      <div class="flex w-72 flex-col gap-3">
-        <UFormField error>
-          <USwitch label="Accept terms and conditions" />
-        </UFormField>
+    <Example name="Invalid Checked">
+      <div class="w-72">
         <UFormField error>
           <USwitch :default-value="true" label="Enable notifications" />
         </UFormField>
       </div>
     </Example>
-    <Example name="Disabled">
-      <div class="flex w-72 flex-col gap-3">
-        <USwitch disabled label="Airplane Mode" />
+    <Example name="Disabled Checked">
+      <div class="w-72">
         <USwitch disabled :default-value="true" label="Share across devices" />
       </div>
     </Example>
-    <Example
-      name="Choice Card"
-      no-counterpart="Nuxt UI's Switch has no card variant, and always puts the switch before its label."
-    />
   </ComponentPage>
 </template>

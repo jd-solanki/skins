@@ -1,0 +1,509 @@
+{
+  "slug": "combobox",
+  "examples": {
+    "compared": [
+      "Default",
+      "Clear",
+      "Groups",
+      "With Icon",
+      "Multiple",
+      "Popup",
+      "Disabled",
+      "Invalid"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 27660,
+      "matchingChecks": 16428,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "count",
+        "fontFamily",
+        "fontWeight",
+        "height",
+        "opacity",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 27660,
+      "matchingChecks": 23557,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX"
+      ]
+    },
+    "skin": {
+      "states": 154,
+      "matchingStates": 110,
+      "checks": 27660,
+      "matchingChecks": 27547,
+      "examplesAtParity": [
+        "Disabled"
+      ],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "content",
+      "property": "count",
+      "examples": [
+        "Clear",
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light press input",
+        "light press trigger",
+        "light press fieldButton",
+        "light press chipsInput",
+        "dark press input",
+        "dark press fieldButton",
+        "dark press chipsInput",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "item",
+      "property": "count",
+      "examples": [
+        "Clear",
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light press input",
+        "light press trigger",
+        "light press fieldButton",
+        "light press chipsInput",
+        "dark press input",
+        "dark press fieldButton",
+        "dark press chipsInput",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 5,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "check",
+      "property": "count",
+      "examples": [
+        "Clear",
+        "Multiple"
+      ],
+      "states": [
+        "light press input",
+        "light press chipsInput",
+        "dark press chipsInput",
+        "dark press input"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Clear",
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light press input",
+        "light press trigger",
+        "light press fieldButton",
+        "light press chipsInput",
+        "dark press input",
+        "dark press fieldButton",
+        "dark press chipsInput",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 11817
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "search",
+      "property": "count",
+      "examples": [
+        "Popup"
+      ],
+      "states": [
+        "light press trigger",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "searchInput",
+      "property": "count",
+      "examples": [
+        "Popup"
+      ],
+      "states": [
+        "light press trigger",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+    },
+    {
+      "part": "item",
+      "property": "background",
+      "examples": [
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Groups",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "light open by pointer",
+        "light filtered",
+        "light open by its button",
+        "dark open by pointer",
+        "dark open by its button",
+        "dark filtered",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "item",
+      "property": "color",
+      "examples": [
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Groups",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "light open by pointer",
+        "light filtered",
+        "light open by its button"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Popup",
+        "With Icon",
+        "Invalid",
+        "Groups",
+        "Multiple",
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "light open by pointer",
+        "light filtered",
+        "light open by its button",
+        "dark open by pointer",
+        "dark open by its button",
+        "dark filtered",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 8410
+      },
+      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "field",
+      "property": "shadow",
+      "examples": [
+        "With Icon",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-top",
+      "examples": [
+        "With Icon",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-right",
+      "examples": [
+        "With Icon",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-bottom",
+      "examples": [
+        "With Icon",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-left",
+      "examples": [
+        "With Icon",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "fieldButton",
+      "property": "background",
+      "examples": [
+        "With Icon",
+        "Invalid",
+        "Default"
+      ],
+      "states": [
+        "light press fieldButton"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "shadow",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "field",
+      "property": "border-top",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "field",
+      "property": "border-right",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "field",
+      "property": "border-bottom",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "field",
+      "property": "border-left",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light chosen",
+        "dark chosen"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2276
+      },
+      "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    }
+  ]
+}
