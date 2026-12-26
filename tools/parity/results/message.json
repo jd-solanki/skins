@@ -2,21 +2,23 @@
   "slug": "message",
   "examples": {
     "compared": [
+      "Demo",
       "Avatar",
       "Group",
       "Header and Footer",
-      "Header and Footer with Avatar",
       "Actions",
+      "Attachment",
+      "Header and Footer with Avatar",
       "Unframed"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 42,
+      "states": 24,
       "matchingStates": 0,
-      "checks": 7426,
-      "matchingChecks": 4204,
+      "checks": 4860,
+      "matchingChecks": 2748,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -31,7 +33,6 @@
         "height",
         "lineHeight",
         "opacity",
-        "outline",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
@@ -48,10 +49,10 @@
       ]
     },
     "config": {
-      "states": 42,
+      "states": 24,
       "matchingStates": 0,
-      "checks": 7426,
-      "matchingChecks": 6785,
+      "checks": 4860,
+      "matchingChecks": 4383,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -66,7 +67,7 @@
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
-        "shadow",
+        "textHeight",
         "textWidth",
         "textX",
         "width",
@@ -74,17 +75,18 @@
       ]
     },
     "skin": {
-      "states": 42,
-      "matchingStates": 6,
-      "checks": 7426,
-      "matchingChecks": 7390,
+      "states": 24,
+      "matchingStates": 2,
+      "checks": 4860,
+      "matchingChecks": 4830,
       "examplesAtParity": [
-        "Avatar",
-        "Header and Footer",
         "Header and Footer with Avatar"
       ],
       "differingProperties": [
-        "textWidth"
+        "pixels",
+        "textHeight",
+        "textWidth",
+        "width"
       ]
     }
   },
@@ -94,43 +96,126 @@
       "part": "bubble",
       "property": "textWidth",
       "examples": [
-        "Actions",
         "Group",
-        "Unframed"
+        "Attachment",
+        "Header and Footer",
+        "Unframed",
+        "Avatar",
+        "Actions"
       ],
       "states": [
         "light rest",
         "light hover action 0",
         "light press action 0",
-        "light focus action 0",
-        "light hover action 1",
-        "light press action 1",
-        "light focus action 1",
-        "light hover action 2",
-        "light press action 2",
-        "light focus action 2",
         "light hover action 3",
         "light press action 3",
-        "light focus action 3",
         "dark rest",
         "dark hover action 0",
         "dark press action 0",
-        "dark focus action 0",
-        "dark hover action 1",
-        "dark press action 1",
-        "dark focus action 1",
-        "dark hover action 2",
-        "dark press action 2",
-        "dark focus action 2",
         "dark hover action 3",
-        "dark press action 3",
-        "dark focus action 3"
+        "dark press action 3"
       ],
       "sample": {
-        "reference": 240.13,
-        "skinned": 244.06
+        "reference": 234.81,
+        "skinned": 238.75
       },
       "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
+    },
+    {
+      "part": "attachment",
+      "property": "width",
+      "examples": [
+        "Attachment"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 241.7,
+        "skinned": 205.7
+      },
+      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Attachment"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 705
+      },
+      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
+    },
+    {
+      "part": "bubble",
+      "property": "textHeight",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 17,
+        "skinned": 45.75
+      },
+      "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
+    },
+    {
+      "part": "typing",
+      "property": "width",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 111.5,
+        "skinned": 110.81
+      },
+      "gap": "Nuxt UI's ChatShimmer takes one plain text, so the name of who is typing cannot be bolder than the rest."
+    },
+    {
+      "part": "typing",
+      "property": "textWidth",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 111.5,
+        "skinned": 110.81
+      },
+      "gap": "Nuxt UI's ChatShimmer takes one plain text, so the name of who is typing cannot be bolder than the rest."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 34
+      },
+      "gap": "Nuxt UI's ChatShimmer takes one plain text, so the name of who is typing cannot be bolder than the rest."
     }
   ]
 }
