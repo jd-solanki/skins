@@ -6,7 +6,7 @@ export default defineParity({
     track: { reference: '[data-slot="switch"]', skinned: '[data-slot="base"]' },
     thumb: { reference: '[data-slot="switch-thumb"]', skinned: '[data-slot="thumb"]' },
     label: {
-      reference: '[data-slot="field-label"]:not(:has(> [data-slot="field"]))',
+      reference: '[data-slot="field-label"], [data-slot="label"]',
       skinned: '[data-slot="label"]',
     },
     description: {
@@ -18,13 +18,20 @@ export default defineParity({
   states: [
     {
       name: "toggled",
-      examples: ["Default", "Checked", "Size", "Invalid"],
+      examples: ["Demo", "Invalid", "Size", "Invalid Checked"],
       enter: ({ example }) => example.getByRole("switch").first().click(),
     },
   ],
   gaps: [
     {
-      examples: ["Disabled"],
+      examples: ["Demo"],
+      parts: ["label"],
+      properties: ["x", "y", "width", "height", "textX", "lineHeight"],
+      reason:
+        "This example uses shadcn/ui's Label, with a line height of 1, and sets it 8px from the switch by hand. Every other one uses its FieldLabel, with a line height of 1.375, 12px away. Nuxt UI's Switch has one label for both, and the skin matches the FieldLabel.",
+    },
+    {
+      examples: ["Disabled", "Disabled Checked"],
       states: ["focus"],
       parts: ["example"],
       properties: ["state"],

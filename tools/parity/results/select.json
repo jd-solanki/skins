@@ -2,25 +2,25 @@
   "slug": "select",
   "examples": {
     "compared": [
-      "Default",
-      "With Value",
-      "Size",
+      "Demo",
+      "Align Item With Trigger",
       "Groups",
-      "With Icon",
-      "Below Trigger",
       "Scrollable",
-      "Long Text",
       "Disabled",
-      "Invalid"
+      "Invalid",
+      "Small",
+      "With Icon",
+      "Long Text",
+      "Disabled Item"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 126,
+      "states": 118,
       "matchingStates": 0,
-      "checks": 27686,
-      "matchingChecks": 17361,
+      "checks": 25476,
+      "matchingChecks": 16281,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -29,6 +29,7 @@
         "border-right",
         "border-top",
         "color",
+        "count",
         "fontFamily",
         "fontSize",
         "fontWeight",
@@ -52,10 +53,10 @@
       ]
     },
     "config": {
-      "states": 126,
+      "states": 118,
       "matchingStates": 0,
-      "checks": 27686,
-      "matchingChecks": 22342,
+      "checks": 25476,
+      "matchingChecks": 21066,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -64,6 +65,7 @@
         "border-right",
         "border-top",
         "color",
+        "count",
         "fontFamily",
         "height",
         "pixels",
@@ -81,21 +83,20 @@
       ]
     },
     "skin": {
-      "states": 126,
-      "matchingStates": 118,
-      "checks": 27686,
-      "matchingChecks": 27468,
+      "states": 118,
+      "matchingStates": 98,
+      "checks": 25476,
+      "matchingChecks": 25278,
       "examplesAtParity": [
-        "Default",
-        "With Value",
-        "Size",
+        "Align Item With Trigger",
         "Groups",
-        "Below Trigger",
-        "Long Text",
         "Disabled",
-        "Invalid"
+        "Small",
+        "Long Text",
+        "Disabled Item"
       ],
       "differingProperties": [
+        "count",
         "height",
         "pixels",
         "textX",
@@ -125,7 +126,7 @@
       ],
       "sample": {
         "reference": 687,
-        "skinned": 722
+        "skinned": 746
       },
       "gap": "Base UI caps a menu over the trigger at the space below the trigger, which its script measures. Reka UI lets the menu run to the window's edge and gives CSS no such measurement in this position."
     },
@@ -134,21 +135,25 @@
       "property": "pixels",
       "examples": [
         "Scrollable",
+        "Invalid",
+        "Demo",
         "With Icon"
       ],
       "states": [
         "light press trigger 0",
         "light open",
         "light open, scrolled to the end",
+        "light open, last item hovered",
         "light reopened on the second item",
         "dark press trigger 0",
         "dark open",
-        "dark open, scrolled to the end",
-        "dark reopened on the second item"
+        "dark open, last item hovered",
+        "dark reopened on the second item",
+        "dark open, scrolled to the end"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 3740
+        "skinned": 6377
       },
       "gap": "The pixels of the gaps above."
     },
@@ -163,7 +168,7 @@
         "dark open, scrolled to the end"
       ],
       "sample": {
-        "reference": 36,
+        "reference": 12,
         "skinned": 10
       },
       "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
@@ -179,8 +184,40 @@
         "dark open, scrolled to the end"
       ],
       "sample": {
-        "reference": -550,
-        "skinned": -519
+        "reference": -313,
+        "skinned": -258
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "label",
+      "property": "y",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": -317,
+        "skinned": -262
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "label",
+      "property": "textY",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": -313,
+        "skinned": -258
       },
       "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
     },
@@ -195,8 +232,8 @@
         "dark open, scrolled to the end"
       ],
       "sample": {
-        "reference": -557,
-        "skinned": -526
+        "reference": -293,
+        "skinned": -238
       },
       "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
     },
@@ -211,10 +248,31 @@
         "dark open, scrolled to the end"
       ],
       "sample": {
-        "reference": -550,
-        "skinned": -519
+        "reference": -286,
+        "skinned": -231
       },
       "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "check",
+      "property": "count",
+      "examples": [
+        "Invalid",
+        "Demo"
+      ],
+      "states": [
+        "light press trigger 0",
+        "light open",
+        "light open, last item hovered",
+        "dark press trigger 0",
+        "dark open",
+        "dark open, last item hovered"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "With no value, shadcn/ui checks the item whose value is null and still shows its label in the placeholder colour. Nuxt UI shows a chosen null item as a value, in the full text colour, so the example leaves it unchosen and uses a placeholder."
     },
     {
       "part": "content",

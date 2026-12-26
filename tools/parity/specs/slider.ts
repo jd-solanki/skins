@@ -1,12 +1,14 @@
 import { type CustomState, defineParity } from "../src/spec.ts";
 
 const thumbsPerExample = {
-  Default: 1,
+  Demo: 1,
   Range: 2,
-  Multiple: 3,
-  "Minimum and Maximum": 2,
-  Vertical: 3,
+  "Multiple Thumbs": 3,
+  Vertical: 2,
+  Controlled: 2,
   Disabled: 1,
+  "Minimum and Maximum": 2,
+  "Vertical Range": 2,
 };
 const thumbSelectors = {
   reference: '[data-slot="slider-thumb"]',
@@ -19,11 +21,20 @@ export default defineParity({
     track: { reference: '[data-slot="slider-track"]', skinned: '[data-slot="track"]' },
     range: { reference: '[data-slot="slider-range"]', skinned: '[data-slot="range"]' },
     thumb: thumbSelectors,
+    label: { reference: '[data-slot="label"]', skinned: '[data-slot="label"]' },
+    value: { reference: '[data-slot="label"] + span', skinned: '[data-slot="hint"]' },
   },
   // Not `interactive`: that sweep releases the press elsewhere, which drags a thumb away. It also
   // focuses the thumb itself, while Base UI focuses an input inside it.
   states: [0, 1, 2].flatMap(thumbStates),
   gaps: [
+    {
+      examples: ["Controlled"],
+      parts: ["label"],
+      properties: ["y", "width", "height", "lineHeight"],
+      reason:
+        "This example uses shadcn/ui's Label, with a line height of 1. Nuxt UI's FormField has one label, which the skin matches to shadcn/ui's FieldLabel, with 1.375. The text is in the same place.",
+    },
     {
       states: ["focus"],
       parts: ["thumb"],

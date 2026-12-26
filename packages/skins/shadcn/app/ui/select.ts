@@ -2,7 +2,8 @@ import type { SkinConfig } from "../../types";
 
 export const select = {
   slots: {
-    base: "flex w-fit justify-between rounded-2xl border border-transparent whitespace-nowrap transition-[color,box-shadow] duration-200 disabled:cursor-not-allowed disabled:opacity-50 has-data-[slot=placeholder]:text-muted-foreground aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40",
+    // A field that stacks its label and control stretches the control.
+    base: "[:where([data-slot=root][data-orientation=vertical]>div)>&]:w-full flex w-fit justify-between rounded-2xl border border-transparent whitespace-nowrap transition-[color,box-shadow] duration-200 disabled:cursor-not-allowed disabled:opacity-50 has-data-[slot=placeholder]:text-muted-foreground aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40",
     value: "flex-1 text-left text-clip",
     placeholder: "flex-1 text-left text-clip text-muted-foreground",
     trailingIcon: "text-muted-foreground",
@@ -11,7 +12,8 @@ export const select = {
     viewport: "scroll-arrows scroll-py-1.5 overflow-x-hidden",
     // The line between two groups gets the space shadcn/ui gives its separator.
     group: "not-first:pt-2 not-last:pb-2",
-    label: "px-2 py-1 text-xs font-normal text-muted-foreground",
+    // A label after an item starts another group, and shadcn/ui pads each group.
+    label: "px-2 py-1 text-xs font-normal text-muted-foreground [[data-slot=item]+&]:mt-2",
     // shadcn/ui separates two padded groups, Nuxt UI's separator sits inside one.
     separator: "pointer-events-none -mx-2 my-2",
     item: "min-h-7 cursor-default items-center gap-2 rounded-xl py-1.5 pr-8 pl-2 text-sm text-popover-foreground before:hidden data-highlighted:not-data-disabled:bg-accent data-highlighted:not-data-disabled:text-accent-foreground data-disabled:pointer-events-none data-disabled:opacity-50",

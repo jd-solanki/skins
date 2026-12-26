@@ -6,8 +6,9 @@ export const formField = {
     // false, on the control it labels, which also tells that control from the buttons around it.
     root: "group/field w-full has-[[data-slot=error],[aria-invalid=true]]:text-destructive [&_:is(input,textarea)[aria-invalid=true]]:text-inherit",
     wrapper: "flex flex-col gap-3",
+    // The label of a radio or checkbox group is shadcn/ui's legend, which an error leaves alone.
     label:
-      "flex w-fit items-center gap-2 text-inherit select-none group-has-[[aria-invalid]:disabled]/field:opacity-50",
+      "flex w-fit items-center gap-2 text-inherit select-none group-has-[fieldset]/field:flex-none group-has-[fieldset]/field:leading-5 group-has-[fieldset]/field:text-foreground group-has-[[aria-invalid]:disabled]/field:opacity-50",
     description:
       "text-left leading-normal font-normal text-muted-foreground [&>a]:underline [&>a]:underline-offset-4 [&>a:hover]:text-primary",
     help: "mt-3 text-left leading-normal font-normal text-muted-foreground [&>a]:underline [&>a]:underline-offset-4 [&>a:hover]:text-primary",

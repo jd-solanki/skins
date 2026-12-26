@@ -2,26 +2,31 @@
   "slug": "slider",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
       "Range",
-      "Multiple",
-      "Minimum and Maximum",
+      "Multiple Thumbs",
       "Vertical",
-      "Disabled"
+      "Controlled",
+      "Disabled",
+      "Minimum and Maximum",
+      "Vertical Range"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 82,
+      "states": 104,
       "matchingStates": 0,
-      "checks": 7338,
-      "matchingChecks": 5393,
+      "checks": 9432,
+      "matchingChecks": 6981,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
+        "color",
         "count",
+        "fontFamily",
         "height",
+        "lineHeight",
         "opacity",
         "outline",
         "pixels",
@@ -30,34 +35,49 @@
         "radius-top-left",
         "radius-top-right",
         "shadow",
+        "textWidth",
+        "textX",
         "width",
         "x",
         "y"
       ]
     },
     "config": {
-      "states": 82,
+      "states": 104,
       "matchingStates": 0,
-      "checks": 7842,
-      "matchingChecks": 7540,
+      "checks": 9936,
+      "matchingChecks": 9416,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
+        "color",
+        "fontFamily",
+        "height",
+        "lineHeight",
         "pixels",
-        "shadow"
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x",
+        "y"
       ]
     },
     "skin": {
-      "states": 82,
-      "matchingStates": 60,
-      "checks": 7842,
-      "matchingChecks": 7820,
+      "states": 104,
+      "matchingStates": 66,
+      "checks": 9936,
+      "matchingChecks": 9852,
       "examplesAtParity": [
         "Disabled"
       ],
       "differingProperties": [
+        "height",
+        "lineHeight",
         "pixels",
-        "shadow"
+        "shadow",
+        "width",
+        "y"
       ]
     }
   },
@@ -67,11 +87,13 @@
       "part": "thumb",
       "property": "shadow",
       "examples": [
-        "Minimum and Maximum",
-        "Default",
-        "Vertical",
+        "Multiple Thumbs",
+        "Vertical Range",
         "Range",
-        "Multiple"
+        "Minimum and Maximum",
+        "Vertical",
+        "Demo",
+        "Controlled"
       ],
       "states": [
         "light focus thumb 0",
@@ -91,11 +113,13 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Minimum and Maximum",
-        "Default",
-        "Vertical",
+        "Multiple Thumbs",
+        "Vertical Range",
         "Range",
-        "Multiple"
+        "Minimum and Maximum",
+        "Vertical",
+        "Demo",
+        "Controlled"
       ],
       "states": [
         "light focus thumb 0",
@@ -110,6 +134,118 @@
         "skinned": 191
       },
       "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "label",
+      "property": "y",
+      "examples": [
+        "Controlled"
+      ],
+      "states": [
+        "light rest",
+        "light hover thumb 0",
+        "light press thumb 0",
+        "light focus thumb 0",
+        "light hover thumb 1",
+        "light press thumb 1",
+        "light focus thumb 1",
+        "dark rest",
+        "dark hover thumb 0",
+        "dark press thumb 0",
+        "dark focus thumb 0",
+        "dark hover thumb 1",
+        "dark press thumb 1",
+        "dark focus thumb 1"
+      ],
+      "sample": {
+        "reference": 43,
+        "skinned": 40.38
+      },
+      "gap": "This example uses shadcn/ui's Label, with a line height of 1. Nuxt UI's FormField has one label, which the skin matches to shadcn/ui's FieldLabel, with 1.375. The text is in the same place."
+    },
+    {
+      "part": "label",
+      "property": "width",
+      "examples": [
+        "Controlled"
+      ],
+      "states": [
+        "light rest",
+        "light hover thumb 0",
+        "light press thumb 0",
+        "light focus thumb 0",
+        "light hover thumb 1",
+        "light press thumb 1",
+        "light focus thumb 1",
+        "dark rest",
+        "dark hover thumb 0",
+        "dark press thumb 0",
+        "dark focus thumb 0",
+        "dark hover thumb 1",
+        "dark press thumb 1",
+        "dark focus thumb 1"
+      ],
+      "sample": {
+        "reference": 85.44,
+        "skinned": 267.33
+      },
+      "gap": "This example uses shadcn/ui's Label, with a line height of 1. Nuxt UI's FormField has one label, which the skin matches to shadcn/ui's FieldLabel, with 1.375. The text is in the same place."
+    },
+    {
+      "part": "label",
+      "property": "height",
+      "examples": [
+        "Controlled"
+      ],
+      "states": [
+        "light rest",
+        "light hover thumb 0",
+        "light press thumb 0",
+        "light focus thumb 0",
+        "light hover thumb 1",
+        "light press thumb 1",
+        "light focus thumb 1",
+        "dark rest",
+        "dark hover thumb 0",
+        "dark press thumb 0",
+        "dark focus thumb 0",
+        "dark hover thumb 1",
+        "dark press thumb 1",
+        "dark focus thumb 1"
+      ],
+      "sample": {
+        "reference": 14,
+        "skinned": 19.25
+      },
+      "gap": "This example uses shadcn/ui's Label, with a line height of 1. Nuxt UI's FormField has one label, which the skin matches to shadcn/ui's FieldLabel, with 1.375. The text is in the same place."
+    },
+    {
+      "part": "label",
+      "property": "lineHeight",
+      "examples": [
+        "Controlled"
+      ],
+      "states": [
+        "light rest",
+        "light hover thumb 0",
+        "light press thumb 0",
+        "light focus thumb 0",
+        "light hover thumb 1",
+        "light press thumb 1",
+        "light focus thumb 1",
+        "dark rest",
+        "dark hover thumb 0",
+        "dark press thumb 0",
+        "dark focus thumb 0",
+        "dark hover thumb 1",
+        "dark press thumb 1",
+        "dark focus thumb 1"
+      ],
+      "sample": {
+        "reference": "14px",
+        "skinned": "19.25px"
+      },
+      "gap": "This example uses shadcn/ui's Label, with a line height of 1. Nuxt UI's FormField has one label, which the skin matches to shadcn/ui's FieldLabel, with 1.375. The text is in the same place."
     }
   ]
 }

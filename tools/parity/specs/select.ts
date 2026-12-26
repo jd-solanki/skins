@@ -1,15 +1,15 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
 const enabledExamples = [
-  "Default",
-  "With Value",
-  "Size",
+  "Demo",
+  "Align Item With Trigger",
   "Groups",
-  "With Icon",
-  "Below Trigger",
   "Scrollable",
-  "Long Text",
   "Invalid",
+  "Small",
+  "With Icon",
+  "Long Text",
+  "Disabled Item",
 ] as const;
 
 async function openWithKeyboard({ page, example }: StateContext) {
@@ -24,7 +24,7 @@ export default defineParity({
   // The scroll arrows have no part: the skin draws them as pseudo-elements, which no selector
   // reaches. The screenshots compare them.
   parts: {
-    trigger: { reference: '[data-slot="select-trigger"]', skinned: '[data-slot="base"]' },
+    trigger: { reference: '[data-slot="select-trigger"]', skinned: 'button[role="combobox"]' },
     value: {
       reference: '[data-slot="select-value"]',
       skinned: '[data-slot="value"], [data-slot="placeholder"]',
@@ -34,7 +34,17 @@ export default defineParity({
       skinned: '[data-slot="trailingIcon"]',
     },
     content: { reference: '[data-slot="select-content"]', skinned: '[data-slot="content"]' },
-    label: { reference: '[data-slot="select-label"]', skinned: '[data-slot="label"]' },
+    label: {
+      reference: '[data-slot="select-label"]',
+      skinned: '[data-slot="group"] > [data-slot="label"]',
+    },
+    fieldLabel: { reference: '[data-slot="field-label"]', skinned: 'label[data-slot="label"]' },
+    fieldDescription: {
+      reference: '[data-slot="field-description"]',
+      skinned: '[data-slot="description"]',
+    },
+    fieldError: { reference: '[data-slot="field-error"]', skinned: '[data-slot="error"]' },
+    switch: { reference: '[data-slot="switch"]', skinned: '[role="switch"]' },
     separator: { reference: '[data-slot="select-separator"]', skinned: '[data-slot="separator"]' },
     item: { reference: '[data-slot="select-item"]', skinned: '[data-slot="item"]' },
     itemIcon: {
@@ -48,6 +58,14 @@ export default defineParity({
   },
   interactive: ["trigger"],
   states: [
+    {
+      name: "open below the trigger",
+      examples: ["Align Item With Trigger"],
+      enter: async (context) => {
+        await context.example.getByRole("switch").click();
+        await openWithKeyboard(context);
+      },
+    },
     { name: "open", examples: enabledExamples, enter: openWithKeyboard },
     {
       name: "open, last item hovered",
@@ -79,6 +97,13 @@ export default defineParity({
   ],
   gaps: [
     {
+      examples: ["Demo", "Invalid"],
+      parts: ["check"],
+      properties: ["count"],
+      reason:
+        "With no value, shadcn/ui checks the item whose value is null and still shows its label in the placeholder colour. Nuxt UI shows a chosen null item as a value, in the full text colour, so the example leaves it unchosen and uses a placeholder.",
+    },
+    {
       examples: ["With Icon"],
       states: ["reopened"],
       parts: ["content", "item", "itemIcon", "check"],
@@ -96,7 +121,7 @@ export default defineParity({
     {
       examples: ["Scrollable"],
       states: ["scrolled"],
-      parts: ["content", "item"],
+      parts: ["content", "label", "item"],
       properties: ["y", "textY"],
       reason:
         "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place.",
