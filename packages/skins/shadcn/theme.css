@@ -84,6 +84,12 @@
     outline-color: color-mix(in oklab, var(--ring) 50%, transparent);
   }
 
+  /* Nuxt UI resets the browser's offset. Its own links count on that, so this is for plain ones:
+   * a component names its slot, and ULink sets an outline class. */
+  a:not([data-slot], [class*="outline-"]):focus-visible {
+    outline-offset: 1px;
+  }
+
   /* Nuxt UI turns on antialiased text, which macOS draws thinner. shadcn/ui does not. */
   body {
     -webkit-font-smoothing: auto;
