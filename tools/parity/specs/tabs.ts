@@ -2,7 +2,14 @@ import { defineParity, type StateContext } from "../src/spec.ts";
 
 const secondTab = ({ example }: StateContext) => example.getByRole("tab").nth(1);
 
-const enabledExamples = ["Default", "Line", "Vertical", "Vertical Line", "Icons"];
+const enabledExamples = [
+  "Demo",
+  "Line",
+  "Vertical",
+  "Icons",
+  "Vertical With Content",
+  "Vertical Line",
+];
 
 const selectsEarly =
   "Reka UI selects a tab when the mouse goes down or focus arrives. Base UI waits for the click or the Enter key. This is behaviour, which a skin cannot set; the activationMode prop turns off only the selection on focus.";
@@ -10,7 +17,10 @@ const selectsEarly =
 export default defineParity({
   slug: "tabs",
   parts: {
-    root: { reference: '[data-slot="tabs"]', skinned: '[data-example] [data-slot="root"]' },
+    root: {
+      reference: '[data-slot="tabs"]',
+      skinned: '[data-slot="root"]:has(> [data-slot="list"])',
+    },
     list: { reference: '[data-slot="tabs-list"]', skinned: '[data-slot="list"]' },
     trigger: { reference: '[data-slot="tabs-trigger"]', skinned: '[data-slot="trigger"]' },
     activeTrigger: {
@@ -19,6 +29,11 @@ export default defineParity({
     },
     icon: { reference: '[data-slot="tabs-trigger"] svg', skinned: '[data-slot="leadingIcon"]' },
     content: { reference: '[data-slot="tabs-content"]', skinned: '[data-slot="content"]' },
+    card: {
+      reference: '[data-slot="card"]',
+      skinned: '[data-slot="content"] > [data-slot="root"]',
+    },
+    cardText: { reference: '[data-slot="card-content"]', skinned: '[data-slot="body"]' },
   },
   // The other tabs have states of their own below: Reka UI selects a tab as soon as it is
   // pressed or focused, and a sweep would carry that selection into every state after it.
@@ -55,7 +70,7 @@ export default defineParity({
     },
     {
       name: "focus-panel",
-      examples: ["Default", "Vertical"],
+      examples: ["Demo", "Vertical With Content"],
       enter: async ({ page, example }) => {
         await page.keyboard.press("Shift");
         await example.getByRole("tabpanel").focus();
@@ -75,7 +90,7 @@ export default defineParity({
         properties: ["x", "y", "width", "textX", "textY", "textWidth"],
       },
       { parts: ["icon"], properties: ["color"] },
-      { parts: ["root", "content"], properties: ["textWidth"] },
+      { parts: ["root", "content", "card", "cardText"], properties: ["textWidth"] },
     ].map((gap) => ({
       ...gap,
       examples: enabledExamples,
