@@ -114,7 +114,4 @@ export default defineParity({
         "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup.",
     },
   ],
-  beyondAppConfig: [
-    "In dark mode, an outline button that has its dialog open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`.",
-  ],
 });

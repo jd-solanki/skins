@@ -43,7 +43,7 @@ export const button = {
       color: "neutral",
       variant: "outline",
       class:
-        "border-border bg-background focus-visible:ring-ring/30 hover:bg-muted active:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:bg-transparent dark:hover:bg-input/30 dark:active:bg-input/30 dark:disabled:bg-transparent",
+        "border-border bg-background focus-visible:ring-ring/30 hover:bg-muted active:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:bg-transparent dark:hover:bg-input/30 dark:active:bg-input/30 dark:disabled:bg-transparent dark:aria-expanded:not-hover:bg-transparent",
     },
     {
       color: "neutral",

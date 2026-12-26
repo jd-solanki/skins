@@ -11,10 +11,9 @@ export const modal = {
     body: "-mx-6 -my-1 px-6 py-1 sm:px-6 sm:py-1",
     footer: "flex-col-reverse items-stretch gap-2 p-0 sm:flex-row sm:justify-end sm:px-0",
     title: "text-base leading-none font-medium",
-    // The browser draws the focus outline of a link. Nuxt UI resets its offset, and in dark mode
-    // its `color-scheme` darkens the outline.
+    // The browser draws the focus outline of a link. Nuxt UI resets its offset.
     description:
-      "mt-0 text-sm text-muted-foreground *:[a]:underline *:[a]:underline-offset-3 *:[a]:hover:text-foreground *:[a]:focus-visible:scheme-light *:[a]:focus-visible:outline-offset-1",
+      "mt-0 text-sm text-muted-foreground *:[a]:underline *:[a]:underline-offset-3 *:[a]:hover:text-foreground *:[a]:focus-visible:outline-offset-1",
     close: "top-4 end-4 size-7 bg-(--secondary)",
   },
   variants: {

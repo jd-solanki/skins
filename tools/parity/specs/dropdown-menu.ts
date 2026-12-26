@@ -131,7 +131,4 @@ export default defineParity({
         "In dark mode, shadcn/ui's trigger keeps its hover background while the menu it opened is under the pointer's reach. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered. Only the `modal` prop changes that, and it also changes how the menu behaves.",
     },
   ],
-  beyondAppConfig: [
-    "In dark mode, an outline button that has its menu open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`.",
-  ],
 });

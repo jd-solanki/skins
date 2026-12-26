@@ -90,10 +90,3 @@
     -moz-osx-font-smoothing: auto;
   }
 }
-
-/* Dialog, Dropdown Menu: the outline button that opened them stays transparent in dark mode.
- * Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` wins over
- * `dark:bg-transparent` here, and loses in shadcn/ui. */
-.dark .dark\:bg-transparent[aria-haspopup][aria-expanded="true"]:not(:hover) {
-  background-color: transparent;
-}
