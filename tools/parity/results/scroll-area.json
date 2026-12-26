@@ -2,8 +2,8 @@
   "slug": "scroll-area",
   "examples": {
     "compared": [
-      "Default",
-      "Horizontal",
+      "Demo",
+      "Horizontal Demo",
       "Nothing To Scroll"
     ],
     "noCounterpart": {
@@ -14,8 +14,8 @@
     "stock": {
       "states": 14,
       "matchingStates": 0,
-      "checks": 7236,
-      "matchingChecks": 6380,
+      "checks": 15668,
+      "matchingChecks": 14014,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -24,7 +24,6 @@
         "border-right",
         "border-top",
         "color",
-        "count",
         "fontFamily",
         "outline",
         "pixels",
@@ -38,8 +37,8 @@
     "config": {
       "states": 14,
       "matchingStates": 0,
-      "checks": 7236,
-      "matchingChecks": 6606,
+      "checks": 15668,
+      "matchingChecks": 14486,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -48,7 +47,6 @@
         "border-right",
         "border-top",
         "color",
-        "count",
         "fontFamily",
         "outline",
         "pixels",
@@ -61,14 +59,13 @@
     },
     "skin": {
       "states": 14,
-      "matchingStates": 2,
-      "checks": 7236,
-      "matchingChecks": 7208,
+      "matchingStates": 4,
+      "checks": 15668,
+      "matchingChecks": 15664,
       "examplesAtParity": [
         "Nothing To Scroll"
       ],
       "differingProperties": [
-        "count",
         "outline",
         "pixels"
       ]
@@ -77,53 +74,11 @@
   "beyondAppConfig": [],
   "remaining": [
     {
-      "part": "scrollbar",
-      "property": "count",
-      "examples": [
-        "Horizontal",
-        "Default"
-      ],
-      "states": [
-        "light rest",
-        "light scrolled",
-        "light focus",
-        "dark rest",
-        "dark scrolled",
-        "dark focus"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top."
-    },
-    {
-      "part": "thumb",
-      "property": "count",
-      "examples": [
-        "Horizontal",
-        "Default"
-      ],
-      "states": [
-        "light rest",
-        "light scrolled",
-        "light focus",
-        "dark rest",
-        "dark scrolled",
-        "dark focus"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top."
-    },
-    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Horizontal",
-        "Default"
+        "Demo",
+        "Horizontal Demo"
       ],
       "states": [
         "light rest",
@@ -135,16 +90,16 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 1902
+        "skinned": 285
       },
-      "gap": "The pixels of the gaps above."
+      "gap": "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top."
     },
     {
       "part": "root",
       "property": "outline",
       "examples": [
-        "Horizontal",
-        "Default"
+        "Demo",
+        "Horizontal Demo"
       ],
       "states": [
         "light focus",

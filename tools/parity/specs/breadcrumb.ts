@@ -26,7 +26,7 @@ export default defineParity({
   interactive: ["link", "menuTrigger"],
   gaps: [
     {
-      examples: ["Dropdown"],
+      examples: ["Demo", "Dropdown"],
       states: ["press"],
       parts: ["screenshot"],
       properties: ["pixels"],
@@ -37,7 +37,7 @@ export default defineParity({
   states: [
     {
       name: "menu open",
-      examples: ["Dropdown"],
+      examples: ["Demo", "Dropdown"],
       // With the keyboard, because Reka UI hides the pointer from the page while a menu is open.
       enter: async ({ page, example }) => {
         await example.getByRole("button").focus();

@@ -29,14 +29,14 @@ export default defineParity({
   },
   interactive: ["handle"],
   states: [
-    { name: "dragged", examples: ["Default", "With Handle"], enter: drag({ x: 60, y: 0 }) },
+    { name: "dragged", examples: ["Demo", "Handle"], enter: drag({ x: 60, y: 0 }) },
     { name: "dragged", examples: ["Vertical"], enter: drag({ x: 0, y: 40 }) },
     { name: "dragged", examples: ["Disabled"], enter: drag({ x: 60, y: 0 }) },
   ],
   gaps: [
     {
       states: ["dragged"],
-      parts: ["panel", "handle", "grip"],
+      parts: ["group", "panel", "handle", "grip"],
       properties: ["x", "y", "width", "height"],
       reason:
         "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100.",

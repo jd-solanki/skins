@@ -1,14 +1,16 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-const cartesian = [
-  "Bar",
-  "No Grid Or Axis",
+const bars = [
+  "Demo",
+  "Your First Chart",
+  "Add a Grid",
+  "Add an Axis",
+  "Add Tooltip",
+  "Add Legend",
   "Y Axis",
-  "Legend",
   "Legend On Top",
-  "Line",
-  "Stacked Area",
 ];
+const hoverable = ["Demo", "Add Tooltip", "Add Legend", "Y Axis", "Line", "Stacked Area"];
 const charts = { reference: ".recharts-wrapper > svg", skinned: "svg.ts-chart" };
 const tooltip = {
   reference: ".recharts-tooltip-wrapper > div",
@@ -41,7 +43,21 @@ async function focusByKeyboard({ page, example, app }: StateContext) {
 export default defineParity({
   slug: "chart",
   parts: {
-    container: { reference: '[data-slot="chart"]', skinned: '[data-slot="root"]' },
+    card: {
+      reference: '[data-slot="card"]',
+      skinned: '[data-slot="root"]:has([data-slot="body"])',
+    },
+    cardHeader: { reference: '[data-slot="card-header"]', skinned: '[data-slot="header"]' },
+    cardBody: { reference: '[data-slot="card-content"]', skinned: '[data-slot="body"]' },
+    cardText: {
+      reference: '[data-slot="card-title"], [data-slot="card-description"]',
+      skinned: '[data-slot="header"] > :first-child > div',
+    },
+    device: { reference: "[data-example] button", skinned: "[data-example] button" },
+    container: {
+      reference: '[data-slot="chart"]',
+      skinned: '[data-slot="root"]:not(:has([data-slot="body"]))',
+    },
     surface: charts,
     xTick: {
       reference: ".recharts-xAxis-tick-labels text",
@@ -62,10 +78,6 @@ export default defineParity({
     legendSwatch: {
       reference: ".recharts-legend-wrapper > div > div > div",
       skinned: '[data-ts-key="legend"] circle',
-    },
-    gridLine: {
-      reference: ".recharts-cartesian-grid-horizontal line",
-      skinned: '[data-ts-key="grid"] line',
     },
     tooltip,
     tooltipTitle: {
@@ -90,11 +102,40 @@ export default defineParity({
     },
   },
   states: [
-    { name: "hover", examples: cartesian, enter: hoverChart },
+    { name: "hover", examples: hoverable, enter: hoverChart },
     { name: "hover", examples: ["Donut"], enter: hoverSlice },
-    { name: "focus", examples: ["Bar", "Line"], enter: focusByKeyboard },
+    { name: "focus", examples: ["Add Tooltip", "Line"], enter: focusByKeyboard },
+    {
+      name: "mobile chosen",
+      examples: ["Demo"],
+      enter: async ({ page, example }) => {
+        await example.getByRole("button", { name: "Mobile" }).click();
+        await page.mouse.move(0, 0);
+      },
+    },
   ],
   gaps: [
+    {
+      examples: ["Demo"],
+      parts: ["card", "cardBody"],
+      properties: ["textX", "textY", "textWidth", "textHeight"],
+      reason:
+        "The boxes match. The text inside them is the axis and tooltip text of the gaps below.",
+    },
+    {
+      examples: ["Demo"],
+      parts: ["xTick"],
+      properties: ["count"],
+      reason:
+        "A script leaves out the days that do not fit. The docs ask recharts for 32px between two labels, TanStack Charts packs them closer, and Nuxt UI's Chart has no prop for it.",
+    },
+    {
+      examples: ["Demo", "Add Tooltip", "Add Legend"],
+      parts: ["tooltipTitle"],
+      properties: ["textWidth"],
+      reason:
+        "The docs format a label twice: short on the axis (Jan) and long in the tooltip (January). Nuxt UI's Chart shows the text of the data in both places, and formats only values.",
+    },
     {
       parts: ["container"],
       properties: ["textX", "textY", "textWidth", "textHeight"],
@@ -169,7 +210,7 @@ export default defineParity({
         "A script draws the curves on a scale with other steps and another height. On hover, shadcn/ui puts a dot on every line and Nuxt UI only on the nearest one.",
     },
     {
-      examples: ["Bar", "No Grid Or Axis", "Y Axis", "Legend", "Legend On Top"],
+      examples: bars,
       parts: ["screenshot"],
       properties: ["pixels"],
       reason:

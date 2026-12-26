@@ -1,14 +1,27 @@
 <script setup lang="ts">
+const controlled = ref(50);
 const sizes = ["2xs", "xs", "sm", "md", "lg", "xl", "2xl"] as const;
 </script>
 
 <template>
   <ComponentPage slug="progress">
-    <Example name="Default">
-      <UProgress :model-value="66" />
+    <Example name="Demo" docs="progress-demo">
+      <!-- The docs start at 13 and move here after half a second, which no measurement can rely on. -->
+      <UProgress :model-value="66" class="w-[60%]" />
     </Example>
-    <Example name="Width">
-      <UProgress :model-value="33" class="w-[60%]" />
+    <Example name="Label" docs="progress-label">
+      <UFormField label="Upload progress" class="w-full max-w-sm">
+        <template #hint>
+          <span class="tabular-nums">56%</span>
+        </template>
+        <UProgress :model-value="56" />
+      </UFormField>
+    </Example>
+    <Example name="Controlled" docs="progress-controlled">
+      <div class="flex w-full max-w-sm flex-col gap-4">
+        <UProgress :model-value="controlled" class="w-full" />
+        <USlider v-model="controlled" :min="0" :max="100" :step="1" />
+      </div>
     </Example>
     <Example name="Empty and Full">
       <div class="flex flex-col gap-4">
@@ -22,10 +35,6 @@ const sizes = ["2xs", "xs", "sm", "md", "lg", "xl", "2xl"] as const;
         <UProgress :model-value="56" status />
       </div>
     </Example>
-    <Example
-      name="With Label"
-      no-counterpart="Nuxt UI's Progress has no label. Its status slot takes free content, which the app has to style."
-    />
     <Example
       name="Indeterminate"
       no-counterpart="shadcn/ui's bar stays empty while the value is unknown. Nuxt UI animates it."

@@ -1,47 +1,58 @@
 <script setup lang="ts">
-import type { BreadcrumbItem } from "@nuxt/ui";
+import type { BreadcrumbItem, DropdownMenuItem } from "@nuxt/ui";
 
-const home = { label: "Home", to: "#home" };
 const page = { label: "Breadcrumb" };
-
-const items: BreadcrumbItem[] = [home, { label: "Components", to: "#components" }, page];
-
+const basicItems: BreadcrumbItem[] = [
+  { label: "Home", to: "#" },
+  { label: "Components", to: "#" },
+  page,
+];
+const separatorItems: BreadcrumbItem[] = [
+  { label: "Home", to: "/" },
+  { label: "Components", to: "/components" },
+  page,
+];
+const collapsedItems: BreadcrumbItem[] = [
+  { label: "Home", to: "/" },
+  { icon: "i-lucide-ellipsis" },
+  { label: "Components", to: "/docs/components" },
+  page,
+];
+const linkItems: BreadcrumbItem[] = [
+  { label: "Home", to: "#link-component" },
+  { label: "Components", to: "#link-component" },
+  page,
+];
 const itemsWithIcon: BreadcrumbItem[] = [
-  { ...home, icon: "i-lucide-house" },
+  { label: "Home", icon: "i-lucide-house", to: "#home" },
   { label: "Components", icon: "i-lucide-folder" },
 ];
 
-const itemsWithEllipsis: BreadcrumbItem[] = [home, { icon: "i-lucide-ellipsis" }, page];
-
+const menuItems: DropdownMenuItem[] = [
+  { label: "Documentation" },
+  { label: "Themes" },
+  { label: "GitHub" },
+];
 // Written out, because TypeScript finds the slot name only in one literal.
-const itemsWithDropdown = [
-  { label: "Home", to: "#home" },
-  {
-    slot: "dropdown" as const,
-    children: [{ label: "Documentation" }, { label: "Themes" }, { label: "GitHub" }],
-  },
+const demoItems = [
+  { label: "Home", to: "#" },
+  { slot: "menu" as const },
+  { label: "Components", to: "#" },
+  { label: "Breadcrumb" },
+] satisfies BreadcrumbItem[];
+const dropdownItems = [
+  { label: "Home", to: "/" },
+  { label: "Components", slot: "menu" as const },
   { label: "Breadcrumb" },
 ] satisfies BreadcrumbItem[];
 </script>
 
 <template>
   <ComponentPage slug="breadcrumb">
-    <Example name="Default">
-      <UBreadcrumb :items="items" />
-    </Example>
-    <Example name="Custom Separator">
-      <UBreadcrumb :items="items" separator-icon="i-lucide-dot" />
-    </Example>
-    <Example name="With Icon">
-      <UBreadcrumb :items="itemsWithIcon" />
-    </Example>
-    <Example name="Ellipsis">
-      <UBreadcrumb :items="itemsWithEllipsis" />
-    </Example>
-    <Example name="Dropdown">
-      <UBreadcrumb :items="itemsWithDropdown">
-        <template #dropdown="{ item }">
-          <UDropdownMenu :items="item.children">
+    <Example name="Demo" docs="breadcrumb-demo">
+      <UBreadcrumb :items="demoItems">
+        <template #menu>
+          <UDropdownMenu :items="menuItems">
             <UButton
               size="sm"
               color="neutral"
@@ -52,6 +63,33 @@ const itemsWithDropdown = [
           </UDropdownMenu>
         </template>
       </UBreadcrumb>
+    </Example>
+    <Example name="Basic" docs="breadcrumb-basic">
+      <UBreadcrumb :items="basicItems" />
+    </Example>
+    <Example name="Custom separator" docs="breadcrumb-separator">
+      <UBreadcrumb :items="separatorItems" separator-icon="i-lucide-dot" />
+    </Example>
+    <Example name="Dropdown" docs="breadcrumb-dropdown">
+      <UBreadcrumb :items="dropdownItems" separator-icon="i-lucide-dot">
+        <template #menu="{ item }">
+          <UDropdownMenu :items="menuItems">
+            <button class="flex items-center gap-1">
+              {{ item.label }}
+              <UIcon name="i-lucide-chevron-down" class="size-3.5" />
+            </button>
+          </UDropdownMenu>
+        </template>
+      </UBreadcrumb>
+    </Example>
+    <Example name="Collapsed" docs="breadcrumb-ellipsis">
+      <UBreadcrumb :items="collapsedItems" />
+    </Example>
+    <Example name="Link component" docs="breadcrumb-link">
+      <UBreadcrumb :items="linkItems" />
+    </Example>
+    <Example name="With Icon">
+      <UBreadcrumb :items="itemsWithIcon" />
     </Example>
   </ComponentPage>
 </template>

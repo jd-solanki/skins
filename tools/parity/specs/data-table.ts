@@ -1,13 +1,5 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-async function openMenu({ page, example }: StateContext) {
-  await example
-    .getByRole("button", { name: /open menu|columns/i })
-    .first()
-    .click();
-  await page.getByRole("menu").waitFor();
-}
-
 export default defineParity({
   slug: "data-table",
   parts: {
@@ -26,60 +18,84 @@ export default defineParity({
     checkbox: { reference: '[role="checkbox"]', skinned: '[role="checkbox"]' },
     check: { reference: '[role="checkbox"] svg', skinned: '[role="checkbox"] .iconify' },
     button: {
-      reference: "[data-example] button:not([role])",
-      skinned: "[data-example] button:not([role])",
+      reference: "button:not([role])",
+      skinned: "button:not([role])",
     },
     buttonIcon: {
-      reference: "[data-example] button:not([role]) svg",
-      skinned: "[data-example] button:not([role]) .iconify",
+      reference: "button:not([role]) svg",
+      skinned: "button:not([role]) .iconify",
     },
     filter: { reference: "input[placeholder]", skinned: "input[placeholder]" },
     selectionCount: {
-      reference: '[data-slot="selection-count"]',
-      skinned: '[data-slot="selection-count"]',
+      reference: "[data-example] .flex-1.text-sm",
+      skinned: "[data-example] .flex-1.text-sm",
     },
     menu: { reference: '[role="menu"]', skinned: '[role="menu"]' },
     menuItem: { reference: '[role^="menuitem"]', skinned: '[role^="menuitem"]' },
   },
-  interactive: ["row", "checkbox", "button"],
+  interactive: ["checkbox", "button"],
   states: [
-    { name: "menu open", examples: ["Row Actions", "Toolbar And Pagination"], enter: openMenu },
+    ...["Columns", "Open menu"].map((name) => ({
+      name: `${name} open`,
+      examples: ["Demo"],
+      enter: async ({ page, example }: StateContext) => {
+        await example.getByRole("button", { name }).first().click();
+        await page.getByRole("menu").waitFor();
+      },
+    })),
     ...["ascending", "descending"].map((name, index) => ({
       name: `sorted ${name}`,
-      examples: ["Sorting"],
+      examples: ["Demo"],
       enter: async ({ page, example }: StateContext) => {
         await example.getByRole("button", { name: "Email" }).click({ clickCount: index + 1 });
         await page.mouse.move(0, 0);
       },
     })),
-    {
-      name: "row selected by click",
-      examples: ["Toolbar And Pagination"],
-      enter: async ({ page, example }) => {
-        await example.getByRole("checkbox", { name: "Select row" }).first().click();
+    ...["Select row", "Select all"].map((name) => ({
+      name: `${name} checked`,
+      examples: ["Demo"],
+      enter: async ({ page, example }: StateContext) => {
+        await example.getByRole("checkbox", { name }).first().click();
         await page.mouse.move(0, 0);
       },
-    },
-    {
-      name: "all rows selected by click",
-      examples: ["Row Selection", "Toolbar And Pagination"],
-      enter: async ({ page, example }) => {
-        await example.getByRole("checkbox", { name: "Select all" }).click();
-        await page.mouse.move(0, 0);
+    })),
+    ...[
+      { name: "filtered", text: "a" },
+      { name: "nothing found", text: "nobody" },
+    ].map(({ name, text }) => ({
+      name,
+      examples: ["Demo"],
+      enter: async ({ example }: StateContext) => {
+        await example.getByPlaceholder("Filter emails...").fill(text);
       },
-    },
+    })),
   ],
   gaps: [
     {
-      examples: ["Row Selection", "Toolbar And Pagination"],
+      examples: ["Demo"],
+      states: ["nothing"],
+      parts: ["screenshot"],
+      properties: ["pixels"],
+      reason:
+        "Two pixels of one letter in the row count. React writes the sentence as several texts and Vue as one, and the browser shades the letters of each text by itself. Split the same way, the letter changes in Nuxt UI too.",
+    },
+    {
+      examples: ["Demo"],
+      states: ["press"],
+      parts: ["menu", "menuItem", "screenshot"],
+      properties: ["count", "pixels"],
+      reason:
+        "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when.",
+    },
+    {
+      states: ["Select"],
       parts: ["checkbox", "check"],
       properties: ["background", "color"],
       reason:
         "When only some rows are selected, shadcn/ui's header checkbox shows a check mark on the unchecked grey box, which reads as checked. The skin's Checkbox keeps Nuxt UI's dash on a filled box, which reads as partly selected. This is Checkbox's look, not Table's.",
     },
     {
-      examples: ["Row Actions", "Toolbar And Pagination"],
-      states: ["menu"],
+      states: ["Columns", "Open"],
       parts: ["button"],
       properties: ["background"],
       reason:

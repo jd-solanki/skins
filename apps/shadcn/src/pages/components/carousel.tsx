@@ -1,4 +1,5 @@
-import { ComponentPage, Example } from "@/components/example";
+import * as React from "react";
+import Autoplay from "embla-carousel-autoplay";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Carousel,
@@ -6,106 +7,216 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
+  type CarouselApi,
 } from "@/components/ui/carousel";
+import { ComponentPage, Example } from "@/components/example";
 
-const slides = [1, 2, 3, 4, 5];
 const notes = [
   "Short note.",
   "A longer note that needs several lines, so it makes this slide taller than its neighbour.",
   "Another short note.",
 ];
 
-function SquareSlide({ slide }: { slide: number }) {
+function CarouselDemo() {
   return (
-    <div className="p-1">
-      <Card>
-        <CardContent>
-          <div className="flex aspect-square items-center justify-center">
-            <span className="text-3xl font-semibold">{slide}</span>
-          </div>
-        </CardContent>
-      </Card>
+    <Carousel className="w-full max-w-[12rem] sm:max-w-xs">
+      <CarouselContent>
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index}>
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-4xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
+  );
+}
+
+function CarouselSize() {
+  return (
+    <Carousel
+      opts={{
+        align: "start",
+      }}
+      className="w-full max-w-[12rem] sm:max-w-xs md:max-w-sm"
+    >
+      <CarouselContent>
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index} className="basis-1/2 lg:basis-1/3">
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-3xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
+  );
+}
+
+function CarouselSpacing() {
+  return (
+    <Carousel className="w-full max-w-[12rem] sm:max-w-xs md:max-w-sm">
+      <CarouselContent className="-ml-1">
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index} className="basis-1/2 pl-1 lg:basis-1/3">
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-2xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
+  );
+}
+
+function CarouselOrientation() {
+  return (
+    <Carousel
+      opts={{
+        align: "start",
+      }}
+      orientation="vertical"
+      className="w-full max-w-xs"
+    >
+      <CarouselContent className="-mt-1 h-[270px]">
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index} className="basis-1/2 pt-1">
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex items-center justify-center p-6">
+                  <span className="text-3xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
+  );
+}
+
+function CarouselApiDemo() {
+  const [api, setApi] = React.useState<CarouselApi>();
+  const [current, setCurrent] = React.useState(0);
+  const [count, setCount] = React.useState(0);
+
+  React.useEffect(() => {
+    if (!api) {
+      return;
+    }
+
+    setCount(api.scrollSnapList().length);
+    setCurrent(api.selectedScrollSnap() + 1);
+
+    api.on("select", () => {
+      setCurrent(api.selectedScrollSnap() + 1);
+    });
+  }, [api]);
+
+  return (
+    <div className="mx-auto max-w-[10rem] sm:max-w-xs">
+      <Carousel setApi={setApi} className="w-full max-w-xs">
+        <CarouselContent>
+          {Array.from({ length: 5 }).map((_, index) => (
+            <CarouselItem key={index}>
+              <Card className="m-px">
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-4xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+        <CarouselPrevious />
+        <CarouselNext />
+      </Carousel>
+      <div className="py-2 text-center text-sm text-muted-foreground">
+        Slide {current} of {count}
+      </div>
     </div>
+  );
+}
+
+function CarouselPlugin() {
+  const plugin = React.useRef(Autoplay({ delay: 2000, stopOnInteraction: true }));
+
+  return (
+    <Carousel
+      plugins={[plugin.current]}
+      className="w-full max-w-[10rem] sm:max-w-xs"
+      onMouseEnter={plugin.current.stop}
+      onMouseLeave={plugin.current.reset}
+    >
+      <CarouselContent>
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index}>
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-4xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
   );
 }
 
 export default function CarouselPage() {
   return (
     <ComponentPage slug="carousel">
-      <Example name="Default">
-        <Carousel className="mx-auto w-full max-w-xs">
-          <CarouselContent>
-            {slides.map((slide) => (
-              <CarouselItem key={slide}>
-                <SquareSlide slide={slide} />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+      <Example name="Demo" docs="carousel-demo">
+        <div className="flex justify-center">
+          <CarouselDemo />
+        </div>
       </Example>
-      <Example name="Start Index">
-        <Carousel className="mx-auto w-full max-w-xs" opts={{ startIndex: 2 }}>
-          <CarouselContent>
-            {slides.map((slide) => (
-              <CarouselItem key={slide}>
-                <SquareSlide slide={slide} />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+      <Example name="Sizes" docs="carousel-size">
+        <div className="flex justify-center">
+          <CarouselSize />
+        </div>
       </Example>
-      <Example name="Sizes">
-        <Carousel className="mx-auto w-full max-w-sm" opts={{ align: "start" }}>
-          <CarouselContent>
-            {slides.map((slide) => (
-              <CarouselItem key={slide} className="basis-1/3">
-                <SquareSlide slide={slide} />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+      <Example name="Spacing" docs="carousel-spacing">
+        <div className="flex justify-center">
+          <CarouselSpacing />
+        </div>
       </Example>
-      <Example name="Spacing">
-        <Carousel className="mx-auto w-full max-w-sm" opts={{ align: "start" }}>
-          <CarouselContent className="-ml-1">
-            {slides.map((slide) => (
-              <CarouselItem key={slide} className="basis-1/2 pl-1">
-                <SquareSlide slide={slide} />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+      <Example name="Orientation" docs="carousel-orientation">
+        <div className="flex justify-center py-12">
+          <CarouselOrientation />
+        </div>
       </Example>
-      <Example name="Vertical">
-        <Carousel
-          className="mx-auto my-12 w-full max-w-xs"
-          orientation="vertical"
-          opts={{ align: "start" }}
-        >
-          <CarouselContent className="h-[270px]">
-            {slides.map((slide) => (
-              <CarouselItem key={slide} className="basis-1/2">
-                <Card>
-                  <CardContent>
-                    <div className="flex items-center justify-center">
-                      <span className="text-3xl font-semibold">{slide}</span>
-                    </div>
-                  </CardContent>
-                </Card>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+      <Example name="API" docs="carousel-api">
+        <CarouselApiDemo />
+      </Example>
+      <Example name="Plugins" docs="carousel-plugin">
+        <div className="flex justify-center">
+          <CarouselPlugin />
+        </div>
       </Example>
       <Example name="Uneven Slides">
         <Carousel className="mx-auto w-full max-w-sm" opts={{ align: "start" }}>

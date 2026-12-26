@@ -2,10 +2,10 @@
   "slug": "resizable",
   "examples": {
     "compared": [
-      "Default",
-      "With Handle",
+      "Demo",
       "Vertical",
-      "Nested",
+      "Handle",
+      "Without Handle",
       "Disabled"
     ],
     "noCounterpart": {}
@@ -14,8 +14,8 @@
     "stock": {
       "states": 54,
       "matchingStates": 0,
-      "checks": 10484,
-      "matchingChecks": 7524,
+      "checks": 10752,
+      "matchingChecks": 7726,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -46,8 +46,8 @@
     "config": {
       "states": 54,
       "matchingStates": 0,
-      "checks": 11528,
-      "matchingChecks": 9207,
+      "checks": 11688,
+      "matchingChecks": 9239,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -76,10 +76,10 @@
     "skin": {
       "states": 54,
       "matchingStates": 48,
-      "checks": 11528,
-      "matchingChecks": 11500,
+      "checks": 11688,
+      "matchingChecks": 11644,
       "examplesAtParity": [
-        "Nested",
+        "Without Handle",
         "Disabled"
       ],
       "differingProperties": [
@@ -94,11 +94,43 @@
   "beyondAppConfig": [],
   "remaining": [
     {
+      "part": "group",
+      "property": "x",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 292.5,
+        "skinned": 291.94
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "group",
+      "property": "width",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 130.5,
+        "skinned": 131.06
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
       "part": "panel",
       "property": "width",
       "examples": [
-        "Default",
-        "With Handle"
+        "Demo",
+        "Handle"
       ],
       "states": [
         "light dragged",
@@ -114,8 +146,8 @@
       "part": "panel",
       "property": "x",
       "examples": [
-        "Default",
-        "With Handle"
+        "Demo",
+        "Handle"
       ],
       "states": [
         "light dragged",
@@ -131,8 +163,8 @@
       "part": "handle",
       "property": "x",
       "examples": [
-        "Default",
-        "With Handle"
+        "Demo",
+        "Handle"
       ],
       "states": [
         "light dragged",
@@ -143,6 +175,55 @@
         "skinned": 290.94
       },
       "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "handle",
+      "property": "width",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 130.5,
+        "skinned": 131.06
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "grip",
+      "property": "x",
+      "examples": [
+        "Demo",
+        "Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 290,
+        "skinned": 289.44
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "The pixels of the gaps above."
     },
     {
       "part": "panel",
@@ -191,54 +272,6 @@
         "skinned": 129.66
       },
       "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
-    },
-    {
-      "part": "grip",
-      "property": "y",
-      "examples": [
-        "Vertical"
-      ],
-      "states": [
-        "light dragged",
-        "dark dragged"
-      ],
-      "sample": {
-        "reference": 128.75,
-        "skinned": 128.16
-      },
-      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
-    },
-    {
-      "part": "grip",
-      "property": "x",
-      "examples": [
-        "With Handle"
-      ],
-      "states": [
-        "light dragged",
-        "dark dragged"
-      ],
-      "sample": {
-        "reference": 194.75,
-        "skinned": 194.19
-      },
-      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "With Handle"
-      ],
-      "states": [
-        "light dragged",
-        "dark dragged"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "The pixels of the gaps above."
     }
   ]
 }

@@ -1,6 +1,6 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-const examples = ["Default", "Start Index", "Sizes", "Spacing", "Vertical", "Uneven Slides"];
+const examples = ["Demo", "Sizes", "Spacing", "Orientation", "API", "Uneven Slides"];
 
 async function slideOn({ page, example }: StateContext) {
   await example.getByRole("button", { name: /next/i }).click();
@@ -25,13 +25,32 @@ export default defineParity({
     },
     previous: { reference: '[data-slot="carousel-previous"]', skinned: '[data-slot="prev"]' },
     next: { reference: '[data-slot="carousel-next"]', skinned: '[data-slot="next"]' },
+    status: { reference: "[data-example] .py-2", skinned: "[data-example] .py-2" },
     icon: {
       reference: '[data-slot^="carousel-"] > svg',
       skinned: ':is([data-slot="prev"], [data-slot="next"]) > .iconify',
     },
   },
-  interactive: ["previous", "next"],
-  states: [{ name: "next slide", examples, enter: slideOn }],
+  // Not a sweep of every example: they share one look, and the slides of "Plugins" move by themselves.
+  states: [
+    { name: "next slide", examples, enter: slideOn },
+    ...(["hover", "press"] as const).map((name) => ({
+      name: `${name} next`,
+      examples: ["Demo", "Orientation"],
+      enter: async ({ page, example }: StateContext) => {
+        await example.getByRole("button", { name: /next/i }).hover();
+        if (name === "press") await page.mouse.down();
+      },
+    })),
+    {
+      name: "focus next",
+      examples: ["Demo", "Orientation"],
+      enter: async ({ page, example }) => {
+        await page.keyboard.press("Shift");
+        await example.getByRole("button", { name: /next/i }).focus();
+      },
+    },
+  ],
   gaps: [
     {
       examples: ["Uneven Slides"],

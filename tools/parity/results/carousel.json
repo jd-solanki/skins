@@ -2,11 +2,12 @@
   "slug": "carousel",
   "examples": {
     "compared": [
-      "Default",
-      "Start Index",
+      "Demo",
       "Sizes",
       "Spacing",
-      "Vertical",
+      "Orientation",
+      "API",
+      "Plugins",
       "Uneven Slides"
     ],
     "noCounterpart": {
@@ -15,10 +16,10 @@
   },
   "modes": {
     "stock": {
-      "states": 86,
+      "states": 38,
       "matchingStates": 0,
-      "checks": 35614,
-      "matchingChecks": 26837,
+      "checks": 16144,
+      "matchingChecks": 11440,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -49,10 +50,10 @@
       ]
     },
     "config": {
-      "states": 86,
+      "states": 38,
       "matchingStates": 0,
-      "checks": 35614,
-      "matchingChecks": 30484,
+      "checks": 16144,
+      "matchingChecks": 13842,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -71,20 +72,22 @@
         "shadow",
         "textHeight",
         "textWidth",
-        "textX"
+        "textX",
+        "textY"
       ]
     },
     "skin": {
-      "states": 86,
-      "matchingStates": 72,
-      "checks": 35614,
-      "matchingChecks": 35558,
+      "states": 38,
+      "matchingStates": 34,
+      "checks": 16144,
+      "matchingChecks": 16128,
       "examplesAtParity": [
-        "Default",
-        "Start Index",
+        "Demo",
         "Sizes",
         "Spacing",
-        "Vertical"
+        "Orientation",
+        "API",
+        "Plugins"
       ],
       "differingProperties": [
         "height",
@@ -102,18 +105,8 @@
       ],
       "states": [
         "light rest",
-        "light hover previous 0",
-        "light press previous 0",
-        "light hover next 0",
-        "light press next 0",
-        "light focus next 0",
         "light next slide",
         "dark rest",
-        "dark hover previous 0",
-        "dark press previous 0",
-        "dark hover next 0",
-        "dark press next 0",
-        "dark focus next 0",
         "dark next slide"
       ],
       "sample": {
@@ -130,18 +123,8 @@
       ],
       "states": [
         "light rest",
-        "light hover previous 0",
-        "light press previous 0",
-        "light hover next 0",
-        "light press next 0",
-        "light focus next 0",
         "light next slide",
         "dark rest",
-        "dark hover previous 0",
-        "dark press previous 0",
-        "dark hover next 0",
-        "dark press next 0",
-        "dark focus next 0",
         "dark next slide"
       ],
       "sample": {
@@ -158,18 +141,8 @@
       ],
       "states": [
         "light rest",
-        "light hover previous 0",
-        "light press previous 0",
-        "light hover next 0",
-        "light press next 0",
-        "light focus next 0",
         "light next slide",
         "dark rest",
-        "dark hover previous 0",
-        "dark press previous 0",
-        "dark hover next 0",
-        "dark press next 0",
-        "dark focus next 0",
         "dark next slide"
       ],
       "sample": {

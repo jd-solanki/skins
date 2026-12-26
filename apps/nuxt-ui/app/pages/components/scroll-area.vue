@@ -1,33 +1,51 @@
 <script setup lang="ts">
-const tags = Array.from({ length: 20 }, (_, index) => `v1.2.0-beta.${20 - index}`);
-const cover =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 4'%3E%3Crect width='3' height='4' fill='%23888'/%3E%3C/svg%3E";
-const artists = ["Ornella Binni", "Tom Byrom", "Vladimir Malyavko"];
+const tags = Array.from({ length: 50 }, (_, index) => `v1.2.0-beta.${50 - index}`);
+const works = [
+  {
+    artist: "Ornella Binni",
+    art: "https://images.unsplash.com/photo-1465869185982-5a1a7522cbcb?auto=format&fit=crop&w=300&q=80",
+  },
+  {
+    artist: "Tom Byrom",
+    art: "https://images.unsplash.com/photo-1548516173-3cabfa4607e9?auto=format&fit=crop&w=300&q=80",
+  },
+  {
+    artist: "Vladimir Malyavko",
+    art: "https://images.unsplash.com/photo-1494337480532-3725c85fd2ab?auto=format&fit=crop&w=300&q=80",
+  },
+];
 const oneDirectionOnly = "Nuxt UI's ScrollArea scrolls along its `orientation` only.";
 </script>
 
 <template>
   <ComponentPage slug="scroll-area">
-    <Example name="Default">
-      <UScrollArea class="h-72 w-48 rounded-md border border-default">
+    <Example name="Demo" docs="scroll-area-demo">
+      <UScrollArea class="h-72 w-48 rounded-md border">
         <div class="p-4">
           <h4 class="mb-4 text-sm leading-none font-medium">Tags</h4>
-          <div v-for="tag in tags" :key="tag">
+          <template v-for="tag in tags" :key="tag">
             <div class="text-sm">{{ tag }}</div>
             <USeparator class="my-2" />
-          </div>
+          </template>
         </div>
       </UScrollArea>
     </Example>
-    <Example name="Horizontal">
-      <UScrollArea
-        orientation="horizontal"
-        class="w-96 rounded-md border border-default whitespace-nowrap"
-      >
-        <div class="flex w-max gap-4 p-4">
-          <figure v-for="artist in artists" :key="artist" class="shrink-0">
-            <img :src="cover" alt="" class="h-52 w-39 rounded-md object-cover" />
-            <figcaption class="pt-2 text-xs text-muted">{{ artist }}</figcaption>
+    <Example name="Horizontal Demo" docs="scroll-area-horizontal-demo">
+      <UScrollArea orientation="horizontal" class="w-96 rounded-md border whitespace-nowrap">
+        <div class="flex w-max space-x-4 p-4">
+          <figure v-for="{ artist, art } in works" :key="artist" class="shrink-0">
+            <div class="overflow-hidden rounded-md">
+              <img
+                :src="art"
+                :alt="`Photo by ${artist}`"
+                class="aspect-[3/4] h-fit w-fit object-cover"
+                width="300"
+                height="400"
+              />
+            </div>
+            <figcaption class="pt-2 text-xs text-muted-foreground">
+              Photo by <span class="font-semibold text-foreground">{{ artist }}</span>
+            </figcaption>
           </figure>
         </div>
       </UScrollArea>
