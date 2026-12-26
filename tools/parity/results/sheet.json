@@ -1,0 +1,419 @@
+{
+  "slug": "sheet",
+  "examples": {
+    "compared": [
+      "Right",
+      "Left",
+      "Top",
+      "Bottom",
+      "Form",
+      "No Close Button",
+      "Scrollable Content"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 54,
+      "matchingStates": 0,
+      "checks": 13526,
+      "matchingChecks": 8471,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 54,
+      "matchingStates": 0,
+      "checks": 13526,
+      "matchingChecks": 11628,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 54,
+      "matchingStates": 40,
+      "checks": 13526,
+      "matchingChecks": 13396,
+      "examplesAtParity": [
+        "No Close Button"
+      ],
+      "differingProperties": [
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "The keyframes that fade the sheet in over a short distance. Nuxt UI only has keyframes that slide it in from off the screen."
+  ],
+  "remaining": [
+    {
+      "part": "footerButton",
+      "property": "shadow",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-top",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-right",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-bottom",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-left",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "shadow",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-top",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-right",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-bottom",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-left",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Bottom",
+        "Scrollable Content",
+        "Left",
+        "Top",
+        "Form",
+        "Right"
+      ],
+      "states": [
+        "light open by keyboard",
+        "light open",
+        "dark open by keyboard",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 8399
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "input",
+      "property": "shadow",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open",
+        "light open by keyboard",
+        "dark open",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
+    },
+    {
+      "part": "input",
+      "property": "border-top",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open",
+        "light open by keyboard",
+        "dark open",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
+    },
+    {
+      "part": "input",
+      "property": "border-right",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open",
+        "light open by keyboard",
+        "dark open",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
+    },
+    {
+      "part": "input",
+      "property": "border-bottom",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open",
+        "light open by keyboard",
+        "dark open",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
+    },
+    {
+      "part": "input",
+      "property": "border-left",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open",
+        "light open by keyboard",
+        "dark open",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
+    }
+  ]
+}
