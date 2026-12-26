@@ -122,6 +122,218 @@
   ],
   "remaining": [
     {
+      "part": "caption",
+      "property": "count",
+      "examples": [
+        "Range Calendar"
+      ],
+      "states": [
+        "light rest",
+        "light hover range start",
+        "light press range start",
+        "light focus range start",
+        "light hover range middle",
+        "light press range middle",
+        "light focus range middle",
+        "light hover range end",
+        "light press range end",
+        "light focus range end",
+        "light next month",
+        "dark rest",
+        "dark hover range start",
+        "dark press range start",
+        "dark focus range start",
+        "dark hover range middle",
+        "dark press range middle",
+        "dark focus range middle",
+        "dark hover range end",
+        "dark press range end",
+        "dark focus range end",
+        "dark next month"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"June - July 2025\", and a skin cannot split it."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Range Calendar",
+        "Booked dates",
+        "Week Numbers",
+        "Demo",
+        "Persian Calendar"
+      ],
+      "states": [
+        "light rest",
+        "light hover range start",
+        "light press range start",
+        "light focus range start",
+        "light hover range middle",
+        "light press range middle",
+        "light focus range middle",
+        "light hover range end",
+        "light press range end",
+        "light focus range end",
+        "light next month",
+        "light focus booked day",
+        "light press outside day",
+        "light focus outside day",
+        "dark focus booked day",
+        "dark rest",
+        "dark next month",
+        "dark press outside day",
+        "dark focus outside day",
+        "dark hover range start",
+        "dark press range start",
+        "dark focus range start",
+        "dark hover range middle",
+        "dark press range middle",
+        "dark focus range middle",
+        "dark hover range end",
+        "dark press range end",
+        "dark focus range end"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1867
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "day",
+      "property": "shadow",
+      "examples": [
+        "Booked dates"
+      ],
+      "states": [
+        "light focus booked day",
+        "dark focus booked day"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is."
+    },
+    {
+      "part": "root",
+      "property": "textX",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 391.83,
+        "skinned": 395.86
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "root",
+      "property": "textWidth",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 240.59,
+        "skinned": 236.56
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "weekNumber",
+      "property": "textX",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 393.36,
+        "skinned": 397.39
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "weekNumber",
+      "property": "textWidth",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 13.28,
+        "skinned": 5.22
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "card",
+      "property": "textX",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 391.83,
+        "skinned": 395.86
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "card",
+      "property": "textWidth",
+      "examples": [
+        "Week Numbers"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 240.59,
+        "skinned": 236.56
+      },
+      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
+    },
+    {
+      "part": "day",
+      "property": "shadow",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light press outside day",
+        "light focus outside day",
+        "dark press outside day",
+        "dark focus outside day"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [208 208 208 / 81 81 81]",
+        "skinned": "none"
+      },
+      "gap": "A day of the next or previous month takes focus in shadcn/ui when it is clicked, and shows the ring. Reka UI gives such a day no tab index, so it can be clicked but not focused."
+    },
+    {
       "part": "weekday",
       "property": "radius-top-left",
       "examples": [
@@ -300,218 +512,6 @@
         "skinned": 16
       },
       "gap": "The docs give this example a copy of the Calendar with its own corners. The skin follows the Calendar that shadcn/ui installs. The boxes have no background here, so nothing shows."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Persian Calendar",
-        "Demo",
-        "Booked dates",
-        "Week Numbers",
-        "Range Calendar"
-      ],
-      "states": [
-        "light rest",
-        "light next month",
-        "light press outside day",
-        "light focus outside day",
-        "light focus booked day",
-        "light hover range start",
-        "light press range start",
-        "light focus range start",
-        "light hover range middle",
-        "light press range middle",
-        "light focus range middle",
-        "light hover range end",
-        "light press range end",
-        "light focus range end",
-        "dark rest",
-        "dark hover range start",
-        "dark press range start",
-        "dark focus range start",
-        "dark hover range middle",
-        "dark press range middle",
-        "dark focus range middle",
-        "dark hover range end",
-        "dark press range end",
-        "dark focus range end",
-        "dark next month",
-        "dark press outside day",
-        "dark focus outside day",
-        "dark focus booked day"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 613
-      },
-      "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "day",
-      "property": "shadow",
-      "examples": [
-        "Demo"
-      ],
-      "states": [
-        "light press outside day",
-        "light focus outside day",
-        "dark press outside day",
-        "dark focus outside day"
-      ],
-      "sample": {
-        "reference": "0px 0px 0px 3px [208 208 208 / 81 81 81]",
-        "skinned": "none"
-      },
-      "gap": "A day of the next or previous month takes focus in shadcn/ui when it is clicked, and shows the ring. Reka UI gives such a day no tab index, so it can be clicked but not focused."
-    },
-    {
-      "part": "day",
-      "property": "shadow",
-      "examples": [
-        "Booked dates"
-      ],
-      "states": [
-        "light focus booked day",
-        "dark focus booked day"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
-      },
-      "gap": "shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is."
-    },
-    {
-      "part": "root",
-      "property": "textX",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 391.83,
-        "skinned": 395.86
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "root",
-      "property": "textWidth",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 240.59,
-        "skinned": 236.56
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "weekNumber",
-      "property": "textX",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 393.36,
-        "skinned": 397.39
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "weekNumber",
-      "property": "textWidth",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 13.28,
-        "skinned": 5.22
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "card",
-      "property": "textX",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 391.83,
-        "skinned": 395.86
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "card",
-      "property": "textWidth",
-      "examples": [
-        "Week Numbers"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 240.59,
-        "skinned": 236.56
-      },
-      "gap": "shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it."
-    },
-    {
-      "part": "caption",
-      "property": "count",
-      "examples": [
-        "Range Calendar"
-      ],
-      "states": [
-        "light rest",
-        "light hover range start",
-        "light press range start",
-        "light focus range start",
-        "light hover range middle",
-        "light press range middle",
-        "light focus range middle",
-        "light hover range end",
-        "light press range end",
-        "light focus range end",
-        "light next month",
-        "dark rest",
-        "dark hover range start",
-        "dark press range start",
-        "dark focus range start",
-        "dark hover range middle",
-        "dark press range middle",
-        "dark focus range middle",
-        "dark hover range end",
-        "dark press range end",
-        "dark focus range end",
-        "dark next month"
-      ],
-      "sample": {
-        "reference": 2,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"June - July 2025\", and a skin cannot split it."
     }
   ]
 }

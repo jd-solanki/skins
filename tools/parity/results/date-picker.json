@@ -15,10 +15,10 @@
   },
   "modes": {
     "stock": {
-      "states": 70,
+      "states": 116,
       "matchingStates": 0,
-      "checks": 20792,
-      "matchingChecks": 11411,
+      "checks": 24628,
+      "matchingChecks": 13946,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -53,10 +53,10 @@
       ]
     },
     "config": {
-      "states": 70,
+      "states": 116,
       "matchingStates": 0,
-      "checks": 114172,
-      "matchingChecks": 105452,
+      "checks": 118008,
+      "matchingChecks": 108807,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -82,10 +82,10 @@
       ]
     },
     "skin": {
-      "states": 70,
-      "matchingStates": 65,
-      "checks": 114172,
-      "matchingChecks": 114168,
+      "states": 116,
+      "matchingStates": 108,
+      "checks": 118008,
+      "matchingChecks": 118004,
       "examplesAtParity": [
         "Demo",
         "Basic",
@@ -113,6 +113,9 @@
       ],
       "states": [
         "light rest",
+        "light hover trigger 0",
+        "light press trigger 0",
+        "light focus trigger 0",
         "light open by pointer",
         "light open by keyboard",
         "dark open by pointer",

@@ -15,10 +15,10 @@
   },
   "modes": {
     "stock": {
-      "states": 42,
+      "states": 108,
       "matchingStates": 0,
-      "checks": 6146,
-      "matchingChecks": 3304,
+      "checks": 11720,
+      "matchingChecks": 6059,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -50,10 +50,10 @@
       ]
     },
     "config": {
-      "states": 42,
+      "states": 108,
       "matchingStates": 0,
-      "checks": 6146,
-      "matchingChecks": 5068,
+      "checks": 11720,
+      "matchingChecks": 9644,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -80,10 +80,10 @@
       ]
     },
     "skin": {
-      "states": 42,
-      "matchingStates": 32,
-      "checks": 6146,
-      "matchingChecks": 6104,
+      "states": 108,
+      "matchingStates": 98,
+      "checks": 11720,
+      "matchingChecks": 11678,
       "examplesAtParity": [
         "Align",
         "Sides",
@@ -104,25 +104,6 @@
   },
   "beyondAppConfig": [],
   "remaining": [
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Demo",
-        "With Form"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "dark open by pointer",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 465
-      },
-      "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
-    },
     {
       "part": "trigger",
       "property": "shadow",
@@ -290,6 +271,25 @@
         "skinned": 149.67
       },
       "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "With Form",
+        "Demo"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 924
+      },
+      "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
     }
   ]
 }
