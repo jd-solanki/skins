@@ -2,26 +2,33 @@
   "slug": "input-group",
   "examples": {
     "compared": [
+      "Demo",
+      "inline-start",
+      "inline-end",
+      "block-start",
+      "block-end",
       "Icon",
       "Text",
       "Button",
-      "Loading",
+      "Kbd",
+      "Dropdown",
+      "Spinner",
+      "Textarea",
+      "Custom Input",
       "Disabled",
       "Invalid",
-      "Textarea",
       "Textarea With Icon"
     ],
     "noCounterpart": {
-      "Input With Rows": "Nuxt UI's Input places its slots only beside the text, never above or below it.",
       "Size": "shadcn/ui's Input Group has one size, Nuxt UI's md."
     }
   },
   "modes": {
     "stock": {
-      "states": 116,
+      "states": 290,
       "matchingStates": 0,
-      "checks": 21188,
-      "matchingChecks": 12700,
+      "checks": 78648,
+      "matchingChecks": 49783,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -31,6 +38,7 @@
         "border-top",
         "color",
         "contentX",
+        "count",
         "fontFamily",
         "fontSize",
         "fontWeight",
@@ -55,10 +63,10 @@
       ]
     },
     "config": {
-      "states": 116,
+      "states": 290,
       "matchingStates": 0,
-      "checks": 21188,
-      "matchingChecks": 19067,
+      "checks": 78648,
+      "matchingChecks": 70911,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -68,6 +76,7 @@
         "border-top",
         "color",
         "contentX",
+        "count",
         "fontFamily",
         "pixels",
         "placeholderColor",
@@ -78,28 +87,380 @@
         "shadow",
         "textWidth",
         "textX",
+        "textY",
         "width",
-        "x"
+        "x",
+        "y"
       ]
     },
     "skin": {
-      "states": 116,
-      "matchingStates": 116,
-      "checks": 21188,
-      "matchingChecks": 21188,
+      "states": 290,
+      "matchingStates": 222,
+      "checks": 78648,
+      "matchingChecks": 78560,
       "examplesAtParity": [
+        "Demo",
+        "inline-start",
+        "inline-end",
+        "block-start",
+        "block-end",
         "Icon",
         "Text",
-        "Button",
-        "Loading",
+        "Kbd",
+        "Spinner",
+        "Textarea",
         "Disabled",
         "Invalid",
-        "Textarea",
         "Textarea With Icon"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "background",
+        "color",
+        "count",
+        "pixels",
+        "placeholderColor",
+        "textX",
+        "textY",
+        "x",
+        "y"
+      ]
     }
   },
-  "beyondAppConfig": [],
-  "remaining": []
+  "beyondAppConfig": [
+    "Nuxt UI has no prop that puts a slot of an Input above or below the text. The skin does it when the app gives the Input the class `h-auto`, which shadcn/ui's docs also put on such an Input Group."
+  ],
+  "remaining": [
+    {
+      "part": "startAddon",
+      "property": "count",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light focus control 0",
+        "light hover control 1",
+        "light press control 1",
+        "light focus control 1",
+        "light hover control 2",
+        "light press control 2",
+        "light focus control 2",
+        "light hover startButton 0",
+        "light press startButton 0",
+        "light focus startButton 0",
+        "light hover endButton 0",
+        "light press endButton 0",
+        "light focus endButton 0",
+        "light hover endButton 1",
+        "light press endButton 1",
+        "light focus endButton 1",
+        "light hover endButton 2",
+        "light press endButton 2",
+        "light focus endButton 2",
+        "light popover open",
+        "light favorite",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark focus control 0",
+        "dark hover control 1",
+        "dark press control 1",
+        "dark focus control 1",
+        "dark hover control 2",
+        "dark press control 2",
+        "dark focus control 2",
+        "dark hover startButton 0",
+        "dark press startButton 0",
+        "dark focus startButton 0",
+        "dark hover endButton 0",
+        "dark press endButton 0",
+        "dark focus endButton 0",
+        "dark hover endButton 1",
+        "dark press endButton 1",
+        "dark focus endButton 1",
+        "dark hover endButton 2",
+        "dark press endButton 2",
+        "dark focus endButton 2",
+        "dark popover open",
+        "dark favorite"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui's docs put two addons side by side before the input. Nuxt UI's Input has one leading slot, which holds both the button and the text. The screenshots match."
+    },
+    {
+      "part": "startIcon",
+      "property": "y",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light press startButton 0",
+        "dark press startButton 0"
+      ],
+      "sample": {
+        "reference": 105,
+        "skinned": 104
+      },
+      "gap": "A pressed button moves down 1px, unless it opens a popup. In Nuxt UI the button itself opens the popover. In shadcn/ui's docs the addon around it does."
+    },
+    {
+      "part": "startButton",
+      "property": "y",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light press startButton 0",
+        "dark press startButton 0"
+      ],
+      "sample": {
+        "reference": 101,
+        "skinned": 100
+      },
+      "gap": "A pressed button moves down 1px, unless it opens a popup. In Nuxt UI the button itself opens the popover. In shadcn/ui's docs the addon around it does."
+    },
+    {
+      "part": "startButton",
+      "property": "background",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": "[231 231 231 / 231 231 231]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "popover",
+      "property": "x",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": 36,
+        "skinned": 44
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "popover",
+      "property": "y",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": 134,
+        "skinned": 128
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "popover",
+      "property": "textX",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": 52,
+        "skinned": 60
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "popover",
+      "property": "textY",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": 151,
+        "skinned": 145
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light popover open",
+        "dark popover open"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 8849
+      },
+      "gap": "In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour."
+    },
+    {
+      "part": "endIcon",
+      "property": "color",
+      "examples": [
+        "Button"
+      ],
+      "states": [
+        "light favorite",
+        "dark favorite"
+      ],
+      "sample": {
+        "reference": "[115 115 115 / 115 115 115]",
+        "skinned": "[21 93 252 / 21 93 252]"
+      },
+      "gap": "shadcn/ui's docs colour the fill and stroke of the star. Nuxt UI draws an icon as a mask, which only has a text colour. The screenshots match."
+    },
+    {
+      "part": "menu",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
+    },
+    {
+      "part": "menuItem",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 3,
+        "skinned": 0
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 6301
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
+    },
+    {
+      "part": "control",
+      "property": "placeholderColor",
+      "examples": [
+        "Custom Input"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light focus control 0",
+        "light hover endButton 0",
+        "light press endButton 0",
+        "light focus endButton 0",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark focus control 0",
+        "dark hover endButton 0",
+        "dark press endButton 0",
+        "dark focus endButton 0"
+      ],
+      "sample": {
+        "reference": "[132 132 132 / 5 5 5]",
+        "skinned": "[115 115 115 / 115 115 115]"
+      },
+      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Custom Input"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light focus control 0",
+        "light hover endButton 0",
+        "light press endButton 0",
+        "light focus endButton 0",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark focus control 0",
+        "dark hover endButton 0",
+        "dark press endButton 0",
+        "dark focus endButton 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 205
+      },
+      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
+    },
+    {
+      "part": "endButton",
+      "property": "background",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "dark first menu open",
+        "dark second menu open"
+      ],
+      "sample": {
+        "reference": "[146 146 146 / 19 19 19]",
+        "skinned": "[38 38 38 / 38 38 38]"
+      },
+      "gap": "In dark mode, shadcn/ui's trigger keeps its hover background under the pointer. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered."
+    }
+  ]
 }

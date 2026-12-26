@@ -1,5 +1,5 @@
 import type { SkinConfig } from "../../types";
-import { addon, control, group, invalidGroup } from "./input-group";
+import { addon, control, group, invalidGroup, rows } from "./input-group";
 
 export const input = {
   slots: {
@@ -52,11 +52,18 @@ export const input = {
       variant: "outline",
       leading: true,
       class: {
-        root: group,
-        base: [control, "-my-px ps-1.5"],
+        root: [group, rows.root],
+        base: [
+          control,
+          "-my-px ps-1.5",
+          rows.control,
+          "group-[.h-auto]/input-group:ps-2.5 group-[.h-auto]/input-group:pb-3",
+        ],
         leading: [
           addon,
           "order-first -my-2 ps-2 has-[>button]:ms-[-0.3rem] has-[>kbd]:ms-[-0.15rem]",
+          rows.addon,
+          "group-[.h-auto]/input-group:pt-2",
         ],
       },
     },
@@ -65,11 +72,18 @@ export const input = {
       variant: "outline",
       trailing: true,
       class: {
-        root: group,
-        base: [control, "-my-px pe-1.5"],
+        root: [group, rows.root],
+        base: [
+          control,
+          "-my-px pe-1.5",
+          rows.control,
+          "group-[.h-auto]/input-group:pe-2.5 group-[.h-auto]/input-group:pt-3",
+        ],
         trailing: [
           addon,
           "order-last -my-2 pe-2 has-[>button]:me-[-0.3rem] has-[>kbd]:me-[-0.15rem]",
+          rows.addon,
+          "group-[.h-auto]/input-group:pb-2",
         ],
       },
     },

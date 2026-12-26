@@ -2,7 +2,7 @@ import { defineParity, type StateContext } from "../src/spec.ts";
 
 const slotSelectors = {
   reference: '[data-slot="input-otp-slot"]',
-  skinned: '[data-slot="base"]',
+  skinned: 'input[data-slot="base"]',
 };
 
 /** shadcn/ui has one input under all slots. Nuxt UI has one per slot. */
@@ -27,12 +27,24 @@ export default defineParity({
       reference: '[data-slot="input-otp-separator"] svg',
       skinned: '[data-slot="separator"] .iconify',
     },
+    label: { reference: '[data-slot="field-label"]', skinned: 'label[data-slot="label"]' },
+    description: { reference: '[data-slot="field-description"]', skinned: '[data-slot="help"]' },
+    button: { reference: '[data-slot="button"]', skinned: 'button[data-slot="base"]' },
+    card: {
+      reference: '[data-slot="card"]',
+      skinned: '[data-slot="root"]:has(> [data-slot="body"])',
+    },
+    cardTitle: { reference: '[data-slot="card-title"]', skinned: '[data-slot="title"]' },
+    cardDescription: {
+      reference: '[data-slot="card-description"]',
+      skinned: '[data-slot="header"] [data-slot="description"]',
+    },
   },
   // Not `interactive`: that sweep focuses the slot, which is no input in shadcn/ui.
   states: [
     {
       name: "hover slot",
-      examples: ["Default", "With Value", "Separator", "Pairs", "Disabled", "Invalid"],
+      examples: ["Demo", "Separator", "Disabled", "Invalid", "Form"],
       enter: async ({ app, page, example }) => {
         const box = await example.locator(slotSelectors[app]).nth(1).boundingBox();
         await page.mouse.move(box!.x + box!.width / 2, box!.y + box!.height / 2);
@@ -40,12 +52,12 @@ export default defineParity({
     },
     {
       name: "focused, empty",
-      examples: ["Default", "Pairs"],
+      examples: ["Pattern", "Separator", "Four Digits", "Form"],
       enter: (context) => focus(context, 0),
     },
     {
       name: "focused, half typed",
-      examples: ["Default", "Pairs"],
+      examples: ["Pattern", "Separator", "Four Digits", "Form"],
       enter: async (context) => {
         await focus(context, 0);
         await context.page.keyboard.type("123");
@@ -53,7 +65,7 @@ export default defineParity({
     },
     {
       name: "focused, typed",
-      examples: ["Default", "Pairs"],
+      examples: ["Pattern", "Separator", "Controlled", "Alphanumeric", "Form"],
       enter: async (context) => {
         await focus(context, 0);
         await context.page.keyboard.type("123456");
@@ -61,13 +73,13 @@ export default defineParity({
     },
     {
       name: "focused, full",
-      examples: ["With Value", "Separator", "Invalid"],
+      examples: ["Demo", "Invalid"],
       enter: (context) => focus(context, 5),
     },
   ],
   gaps: [
     {
-      examples: ["Default", "Pairs"],
+      examples: ["Pattern", "Separator", "Four Digits", "Form"],
       states: ["empty", "half"],
       parts: ["screenshot"],
       properties: ["pixels"],
@@ -97,7 +109,7 @@ export default defineParity({
         "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots.",
     },
     {
-      examples: ["Default", "Pairs"],
+      examples: ["Pattern", "Separator", "Controlled", "Four Digits", "Alphanumeric", "Form"],
       parts: ["slot"],
       properties: [
         "color",

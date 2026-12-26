@@ -27,8 +27,16 @@ export const formField = {
         hint: "text-sm",
       },
     },
+    required: {
+      true: { label: "after:ms-0" },
+    },
     orientation: {
-      vertical: { label: "flex-auto", description: "-mt-1", container: "mt-3" },
+      vertical: {
+        label: "only:flex-auto",
+        description: "-mt-1",
+        // shadcn/ui stacks a field with gaps, so a margin on the control adds to its distance.
+        container: "mt-3 flow-root *:w-full",
+      },
       horizontal: {
         root: "place-items-center gap-3 has-[>[data-slot=wrapper]>[data-slot=description]]:place-items-start",
         wrapper: "flex-1 gap-1",
