@@ -2,11 +2,11 @@
   "slug": "tooltip",
   "examples": {
     "compared": [
-      "Default",
-      "Sides",
-      "Icon Button",
-      "Long Text",
-      "Disabled Button"
+      "Demo",
+      "Side",
+      "With Keyboard Shortcut",
+      "Disabled Button",
+      "Long Text"
     ],
     "noCounterpart": {}
   },
@@ -14,8 +14,8 @@
     "stock": {
       "states": 40,
       "matchingStates": 0,
-      "checks": 4560,
-      "matchingChecks": 2552,
+      "checks": 4600,
+      "matchingChecks": 2556,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -26,7 +26,9 @@
         "color",
         "count",
         "fontFamily",
+        "fontSize",
         "height",
+        "lineHeight",
         "opacity",
         "outline",
         "pixels",
@@ -47,8 +49,8 @@
     "config": {
       "states": 40,
       "matchingStates": 0,
-      "checks": 5100,
-      "matchingChecks": 4250,
+      "checks": 5140,
+      "matchingChecks": 4290,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -73,14 +75,14 @@
     "skin": {
       "states": 40,
       "matchingStates": 40,
-      "checks": 5100,
-      "matchingChecks": 5100,
+      "checks": 5140,
+      "matchingChecks": 5140,
       "examplesAtParity": [
-        "Default",
-        "Sides",
-        "Icon Button",
-        "Long Text",
-        "Disabled Button"
+        "Demo",
+        "Side",
+        "With Keyboard Shortcut",
+        "Disabled Button",
+        "Long Text"
       ],
       "differingProperties": []
     }

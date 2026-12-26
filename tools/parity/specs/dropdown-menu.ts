@@ -26,6 +26,10 @@ const hoveredItems = {
   "Long Text": [0, 2],
 };
 
+const triggers = ["Demo", "Avatar"];
+
+const hoverTrigger = ({ example }: StateContext) => example.getByRole("button").hover();
+
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
   await page.getByRole("menu").waitFor();
@@ -98,13 +102,31 @@ export default defineParity({
       skinned: '[data-slot="itemTrailingKbds"]',
     },
   },
-  interactive: ["trigger"],
   states: [
+    // The other triggers repeat the look of the first.
+    { name: "hover trigger", examples: triggers, enter: hoverTrigger },
+    {
+      name: "press trigger",
+      examples: triggers,
+      enter: async (context) => {
+        await hoverTrigger(context);
+        await context.page.mouse.down();
+      },
+    },
+    {
+      name: "focus trigger",
+      examples: triggers,
+      enter: async ({ page, example }) => {
+        // A key press first makes the browser treat the focus as keyboard focus.
+        await page.keyboard.press("Shift");
+        await example.getByRole("button").focus();
+      },
+    },
     { name: "open by pointer", examples, enter: open },
     { name: "open by keyboard", examples: ["Demo", "Avatar", "Complex"], enter: openByKeyboard },
     ...hoverItems,
     {
-      name: "press item",
+      name: "hold item",
       examples: ["Demo"],
       enter: async (context) => {
         await open(context);
@@ -146,6 +168,12 @@ export default defineParity({
     },
   ],
   gaps: [
+    {
+      examples: triggers,
+      states: ["press"],
+      reason:
+        "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released.",
+    },
     {
       examples: ["Demo", "Shortcuts", "Complex"],
       parts: ["screenshot"],

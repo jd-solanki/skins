@@ -2,7 +2,7 @@
   "slug": "navigation-menu",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
       "Active",
       "Link Icon",
       "Disabled",
@@ -12,10 +12,10 @@
   },
   "modes": {
     "stock": {
-      "states": 140,
+      "states": 148,
       "matchingStates": 0,
-      "checks": 37704,
-      "matchingChecks": 21556,
+      "checks": 47316,
+      "matchingChecks": 27392,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -40,10 +40,10 @@
       ]
     },
     "config": {
-      "states": 140,
+      "states": 148,
       "matchingStates": 0,
-      "checks": 37704,
-      "matchingChecks": 28440,
+      "checks": 47316,
+      "matchingChecks": 36458,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -65,11 +65,13 @@
       ]
     },
     "skin": {
-      "states": 140,
-      "matchingStates": 82,
-      "checks": 37704,
-      "matchingChecks": 37682,
+      "states": 148,
+      "matchingStates": 124,
+      "checks": 47316,
+      "matchingChecks": 47294,
       "examplesAtParity": [
+        "Demo",
+        "Active",
         "Link Icon"
       ],
       "differingProperties": [
@@ -81,55 +83,6 @@
   },
   "beyondAppConfig": [],
   "remaining": [
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Default",
-        "Active"
-      ],
-      "states": [
-        "light hover With Icon",
-        "light press With Icon",
-        "light keyboard open With Icon",
-        "light hover link 0 of With Icon",
-        "light focus link 0 of With Icon",
-        "light hover link 1 of With Icon",
-        "light focus link 1 of With Icon",
-        "light hover link 2 of With Icon",
-        "light focus link 2 of With Icon",
-        "light switch menu",
-        "light hover Issues",
-        "light press Issues",
-        "light keyboard open Issues",
-        "light hover link 0 of Issues",
-        "light focus link 0 of Issues",
-        "light hover link 1 of Issues",
-        "light focus link 1 of Issues",
-        "dark hover With Icon",
-        "dark press With Icon",
-        "dark keyboard open With Icon",
-        "dark hover link 0 of With Icon",
-        "dark focus link 0 of With Icon",
-        "dark hover link 1 of With Icon",
-        "dark focus link 1 of With Icon",
-        "dark hover link 2 of With Icon",
-        "dark focus link 2 of With Icon",
-        "dark switch menu",
-        "dark hover Issues",
-        "dark press Issues",
-        "dark keyboard open Issues",
-        "dark hover link 0 of Issues",
-        "dark focus link 0 of Issues",
-        "dark hover link 1 of Issues",
-        "dark focus link 1 of Issues"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 2
-      },
-      "gap": "Two pixels on the edge of the alert icon. Nuxt UI draws an icon as a CSS mask and shadcn/ui as an SVG, which the browser smooths differently."
-    },
     {
       "part": "link",
       "property": "opacity",
@@ -198,7 +151,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 239
+        "skinned": 231
       },
       "gap": "The pixels of the gaps above."
     },

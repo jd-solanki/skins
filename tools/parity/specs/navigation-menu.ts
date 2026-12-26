@@ -155,14 +155,6 @@ export default defineParity({
   ],
   gaps: [
     {
-      examples: ["Demo", "Active"],
-      states: ["Icon", "Issues", "menu"],
-      parts: ["screenshot"],
-      properties: ["pixels"],
-      reason:
-        "Two pixels on the edge of the alert icon. Nuxt UI draws an icon as a CSS mask and shadcn/ui as an SVG, which the browser smooths differently.",
-    },
-    {
       examples: ["Align End"],
       parts: ["screenshot"],
       properties: ["pixels"],

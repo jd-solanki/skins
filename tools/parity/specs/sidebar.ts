@@ -1,7 +1,6 @@
 import { type CustomState, defineParity, type StateContext } from "../src/spec.ts";
 
 const parts = {
-  gap: { reference: '[data-slot="sidebar-gap"]', skinned: '[data-slot="gap"]' },
   container: { reference: '[data-slot="sidebar-container"]', skinned: '[data-slot="container"]' },
   panel: {
     reference: '[data-slot="sidebar-inner"], [data-slot="sidebar"]:not([data-state])',
@@ -135,7 +134,7 @@ export default defineParity({
   parts,
   states: [
     { name: "submenu closed", examples: ["Demo"], enter: closeSubmenu },
-    // No press on what opens a menu: shadcn/ui's opens on the press, Nuxt UI's on the click.
+    // No press on what opens a menu: the gap of `dropdown-menu` for it would hide everything else.
     ...sweep("Demo", "menuButton", 0, closeSubmenu).filter(isNoPress),
     ...sweep("Demo", "menuButton", 1, closeSubmenu),
     ...sweep("Demo", "menuButton", 5, closeSubmenu),

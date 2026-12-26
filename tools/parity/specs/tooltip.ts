@@ -5,7 +5,18 @@ const sides = ["left", "top", "bottom", "right"];
 
 async function waitForTooltip({ app, page }: StateContext) {
   const content = { reference: '[data-slot="tooltip-content"]', skinned: '[data-slot="content"]' };
-  await page.locator(content[app]).waitFor();
+  const tooltip = page.locator(content[app]);
+  await tooltip.waitFor();
+  // On a busy machine it gets its final place some frames after it shows.
+  await tooltip.evaluate(async (element) => {
+    let place = "";
+    for (let still = 0; still < 10;) {
+      await new Promise((resolve) => requestAnimationFrame(resolve));
+      const { x, y } = element.getBoundingClientRect();
+      still = place === `${x} ${y}` ? still + 1 : 0;
+      place = `${x} ${y}`;
+    }
+  });
 }
 
 function hover(index: number) {
