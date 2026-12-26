@@ -1,0 +1,90 @@
+{
+  "slug": "signup-02",
+  "examples": {
+    "compared": [
+      "signup-02"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 40,
+      "matchingStates": 0,
+      "checks": 25240,
+      "matchingChecks": 17674,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 40,
+      "matchingStates": 0,
+      "checks": 25240,
+      "matchingChecks": 21890,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 40,
+      "matchingStates": 40,
+      "checks": 25240,
+      "matchingChecks": 25240,
+      "examplesAtParity": [
+        "signup-02"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui draws one line and covers it with the padded, filled label of the separator. Nuxt UI draws a line on each side of the label, so it needs no fill and its space is a margin."
+  ],
+  "remaining": []
+}

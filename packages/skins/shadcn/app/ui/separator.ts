@@ -12,6 +12,8 @@ export const separator = {
     },
   },
   compoundVariants: [
+    // The label of shadcn/ui's FieldSeparator, the one separator there that has one.
+    { orientation: "horizontal", position: "center", class: { container: "mx-2" } },
     // shadcn/ui fills the line. Nuxt UI's other colours, sizes and types need its border.
     {
       color: "neutral",
