@@ -27,6 +27,7 @@ const opensAtTheEnd = [
   ...prompts,
   "Loading Earlier Messages",
   "Animating New Messages",
+  "Group Chat",
   "Jumping to Messages",
   "Tracking the Reader's Position",
 ];
