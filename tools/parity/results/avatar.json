@@ -23,8 +23,8 @@
     "stock": {
       "states": 36,
       "matchingStates": 0,
-      "checks": 7438,
-      "matchingChecks": 5475,
+      "checks": 7294,
+      "matchingChecks": 5331,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -58,8 +58,8 @@
     "config": {
       "states": 36,
       "matchingStates": 5,
-      "checks": 7462,
-      "matchingChecks": 7060,
+      "checks": 7318,
+      "matchingChecks": 6916,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -87,8 +87,8 @@
     "skin": {
       "states": 36,
       "matchingStates": 28,
-      "checks": 7462,
-      "matchingChecks": 7430,
+      "checks": 7318,
+      "matchingChecks": 7286,
       "examplesAtParity": [
         "Basic",
         "Badge",
@@ -120,9 +120,9 @@
       "part": "count",
       "property": "shadow",
       "examples": [
+        "Demo",
         "Avatar Group Count",
-        "Group Count Sizes",
-        "Demo"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -138,9 +138,9 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
+        "Demo",
         "Avatar Group Count",
-        "Group Count Sizes",
-        "Demo"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -151,6 +151,54 @@
         "skinned": 86
       },
       "gap": "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place."
+    },
+    {
+      "part": "menu",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press trigger 0",
+        "dark press trigger 0"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
+    },
+    {
+      "part": "menuItem",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press trigger 0",
+        "dark press trigger 0"
+      ],
+      "sample": {
+        "reference": 4,
+        "skinned": 0
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press trigger 0",
+        "dark press trigger 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2802
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
     },
     {
       "part": "group",
@@ -295,54 +343,6 @@
         "skinned": "16px"
       },
       "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
-    },
-    {
-      "part": "menu",
-      "property": "count",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press trigger 0",
-        "dark press trigger 0"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
-    },
-    {
-      "part": "menuItem",
-      "property": "count",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press trigger 0",
-        "dark press trigger 0"
-      ],
-      "sample": {
-        "reference": 4,
-        "skinned": 0
-      },
-      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press trigger 0",
-        "dark press trigger 0"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 2802
-      },
-      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
     }
   ]
 }

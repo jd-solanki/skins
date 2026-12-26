@@ -11,24 +11,30 @@ const inTextCounts = `:is(${textCounts.map((name) => `[data-example="${name}"]`)
 const referenceCount = `${inTextCounts} [data-slot="avatar-group-count"]`;
 const skinnedCount = `${inTextCounts} ${skinnedGroup.replace("[data-example] ", "")} > :first-child`;
 
+const avatarContents = {
+  image: ['[data-slot="avatar-image"]', '[data-slot="image"]'],
+  fallback: ['[data-slot="avatar-fallback"]', '[data-slot="fallback"]'],
+  icon: ["> svg", '[data-slot="icon"]'],
+} as const;
+
 /** Nuxt UI renders a group last to first, so its avatars are paired by their place, not by index. */
-function groupPlace(place: number): Record<string, PartSelectors> {
+function groupPlace(
+  place: number,
+  contents: readonly (keyof typeof avatarContents)[],
+): Record<string, PartSelectors> {
   const reference = `${referenceGroup} > :nth-child(${place}):not(${referenceCount})`;
   const skinned = `${skinnedGroup} > :nth-last-child(${place}):not(${skinnedCount})`;
   return {
     [`group ${place}`]: { reference, skinned },
-    [`group ${place} image`]: {
-      reference: `${reference} [data-slot="avatar-image"]`,
-      skinned: `${skinned} [data-slot="image"]`,
-    },
-    [`group ${place} fallback`]: {
-      reference: `${reference} [data-slot="avatar-fallback"]`,
-      skinned: `${skinned} [data-slot="fallback"]`,
-    },
-    [`group ${place} icon`]: {
-      reference: `${reference} > svg`,
-      skinned: `${skinned} [data-slot="icon"]`,
-    },
+    ...Object.fromEntries(
+      contents.map((content) => {
+        const [inReference, inSkinned] = avatarContents[content];
+        return [
+          `group ${place} ${content}`,
+          { reference: `${reference} ${inReference}`, skinned: `${skinned} ${inSkinned}` },
+        ];
+      }),
+    ),
   };
 }
 
@@ -56,10 +62,10 @@ export default defineParity({
       skinned: `${skinnedBadge} .iconify`,
     },
     group: { reference: referenceGroup, skinned: skinnedGroup },
-    ...groupPlace(1),
-    ...groupPlace(2),
-    ...groupPlace(3),
-    ...groupPlace(4),
+    ...groupPlace(1, ["image", "fallback"]),
+    ...groupPlace(2, ["image", "fallback"]),
+    ...groupPlace(3, ["image", "fallback", "icon"]),
+    ...groupPlace(4, ["icon"]),
     count: { reference: referenceCount, skinned: `${skinnedCount} [data-slot="fallback"]` },
     trigger: { reference: '[data-slot="dropdown-menu-trigger"]', skinned: "button:not([role])" },
     menu: { reference: '[role="menu"]', skinned: '[role="menu"]' },
