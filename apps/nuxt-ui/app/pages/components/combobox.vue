@@ -3,98 +3,166 @@ import type { InputMenuItem } from "@nuxt/ui";
 
 const frameworks = ["Next.js", "SvelteKit", "Nuxt.js", "Remix", "Astro"];
 
-const timezones: InputMenuItem[] = [
-  { type: "label", label: "Americas" },
-  { label: "(GMT-5) New York" },
-  { label: "(GMT-8) Los Angeles" },
-  { label: "(GMT-6) Chicago" },
-  { type: "separator" },
-  { type: "label", label: "Europe" },
-  { label: "(GMT+0) London" },
-  { label: "(GMT+1) Paris" },
-  { label: "(GMT+1) Berlin" },
-  { type: "separator" },
-  { type: "label", label: "Asia/Pacific" },
-  { label: "(GMT+9) Tokyo" },
-  { label: "(GMT+8) Shanghai" },
-  { label: "(GMT+4) Dubai" },
+const timezones = [
+  {
+    region: "Americas",
+    items: [
+      "(GMT-5) New York",
+      "(GMT-8) Los Angeles",
+      "(GMT-6) Chicago",
+      "(GMT-5) Toronto",
+      "(GMT-8) Vancouver",
+      "(GMT-3) São Paulo",
+    ],
+  },
+  {
+    region: "Europe",
+    items: [
+      "(GMT+0) London",
+      "(GMT+1) Paris",
+      "(GMT+1) Berlin",
+      "(GMT+1) Rome",
+      "(GMT+1) Madrid",
+      "(GMT+1) Amsterdam",
+    ],
+  },
+  {
+    region: "Asia/Pacific",
+    items: [
+      "(GMT+9) Tokyo",
+      "(GMT+8) Shanghai",
+      "(GMT+8) Singapore",
+      "(GMT+4) Dubai",
+      "(GMT+11) Sydney",
+      "(GMT+9) Seoul",
+    ],
+  },
 ];
+
+const timezoneItems: InputMenuItem[] = timezones.flatMap(({ region, items }) => [
+  { type: "label", label: region },
+  ...items.map((label) => ({ label })),
+]);
+
+const separatedTimezoneItems: InputMenuItem[] = timezones.flatMap(({ region, items }, index) => [
+  ...(index > 0 ? [{ type: "separator" as const }] : []),
+  { type: "label", label: region },
+  ...items.map((label) => ({ label })),
+]);
+
+const countries = [
+  { label: "Argentina", description: "South America (ar)" },
+  { label: "Australia", description: "Oceania (au)" },
+  { label: "Brazil", description: "South America (br)" },
+  { label: "Canada", description: "North America (ca)" },
+  { label: "China", description: "Asia (cn)" },
+  { label: "Colombia", description: "South America (co)" },
+  { label: "Egypt", description: "Africa (eg)" },
+  { label: "France", description: "Europe (fr)" },
+  { label: "Germany", description: "Europe (de)" },
+  { label: "Italy", description: "Europe (it)" },
+  { label: "Japan", description: "Asia (jp)" },
+  { label: "Kenya", description: "Africa (ke)" },
+  { label: "Mexico", description: "North America (mx)" },
+  { label: "New Zealand", description: "Oceania (nz)" },
+  { label: "Nigeria", description: "Africa (ng)" },
+  { label: "South Africa", description: "Africa (za)" },
+  { label: "South Korea", description: "Asia (kr)" },
+  { label: "United Kingdom", description: "Europe (gb)" },
+  { label: "United States", description: "North America (us)" },
+];
+
+const countryNames = ["Select country", ...countries.map(({ label }) => label)];
 </script>
 
 <template>
   <ComponentPage slug="combobox">
-    <Example name="Default">
-      <UInputMenu :items="frameworks" placeholder="Select a framework" class="w-full max-w-64">
+    <Example name="Demo" docs="combobox-demo">
+      <UInputMenu :items="frameworks" placeholder="Select a framework">
         <template #empty>No items found.</template>
       </UInputMenu>
     </Example>
-    <Example name="Clear">
+    <Example name="Basic" docs="combobox-basic">
+      <UInputMenu :items="frameworks" placeholder="Select a framework">
+        <template #empty>No items found.</template>
+      </UInputMenu>
+    </Example>
+    <Example name="Multiple" docs="combobox-multiple">
       <UInputMenu
         :items="frameworks"
-        default-value="Nuxt.js"
-        placeholder="Select a framework"
-        clear
-        class="w-full max-w-64"
+        :default-value="['Next.js']"
+        multiple
+        :trailing="false"
+        class="w-full max-w-xs"
       >
         <template #empty>No items found.</template>
       </UInputMenu>
     </Example>
-    <Example name="Groups">
-      <UInputMenu :items="timezones" placeholder="Select a timezone" class="w-full max-w-64">
+    <Example name="Clear Button" docs="combobox-clear">
+      <UInputMenu
+        :items="frameworks"
+        placeholder="Select a framework"
+        default-value="Next.js"
+        clear
+      >
+        <template #empty>No items found.</template>
+      </UInputMenu>
+    </Example>
+    <Example name="Groups" docs="combobox-groups">
+      <UInputMenu :items="separatedTimezoneItems" placeholder="Select a timezone">
         <template #empty>No timezones found.</template>
       </UInputMenu>
     </Example>
-    <Example name="With Icon">
-      <UInputMenu
-        :items="frameworks"
-        icon="i-lucide-globe"
-        placeholder="Select a framework"
-        class="w-full max-w-64"
-      >
+    <Example name="Custom Items" docs="combobox-custom">
+      <UInputMenu :items="countries" placeholder="Search countries...">
+        <template #empty>No countries found.</template>
+      </UInputMenu>
+    </Example>
+    <Example name="Invalid" docs="combobox-invalid">
+      <UInputMenu :items="frameworks" placeholder="Select a framework" color="error" highlight>
         <template #empty>No items found.</template>
       </UInputMenu>
     </Example>
-    <Example name="Multiple">
-      <UInputMenu
-        :items="frameworks"
-        :default-value="['Next.js', 'Nuxt.js']"
-        multiple
-        :trailing="false"
-        aria-label="Frameworks"
-        class="w-full max-w-64"
-      >
+    <Example name="Disabled" docs="combobox-disabled">
+      <UInputMenu :items="frameworks" placeholder="Select a framework" disabled>
         <template #empty>No items found.</template>
       </UInputMenu>
     </Example>
-    <Example name="Popup">
+    <Example name="Auto Highlight" docs="combobox-auto-highlight">
+      <UInputMenu :items="frameworks" placeholder="Select a framework">
+        <template #empty>No items found.</template>
+      </UInputMenu>
+    </Example>
+    <Example name="Popup" docs="combobox-popup">
       <USelectMenu
-        :items="frameworks"
-        placeholder="Select a framework"
+        :items="countryNames"
+        default-value="Select country"
         :search-input="{ placeholder: 'Search' }"
-        class="w-64"
+        class="w-64 justify-between font-normal"
       >
         <template #empty>No items found.</template>
       </USelectMenu>
     </Example>
-    <Example name="Disabled">
+    <Example name="Input Group" docs="combobox-input-group">
       <UInputMenu
-        :items="frameworks"
-        default-value="Nuxt.js"
-        placeholder="Select a framework"
-        disabled
-        class="w-full max-w-64"
-      />
+        :items="timezoneItems"
+        icon="i-lucide-globe"
+        placeholder="Select a timezone"
+        :content="{ align: 'start', alignOffset: -28 }"
+        :ui="{ content: 'w-60' }"
+      >
+        <template #empty>No timezones found.</template>
+      </UInputMenu>
     </Example>
-    <Example name="Invalid">
-      <UInputMenu
+    <Example name="Popup With Placeholder">
+      <USelectMenu
         :items="frameworks"
         placeholder="Select a framework"
-        color="error"
-        highlight
-        class="w-full max-w-64"
+        :search-input="{ placeholder: 'Search' }"
+        class="w-64 justify-between font-normal"
       >
         <template #empty>No items found.</template>
-      </UInputMenu>
+      </USelectMenu>
     </Example>
   </ComponentPage>
 </template>

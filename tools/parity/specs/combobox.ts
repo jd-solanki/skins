@@ -1,7 +1,26 @@
 import { defineParity, type PartSelectors, type StateContext } from "../src/spec.ts";
 
-const inputExamples = ["Default", "Clear", "Groups", "With Icon", "Multiple", "Invalid"];
-const examples = [...inputExamples, "Popup"];
+/** Basic is the same as Demo, so it is only compared at rest. */
+const examples = [
+  "Demo",
+  "Multiple",
+  "Clear Button",
+  "Groups",
+  "Custom Items",
+  "Invalid",
+  "Auto Highlight",
+  "Popup",
+  "Input Group",
+];
+
+/** What to type in each example, and an item it filters out. */
+const searches: Record<string, [text: string, hidden: string]> = {
+  Demo: ["Re", "Astro"],
+  Multiple: ["Re", "Astro"],
+  "Custom Items": ["uni", "Argentina"],
+  "Auto Highlight": ["Re", "Astro"],
+  Popup: ["uni", "Argentina"],
+};
 
 /** A hidden input only submits the value, and a chip has a button of its own. */
 const fieldOrTrigger = "input:not([type=hidden]), button[aria-haspopup]";
@@ -85,6 +104,14 @@ const parts = {
     skinned: '[data-slot="separator"]',
   },
   item: { reference: '[data-slot="combobox-item"]', skinned: '[data-slot="item"]' },
+  title: {
+    reference: '[data-slot="item-title"]',
+    skinned: '[data-slot="itemLabel"]:not(:only-child)',
+  },
+  description: {
+    reference: '[data-slot="item-description"]',
+    skinned: '[data-slot="itemDescription"]',
+  },
   check: {
     reference: '[data-slot="combobox-item"] svg',
     skinned: '[data-slot="itemTrailingIcon"]',
@@ -94,8 +121,8 @@ const parts = {
 
 /** The parts that open the popup, and the examples that show them. */
 const openers = {
-  input: ["Default", "Clear", "With Icon", "Invalid"],
-  fieldButton: ["Default", "Clear", "With Icon", "Invalid"],
+  input: ["Demo", "Clear Button", "Input Group", "Invalid"],
+  fieldButton: ["Demo", "Clear Button", "Input Group", "Invalid"],
   chipsInput: ["Multiple"],
   trigger: ["Popup"],
 } satisfies Partial<Record<keyof typeof parts, readonly string[]>>;
@@ -144,7 +171,7 @@ export default defineParity({
     { name: "open by pointer", examples, enter: openByPointer },
     {
       name: "open by its button",
-      examples: ["Default", "With Icon", "Invalid"],
+      examples: ["Demo", "Input Group", "Invalid"],
       enter: async (context) => {
         await context.example.locator(parts.fieldButton[context.app]).click();
         await context.page.getByRole("option").first().waitFor();
@@ -160,7 +187,7 @@ export default defineParity({
     },
     {
       name: "open, scrolled to the end",
-      examples: ["Groups"],
+      examples: ["Groups", "Custom Items"],
       enter: async (context) => {
         await openByPointer(context);
         await context.page.getByRole("option").last().hover();
@@ -168,15 +195,16 @@ export default defineParity({
     },
     {
       name: "filtered",
-      examples: ["Default", "Multiple", "Popup"],
+      examples: Object.keys(searches),
       enter: async (context) => {
-        await type(context, "Re");
-        await context.page.getByRole("option", { name: "Astro" }).waitFor({ state: "detached" });
+        const [text, hidden] = searches[(await context.example.getAttribute("data-example"))!]!;
+        await type(context, text);
+        await context.page.getByRole("option", { name: hidden }).waitFor({ state: "detached" });
       },
     },
     {
       name: "no match",
-      examples: ["Default", "Multiple", "Popup"],
+      examples: ["Demo", "Multiple", "Popup"],
       enter: async (context) => {
         await type(context, "zzz");
         await context.page.getByText("No items found.").waitFor();
@@ -184,10 +212,10 @@ export default defineParity({
     },
     {
       name: "chosen",
-      examples: ["Default", "Popup"],
+      examples: ["Demo", "Popup"],
       enter: async (context) => {
         await openByPointer(context);
-        await context.page.getByRole("option", { name: "Nuxt.js" }).click();
+        await context.page.getByRole("option").nth(2).click();
         await context.page.getByRole("option").first().waitFor({ state: "hidden" });
         await context.page.mouse.move(0, 0);
       },
@@ -195,22 +223,30 @@ export default defineParity({
   ],
   gaps: [
     {
-      examples: ["Default", "Groups", "With Icon", "Multiple", "Popup", "Invalid"],
-      states: ["pointer", "keyboard", "button", "filtered"],
-      parts: ["item", "screenshot"],
+      examples: ["Demo", "Groups", "Custom Items", "Invalid", "Auto Highlight", "Input Group"],
+      states: ["pointer", "keyboard", "button"],
+      parts: ["item", "title", "description", "screenshot"],
       properties: ["background", "color", "pixels"],
       reason:
-        "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks.",
+        "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks.",
+    },
+    {
+      examples: ["Demo", "Custom Items", "Popup"],
+      states: ["filtered"],
+      parts: ["item", "title", "description", "screenshot"],
+      properties: ["background", "color", "pixels"],
+      reason:
+        "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off.",
     },
     {
       states: ["press"],
-      parts: ["content", "item", "check", "search", "searchInput", "screenshot"],
+      parts: ["content", "label", "item", "check", "search", "searchInput", "screenshot"],
       properties: ["count", "pixels"],
       reason:
         "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach.",
     },
     {
-      examples: ["Default", "With Icon", "Invalid"],
+      examples: ["Demo", "Input Group", "Invalid"],
       states: ["press"],
       parts: ["field", "fieldButton"],
       properties: [
@@ -225,7 +261,7 @@ export default defineParity({
         "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup.",
     },
     {
-      examples: ["Default"],
+      examples: ["Demo"],
       states: ["chosen"],
       parts: ["field", "screenshot"],
       properties: [
@@ -238,6 +274,14 @@ export default defineParity({
       ],
       reason:
         "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes.",
+    },
+    {
+      examples: ["Custom Items"],
+      states: ["hovered"],
+      parts: ["screenshot"],
+      properties: ["pixels"],
+      reason:
+        'Two pixels in the "(br)" of a description. React writes it as four pieces of text and Nuxt UI as one, and the browser rounds where each piece starts.',
     },
   ],
 });

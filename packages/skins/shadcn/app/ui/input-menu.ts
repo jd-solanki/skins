@@ -10,7 +10,12 @@ export const comboboxPopup = {
   item: "min-h-7 cursor-default items-center rounded-xl text-popover-foreground transition-none before:hidden data-highlighted:not-data-disabled:bg-accent data-highlighted:not-data-disabled:text-accent-foreground data-disabled:pointer-events-none data-disabled:opacity-50",
   itemLeadingIcon:
     "text-current transition-none group-data-highlighted:not-group-data-disabled:text-accent-foreground",
-  itemLabel: "overflow-visible whitespace-normal",
+  // With a description, an item is what shadcn/ui builds from its Item component.
+  itemWrapper: "has-data-[slot=itemDescription]:gap-0.5 has-data-[slot=itemDescription]:p-px",
+  itemLabel:
+    "overflow-visible whitespace-normal not-only:w-fit not-only:leading-snug not-only:font-medium",
+  itemDescription:
+    "line-clamp-2 whitespace-normal text-muted-foreground group-data-highlighted:not-group-data-disabled:text-accent-foreground",
   itemTrailing: "pointer-events-none absolute right-2 flex size-4 justify-center",
   label: "font-normal text-muted-foreground",
 };
