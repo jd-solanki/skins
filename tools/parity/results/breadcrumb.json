@@ -2,20 +2,22 @@
   "slug": "breadcrumb",
   "examples": {
     "compared": [
-      "Default",
-      "Custom Separator",
-      "With Icon",
-      "Ellipsis",
-      "Dropdown"
+      "Demo",
+      "Basic",
+      "Custom separator",
+      "Dropdown",
+      "Collapsed",
+      "Link component",
+      "With Icon"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 60,
+      "states": 102,
       "matchingStates": 0,
-      "checks": 7592,
-      "matchingChecks": 5128,
+      "checks": 14312,
+      "matchingChecks": 9668,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -44,10 +46,10 @@
       ]
     },
     "config": {
-      "states": 60,
+      "states": 102,
       "matchingStates": 0,
-      "checks": 7592,
-      "matchingChecks": 6559,
+      "checks": 14312,
+      "matchingChecks": 12317,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -67,15 +69,16 @@
       ]
     },
     "skin": {
-      "states": 60,
-      "matchingStates": 58,
-      "checks": 7592,
-      "matchingChecks": 7592,
+      "states": 102,
+      "matchingStates": 98,
+      "checks": 14312,
+      "matchingChecks": 14312,
       "examplesAtParity": [
-        "Default",
-        "Custom Separator",
-        "With Icon",
-        "Ellipsis"
+        "Basic",
+        "Custom separator",
+        "Collapsed",
+        "Link component",
+        "With Icon"
       ],
       "differingProperties": [
         "pixels"
@@ -88,7 +91,8 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Dropdown"
+        "Dropdown",
+        "Demo"
       ],
       "states": [
         "light press menuTrigger 0",
