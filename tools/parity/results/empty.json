@@ -1,0 +1,98 @@
+{
+  "slug": "empty",
+  "examples": {
+    "compared": [
+      "Default",
+      "Outline",
+      "Background",
+      "Avatar",
+      "Loading",
+      "With Link",
+      "Text Only"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 50,
+      "matchingStates": 0,
+      "checks": 9182,
+      "matchingChecks": 5543,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "letterSpacing",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 50,
+      "matchingStates": 0,
+      "checks": 9182,
+      "matchingChecks": 7389,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 50,
+      "matchingStates": 50,
+      "checks": 9182,
+      "matchingChecks": 9182,
+      "examplesAtParity": [
+        "Default",
+        "Outline",
+        "Background",
+        "Avatar",
+        "Loading",
+        "With Link",
+        "Text Only"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
