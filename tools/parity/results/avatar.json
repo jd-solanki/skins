@@ -2,27 +2,36 @@
   "slug": "avatar",
   "examples": {
     "compared": [
-      "Image",
-      "Fallback",
-      "Size",
+      "Demo",
+      "Basic",
       "Badge",
       "Badge with Icon",
-      "Group",
+      "Avatar Group",
+      "Avatar Group Count",
+      "Avatar Group with Icon",
+      "Sizes",
+      "Dropdown",
+      "Fallback",
+      "Badge Sizes",
       "Group with Badge",
-      "Group Count",
-      "Group Count with Icon"
+      "Group Count Sizes",
+      "Group Count with Icon Sizes"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 18,
+      "states": 36,
       "matchingStates": 0,
-      "checks": 5592,
-      "matchingChecks": 3737,
+      "checks": 7438,
+      "matchingChecks": 5475,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
         "color",
         "count",
         "fontFamily",
@@ -30,6 +39,7 @@
         "fontWeight",
         "height",
         "lineHeight",
+        "outline",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
@@ -46,18 +56,27 @@
       ]
     },
     "config": {
-      "states": 18,
-      "matchingStates": 1,
-      "checks": 5616,
-      "matchingChecks": 5251,
+      "states": 36,
+      "matchingStates": 5,
+      "checks": 7462,
+      "matchingChecks": 7060,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
         "color",
+        "count",
         "fontFamily",
         "fontSize",
         "lineHeight",
         "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
         "shadow",
         "textHeight",
         "textWidth",
@@ -66,20 +85,24 @@
       ]
     },
     "skin": {
-      "states": 18,
-      "matchingStates": 14,
-      "checks": 5616,
-      "matchingChecks": 5592,
+      "states": 36,
+      "matchingStates": 28,
+      "checks": 7462,
+      "matchingChecks": 7430,
       "examplesAtParity": [
-        "Image",
-        "Fallback",
-        "Size",
+        "Basic",
         "Badge",
         "Badge with Icon",
-        "Group",
-        "Group with Badge"
+        "Avatar Group",
+        "Avatar Group with Icon",
+        "Sizes",
+        "Fallback",
+        "Badge Sizes",
+        "Group with Badge",
+        "Group Count with Icon Sizes"
       ],
       "differingProperties": [
+        "count",
         "fontSize",
         "lineHeight",
         "pixels",
@@ -94,10 +117,46 @@
   "beyondAppConfig": [],
   "remaining": [
     {
+      "part": "count",
+      "property": "shadow",
+      "examples": [
+        "Avatar Group Count",
+        "Group Count Sizes",
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 2px [255 255 255 / 255 255 255]",
+        "skinned": "none"
+      },
+      "gap": "Not visible by itself: Nuxt UI's count is an avatar with a fallback inside, so the ring is on the avatar around the measured text."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Avatar Group Count",
+        "Group Count Sizes",
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 86
+      },
+      "gap": "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place."
+    },
+    {
       "part": "group",
       "property": "textY",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -113,7 +172,7 @@
       "part": "group",
       "property": "textWidth",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -129,7 +188,7 @@
       "part": "group",
       "property": "textHeight",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -143,25 +202,9 @@
     },
     {
       "part": "count",
-      "property": "shadow",
-      "examples": [
-        "Group Count"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": "0px 0px 0px 2px [255 255 255 / 255 255 255]",
-        "skinned": "none"
-      },
-      "gap": "Not visible by itself: Nuxt UI's count is an avatar with a fallback inside, so the ring is on the avatar around the measured text."
-    },
-    {
-      "part": "count",
       "property": "textX",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -177,7 +220,7 @@
       "part": "count",
       "property": "textY",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -193,7 +236,7 @@
       "part": "count",
       "property": "textWidth",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -209,7 +252,7 @@
       "part": "count",
       "property": "textHeight",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -225,7 +268,7 @@
       "part": "count",
       "property": "fontSize",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -241,7 +284,7 @@
       "part": "count",
       "property": "lineHeight",
       "examples": [
-        "Group Count"
+        "Group Count Sizes"
       ],
       "states": [
         "light rest",
@@ -254,36 +297,52 @@
       "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
     },
     {
-      "part": "screenshot",
-      "property": "pixels",
+      "part": "menu",
+      "property": "count",
       "examples": [
-        "Group Count"
+        "Dropdown"
       ],
       "states": [
-        "light rest",
-        "dark rest"
+        "light press trigger 0",
+        "dark press trigger 0"
       ],
       "sample": {
-        "reference": 0,
-        "skinned": 242
+        "reference": 1,
+        "skinned": 0
       },
-      "gap": "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place."
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
+    },
+    {
+      "part": "menuItem",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press trigger 0",
+        "dark press trigger 0"
+      ],
+      "sample": {
+        "reference": 4,
+        "skinned": 0
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
     },
     {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Group Count with Icon"
+        "Dropdown"
       ],
       "states": [
-        "light rest",
-        "dark rest"
+        "light press trigger 0",
+        "dark press trigger 0"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 2
+        "skinned": 2802
       },
-      "gap": "Two pixels of the plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
     }
   ]
 }

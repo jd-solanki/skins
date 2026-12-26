@@ -1,7 +1,25 @@
 <script setup lang="ts">
-const portrait = `data:image/svg+xml,${encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="#8ecae6"/><circle cx="40" cy="32" r="14" fill="#023047"/><circle cx="40" cy="80" r="28" fill="#023047"/></svg>',
-)}`;
+import type { DropdownMenuItem } from "@nuxt/ui";
+
+const shadcn = { src: "https://github.com/shadcn.png", alt: "@shadcn", text: "CN" };
+const maxleiter = { src: "https://github.com/maxleiter.png", alt: "@maxleiter", text: "LR" };
+const evilrabbit = { src: "https://github.com/evilrabbit.png", alt: "@evilrabbit", text: "ER" };
+const members = [shadcn, maxleiter, evilrabbit];
+// A group counts the avatars that `max` leaves out.
+const membersAndMore = [...members, { text: "AL" }, { text: "GH" }, { text: "KJ" }];
+
+const onlineChip = {
+  position: "bottom-right" as const,
+  ui: { base: "bg-green-600 dark:bg-green-800" },
+};
+
+const accountItems: DropdownMenuItem[] = [
+  { label: "Profile" },
+  { label: "Billing" },
+  { label: "Settings" },
+  { type: "separator" },
+  { label: "Log out", color: "error" },
+];
 
 // Nuxt UI's names for the pixel sizes of shadcn/ui's sm, default and lg.
 const sizes = ["xs", "md", "xl"] as const;
@@ -9,25 +27,63 @@ const sizes = ["xs", "md", "xl"] as const;
 
 <template>
   <ComponentPage slug="avatar">
-    <Example name="Image">
-      <UAvatar :src="portrait" alt="Ada Lovelace" />
+    <Example name="Demo" docs="avatar-demo">
+      <div class="flex flex-row flex-wrap items-center gap-6 md:gap-12">
+        <UAvatar v-bind="shadcn" :ui="{ image: 'grayscale' }" />
+        <UAvatar v-bind="evilrabbit" :chip="onlineChip" />
+        <UAvatarGroup :max="3" class="grayscale">
+          <UAvatar v-for="member in membersAndMore" :key="member.text" v-bind="member" />
+        </UAvatarGroup>
+      </div>
+    </Example>
+    <Example name="Basic" docs="avatar-basic">
+      <UAvatar v-bind="shadcn" :ui="{ image: 'grayscale' }" />
+    </Example>
+    <Example name="Badge" docs="avatar-badge">
+      <UAvatar v-bind="shadcn" :chip="onlineChip" />
+    </Example>
+    <Example name="Badge with Icon" docs="avatar-badge-icon">
+      <UChip position="bottom-right" inset class="grayscale">
+        <UAvatar src="https://github.com/pranathip.png" alt="@pranathip" text="PP" />
+        <template #content>
+          <UIcon name="i-lucide-plus" />
+        </template>
+      </UChip>
+    </Example>
+    <Example name="Avatar Group" docs="avatar-group">
+      <UAvatarGroup class="grayscale">
+        <UAvatar v-for="member in members" :key="member.text" v-bind="member" />
+      </UAvatarGroup>
+    </Example>
+    <Example name="Avatar Group Count" docs="avatar-group-count">
+      <UAvatarGroup :max="3" class="grayscale">
+        <UAvatar v-for="member in membersAndMore" :key="member.text" v-bind="member" />
+      </UAvatarGroup>
+    </Example>
+    <Example name="Avatar Group with Icon" docs="avatar-group-count-icon">
+      <UAvatarGroup class="grayscale">
+        <UAvatar v-for="member in members" :key="member.text" v-bind="member" />
+        <UAvatar icon="i-lucide-plus" />
+      </UAvatarGroup>
+    </Example>
+    <Example name="Sizes" docs="avatar-size">
+      <div class="flex flex-wrap items-center gap-2 grayscale">
+        <UAvatar v-for="size in sizes" :key="size" :size="size" v-bind="shadcn" />
+      </div>
+    </Example>
+    <Example name="Dropdown" docs="avatar-dropdown">
+      <UDropdownMenu :items="accountItems" :ui="{ content: 'w-32' }">
+        <UButton color="neutral" variant="ghost" square class="rounded-full">
+          <UAvatar v-bind="shadcn" alt="shadcn" />
+        </UButton>
+      </UDropdownMenu>
     </Example>
     <Example name="Fallback">
-      <UAvatar alt="Ada Lovelace" />
-    </Example>
-    <Example name="Size">
       <div class="flex flex-wrap items-center gap-2">
-        <UAvatar
-          v-for="size in sizes"
-          :key="size"
-          :size="size"
-          :src="portrait"
-          alt="Ada Lovelace"
-        />
         <UAvatar v-for="size in sizes" :key="size" :size="size" alt="Ada Lovelace" />
       </div>
     </Example>
-    <Example name="Badge">
+    <Example name="Badge Sizes">
       <div class="flex flex-wrap items-center gap-2">
         <UAvatar
           v-for="size in sizes"
@@ -36,25 +92,12 @@ const sizes = ["xs", "md", "xl"] as const;
           alt="Ada Lovelace"
           :chip="{ position: 'bottom-right' }"
         />
-      </div>
-    </Example>
-    <Example name="Badge with Icon">
-      <div class="flex flex-wrap items-center gap-2">
         <UChip v-for="size in sizes" :key="size" position="bottom-right" inset>
           <UAvatar :size="size" alt="Ada Lovelace" />
           <template #content>
             <UIcon name="i-lucide-plus" />
           </template>
         </UChip>
-      </div>
-    </Example>
-    <Example name="Group">
-      <div class="flex flex-col items-start gap-4">
-        <UAvatarGroup v-for="size in sizes" :key="size" :size="size">
-          <UAvatar :src="portrait" alt="Ada Lovelace" />
-          <UAvatar alt="Grace Hopper" />
-          <UAvatar alt="Katherine Johnson" />
-        </UAvatarGroup>
       </div>
     </Example>
     <Example name="Group with Badge">
@@ -64,7 +107,7 @@ const sizes = ["xs", "md", "xl"] as const;
         <UAvatar alt="Katherine Johnson" />
       </UAvatarGroup>
     </Example>
-    <Example name="Group Count">
+    <Example name="Group Count Sizes">
       <div class="flex flex-col items-start gap-4">
         <UAvatarGroup v-for="size in sizes" :key="size" :size="size" :max="2">
           <UAvatar alt="Ada Lovelace" />
@@ -74,7 +117,7 @@ const sizes = ["xs", "md", "xl"] as const;
         </UAvatarGroup>
       </div>
     </Example>
-    <Example name="Group Count with Icon">
+    <Example name="Group Count with Icon Sizes">
       <div class="flex flex-col items-start gap-4">
         <UAvatarGroup v-for="size in sizes" :key="size" :size="size">
           <UAvatar alt="Ada Lovelace" />

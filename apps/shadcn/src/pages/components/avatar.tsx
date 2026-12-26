@@ -1,6 +1,3 @@
-import { PlusIcon } from "lucide-react";
-
-import { ComponentPage, Example } from "@/components/example";
 import {
   Avatar,
   AvatarBadge,
@@ -9,35 +6,219 @@ import {
   AvatarGroupCount,
   AvatarImage,
 } from "@/components/ui/avatar";
-
-const portrait = `data:image/svg+xml,${encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="#8ecae6"/><circle cx="40" cy="32" r="14" fill="#023047"/><circle cx="40" cy="80" r="28" fill="#023047"/></svg>',
-)}`;
+import { PlusIcon } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuGroup,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { ComponentPage, Example } from "@/components/example";
 
 const sizes = ["sm", "default", "lg"] as const;
+
+function AvatarDemo() {
+  return (
+    <div className="flex flex-row flex-wrap items-center gap-6 md:gap-12">
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" className="grayscale" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/evilrabbit.png" alt="@evilrabbit" />
+        <AvatarFallback>ER</AvatarFallback>
+        <AvatarBadge className="bg-green-600 dark:bg-green-800" />
+      </Avatar>
+      <AvatarGroup className="grayscale">
+        <Avatar>
+          <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+          <AvatarFallback>CN</AvatarFallback>
+        </Avatar>
+        <Avatar>
+          <AvatarImage src="https://github.com/maxleiter.png" alt="@maxleiter" />
+          <AvatarFallback>LR</AvatarFallback>
+        </Avatar>
+        <Avatar>
+          <AvatarImage src="https://github.com/evilrabbit.png" alt="@evilrabbit" />
+          <AvatarFallback>ER</AvatarFallback>
+        </Avatar>
+        <AvatarGroupCount>+3</AvatarGroupCount>
+      </AvatarGroup>
+    </div>
+  );
+}
+
+function AvatarBasic() {
+  return (
+    <Avatar>
+      <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" className="grayscale" />
+      <AvatarFallback>CN</AvatarFallback>
+    </Avatar>
+  );
+}
+
+function AvatarWithBadge() {
+  return (
+    <Avatar>
+      <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+      <AvatarFallback>CN</AvatarFallback>
+      <AvatarBadge className="bg-green-600 dark:bg-green-800" />
+    </Avatar>
+  );
+}
+
+function AvatarBadgeIconExample() {
+  return (
+    <Avatar className="grayscale">
+      <AvatarImage src="https://github.com/pranathip.png" alt="@pranathip" />
+      <AvatarFallback>PP</AvatarFallback>
+      <AvatarBadge>
+        <PlusIcon />
+      </AvatarBadge>
+    </Avatar>
+  );
+}
+
+function AvatarGroupExample() {
+  return (
+    <AvatarGroup className="grayscale">
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/maxleiter.png" alt="@maxleiter" />
+        <AvatarFallback>LR</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/evilrabbit.png" alt="@evilrabbit" />
+        <AvatarFallback>ER</AvatarFallback>
+      </Avatar>
+    </AvatarGroup>
+  );
+}
+
+function AvatarGroupCountExample() {
+  return (
+    <AvatarGroup className="grayscale">
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/maxleiter.png" alt="@maxleiter" />
+        <AvatarFallback>LR</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/evilrabbit.png" alt="@evilrabbit" />
+        <AvatarFallback>ER</AvatarFallback>
+      </Avatar>
+      <AvatarGroupCount>+3</AvatarGroupCount>
+    </AvatarGroup>
+  );
+}
+
+function AvatarGroupCountIconExample() {
+  return (
+    <AvatarGroup className="grayscale">
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/maxleiter.png" alt="@maxleiter" />
+        <AvatarFallback>LR</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/evilrabbit.png" alt="@evilrabbit" />
+        <AvatarFallback>ER</AvatarFallback>
+      </Avatar>
+      <AvatarGroupCount>
+        <PlusIcon />
+      </AvatarGroupCount>
+    </AvatarGroup>
+  );
+}
+
+function AvatarSizeExample() {
+  return (
+    <div className="flex flex-wrap items-center gap-2 grayscale">
+      <Avatar size="sm">
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+      <Avatar size="lg">
+        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+    </div>
+  );
+}
+
+function AvatarDropdown() {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger render={<Button variant="ghost" size="icon" className="rounded-full" />}>
+        <Avatar>
+          <AvatarImage src="https://github.com/shadcn.png" alt="shadcn" />
+          <AvatarFallback>CN</AvatarFallback>
+        </Avatar>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent className="w-32">
+        <DropdownMenuGroup>
+          <DropdownMenuItem>Profile</DropdownMenuItem>
+          <DropdownMenuItem>Billing</DropdownMenuItem>
+          <DropdownMenuItem>Settings</DropdownMenuItem>
+        </DropdownMenuGroup>
+        <DropdownMenuSeparator />
+        <DropdownMenuGroup>
+          <DropdownMenuItem variant="destructive">Log out</DropdownMenuItem>
+        </DropdownMenuGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
 
 export default function AvatarPage() {
   return (
     <ComponentPage slug="avatar">
-      <Example name="Image">
-        <Avatar>
-          <AvatarImage src={portrait} alt="Ada Lovelace" />
-          <AvatarFallback>AL</AvatarFallback>
-        </Avatar>
+      <Example name="Demo" docs="avatar-demo">
+        <AvatarDemo />
       </Example>
+      <Example name="Basic" docs="avatar-basic">
+        <AvatarBasic />
+      </Example>
+      <Example name="Badge" docs="avatar-badge">
+        <AvatarWithBadge />
+      </Example>
+      <Example name="Badge with Icon" docs="avatar-badge-icon">
+        <AvatarBadgeIconExample />
+      </Example>
+      <Example name="Avatar Group" docs="avatar-group">
+        <AvatarGroupExample />
+      </Example>
+      <Example name="Avatar Group Count" docs="avatar-group-count">
+        <AvatarGroupCountExample />
+      </Example>
+      <Example name="Avatar Group with Icon" docs="avatar-group-count-icon">
+        <AvatarGroupCountIconExample />
+      </Example>
+      <Example name="Sizes" docs="avatar-size">
+        <AvatarSizeExample />
+      </Example>
+      <Example name="Dropdown" docs="avatar-dropdown">
+        <AvatarDropdown />
+      </Example>
+
       <Example name="Fallback">
-        <Avatar>
-          <AvatarFallback>AL</AvatarFallback>
-        </Avatar>
-      </Example>
-      <Example name="Size">
         <div className="flex flex-wrap items-center gap-2">
-          {sizes.map((size) => (
-            <Avatar key={size} size={size}>
-              <AvatarImage src={portrait} alt="Ada Lovelace" />
-              <AvatarFallback>AL</AvatarFallback>
-            </Avatar>
-          ))}
           {sizes.map((size) => (
             <Avatar key={size} size={size}>
               <AvatarFallback>AL</AvatarFallback>
@@ -45,7 +226,7 @@ export default function AvatarPage() {
           ))}
         </div>
       </Example>
-      <Example name="Badge">
+      <Example name="Badge Sizes">
         <div className="flex flex-wrap items-center gap-2">
           {sizes.map((size) => (
             <Avatar key={size} size={size}>
@@ -53,10 +234,6 @@ export default function AvatarPage() {
               <AvatarBadge />
             </Avatar>
           ))}
-        </div>
-      </Example>
-      <Example name="Badge with Icon">
-        <div className="flex flex-wrap items-center gap-2">
           {sizes.map((size) => (
             <Avatar key={size} size={size}>
               <AvatarFallback>AL</AvatarFallback>
@@ -64,24 +241,6 @@ export default function AvatarPage() {
                 <PlusIcon />
               </AvatarBadge>
             </Avatar>
-          ))}
-        </div>
-      </Example>
-      <Example name="Group">
-        <div className="flex flex-col items-start gap-4">
-          {sizes.map((size) => (
-            <AvatarGroup key={size}>
-              <Avatar size={size}>
-                <AvatarImage src={portrait} alt="Ada Lovelace" />
-                <AvatarFallback>AL</AvatarFallback>
-              </Avatar>
-              <Avatar size={size}>
-                <AvatarFallback>GH</AvatarFallback>
-              </Avatar>
-              <Avatar size={size}>
-                <AvatarFallback>KJ</AvatarFallback>
-              </Avatar>
-            </AvatarGroup>
           ))}
         </div>
       </Example>
@@ -99,7 +258,7 @@ export default function AvatarPage() {
           </Avatar>
         </AvatarGroup>
       </Example>
-      <Example name="Group Count">
+      <Example name="Group Count Sizes">
         <div className="flex flex-col items-start gap-4">
           {sizes.map((size) => (
             <AvatarGroup key={size}>
@@ -114,7 +273,7 @@ export default function AvatarPage() {
           ))}
         </div>
       </Example>
-      <Example name="Group Count with Icon">
+      <Example name="Group Count with Icon Sizes">
         <div className="flex flex-col items-start gap-4">
           {sizes.map((size) => (
             <AvatarGroup key={size}>
