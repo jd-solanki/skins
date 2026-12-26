@@ -27,7 +27,7 @@ export const dropdownMenu = {
       "justify-end not-in-[[role=menuitemcheckbox]]:empty:hidden in-[[role=menuitemcheckbox]]:min-w-4",
     // shadcn/ui writes a shortcut as one string. `contents` drops the box around each key.
     itemTrailingKbds:
-      "inline lg:inline text-xs tracking-widest text-muted-foreground group-data-highlighted:text-accent-foreground *:contents *:text-[length:inherit] *:font-normal *:text-inherit",
+      "inline lg:inline text-xs tracking-widest text-muted-foreground group-data-highlighted:text-accent-foreground! *:contents *:text-[length:inherit] *:font-normal *:text-inherit",
   },
   variants: {
     active: {
@@ -36,7 +36,7 @@ export const dropdownMenu = {
         itemLeadingIcon: "text-current",
       },
       false: {
-        item: "text-popover-foreground transition-none data-highlighted:text-accent-foreground data-[state=open]:text-accent-foreground",
+        item: "text-popover-foreground transition-none data-highlighted:text-accent-foreground data-highlighted:**:text-accent-foreground data-[state=open]:text-accent-foreground",
         itemLeadingIcon:
           "text-current transition-none group-data-highlighted:text-current group-data-[state=open]:text-current",
       },
@@ -55,7 +55,7 @@ export const dropdownMenu = {
       color: "primary",
       active: false,
       class: {
-        item: "text-primary data-highlighted:bg-primary/10 data-highlighted:text-primary data-[state=open]:bg-primary/10 data-[state=open]:text-primary",
+        item: "text-primary data-highlighted:bg-primary/10 data-highlighted:text-primary data-highlighted:**:text-inherit data-[state=open]:bg-primary/10 data-[state=open]:text-primary",
       },
     },
     { color: "primary", active: true, class: { item: "bg-primary/10 text-primary" } },
@@ -63,7 +63,7 @@ export const dropdownMenu = {
       color: "secondary",
       active: false,
       class: {
-        item: "text-secondary data-highlighted:bg-secondary/10 data-highlighted:text-secondary data-[state=open]:bg-secondary/10 data-[state=open]:text-secondary",
+        item: "text-secondary data-highlighted:bg-secondary/10 data-highlighted:text-secondary data-highlighted:**:text-inherit data-[state=open]:bg-secondary/10 data-[state=open]:text-secondary",
       },
     },
     { color: "secondary", active: true, class: { item: "bg-secondary/10 text-secondary" } },
@@ -71,7 +71,7 @@ export const dropdownMenu = {
       color: "success",
       active: false,
       class: {
-        item: "text-success data-highlighted:bg-success/10 data-highlighted:text-success data-[state=open]:bg-success/10 data-[state=open]:text-success",
+        item: "text-success data-highlighted:bg-success/10 data-highlighted:text-success data-highlighted:**:text-inherit data-[state=open]:bg-success/10 data-[state=open]:text-success",
       },
     },
     { color: "success", active: true, class: { item: "bg-success/10 text-success" } },
@@ -79,7 +79,7 @@ export const dropdownMenu = {
       color: "info",
       active: false,
       class: {
-        item: "text-info data-highlighted:bg-info/10 data-highlighted:text-info data-[state=open]:bg-info/10 data-[state=open]:text-info",
+        item: "text-info data-highlighted:bg-info/10 data-highlighted:text-info data-highlighted:**:text-inherit data-[state=open]:bg-info/10 data-[state=open]:text-info",
       },
     },
     { color: "info", active: true, class: { item: "bg-info/10 text-info" } },
@@ -87,7 +87,7 @@ export const dropdownMenu = {
       color: "warning",
       active: false,
       class: {
-        item: "text-warning data-highlighted:bg-warning/10 data-highlighted:text-warning data-[state=open]:bg-warning/10 data-[state=open]:text-warning",
+        item: "text-warning data-highlighted:bg-warning/10 data-highlighted:text-warning data-highlighted:**:text-inherit data-[state=open]:bg-warning/10 data-[state=open]:text-warning",
       },
     },
     { color: "warning", active: true, class: { item: "bg-warning/10 text-warning" } },
@@ -95,7 +95,7 @@ export const dropdownMenu = {
       color: "error",
       active: false,
       class: {
-        item: "text-destructive data-highlighted:bg-destructive/10 data-highlighted:text-destructive data-[state=open]:bg-destructive/10 data-[state=open]:text-destructive dark:data-highlighted:bg-destructive/20 dark:data-[state=open]:bg-destructive/20",
+        item: "text-destructive data-highlighted:bg-destructive/10 data-highlighted:text-destructive data-highlighted:**:text-inherit data-[state=open]:bg-destructive/10 data-[state=open]:text-destructive dark:data-highlighted:bg-destructive/20 dark:data-[state=open]:bg-destructive/20",
         itemLeadingIcon:
           "text-destructive group-data-highlighted:text-destructive group-data-[state=open]:text-destructive",
       },
