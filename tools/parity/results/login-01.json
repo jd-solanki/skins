@@ -1,0 +1,88 @@
+{
+  "slug": "login-01",
+  "examples": {
+    "compared": [
+      "login-01"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 28,
+      "matchingStates": 0,
+      "checks": 11536,
+      "matchingChecks": 7390,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 28,
+      "matchingStates": 0,
+      "checks": 11536,
+      "matchingChecks": 10000,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 28,
+      "matchingStates": 28,
+      "checks": 11536,
+      "matchingChecks": 11536,
+      "examplesAtParity": [
+        "login-01"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [
+    "Nuxt UI resets the browser's outline offset of every link. The theme CSS restores it for plain links, which are not a component."
+  ],
+  "pixelsOnly": [],
+  "remaining": []
+}

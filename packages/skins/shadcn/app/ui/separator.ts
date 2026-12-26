@@ -7,6 +7,9 @@ export const separator = {
   },
   variants: {
     orientation: {
+      // In a form a label stands closer to the line: there it is shadcn/ui's FieldSeparator, and
+      // elsewhere its Marker.
+      horizontal: { container: "in-[form]:mx-2" },
       // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height.
       vertical: { root: "h-auto min-h-full self-stretch", border: "grow" },
     },
