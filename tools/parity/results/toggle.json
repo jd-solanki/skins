@@ -2,13 +2,14 @@
   "slug": "toggle",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
       "Outline",
-      "Pressed",
-      "With Icon",
-      "Icon",
+      "With Text",
       "Size",
-      "Disabled"
+      "Disabled",
+      "Pressed",
+      "Icon",
+      "One Letter"
     ],
     "noCounterpart": {
       "Color": "shadcn/ui's Toggle has no colours and no filled variants."
@@ -16,10 +17,10 @@
   },
   "modes": {
     "stock": {
-      "states": 116,
+      "states": 120,
       "matchingStates": 0,
-      "checks": 11758,
-      "matchingChecks": 5630,
+      "checks": 8916,
+      "matchingChecks": 4352,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -50,10 +51,10 @@
       ]
     },
     "config": {
-      "states": 116,
+      "states": 120,
       "matchingStates": 0,
-      "checks": 11758,
-      "matchingChecks": 9064,
+      "checks": 8916,
+      "matchingChecks": 7062,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -76,18 +77,19 @@
       ]
     },
     "skin": {
-      "states": 116,
-      "matchingStates": 116,
-      "checks": 11758,
-      "matchingChecks": 11758,
+      "states": 120,
+      "matchingStates": 120,
+      "checks": 8916,
+      "matchingChecks": 8916,
       "examplesAtParity": [
-        "Default",
+        "Demo",
         "Outline",
-        "Pressed",
-        "With Icon",
-        "Icon",
+        "With Text",
         "Size",
-        "Disabled"
+        "Disabled",
+        "Pressed",
+        "Icon",
+        "One Letter"
       ],
       "differingProperties": []
     }
