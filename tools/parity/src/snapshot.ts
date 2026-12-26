@@ -49,12 +49,18 @@ function readLooks(selectors: Record<string, string>): Record<string, ElementLoo
 
   const round = (value: number) => Math.round(value * 100) / 100;
 
+  // Clipped to one pixel. The text inside still has its full size.
+  const isScreenReaderOnly = (element: Element) => {
+    const rect = element.getBoundingClientRect();
+    return rect.width <= 1 && rect.height <= 1 && getComputedStyle(element).overflow === "hidden";
+  };
+
   const textBox = (element: Element) => {
     const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
     let box: { left: number; top: number; right: number; bottom: number } | undefined;
     while (walker.nextNode()) {
       const node = walker.currentNode;
-      if (!node.textContent?.trim()) continue;
+      if (!node.textContent?.trim() || isScreenReaderOnly(node.parentElement!)) continue;
       const range = document.createRange();
       range.selectNodeContents(node);
       const rect = range.getBoundingClientRect();
@@ -88,7 +94,9 @@ function readLooks(selectors: Record<string, string>): Record<string, ElementLoo
       opacity: effectiveOpacity(element),
     };
 
-    if (element.matches("svg, .iconify")) {
+    // An SVG that paints its own background is a shape, such as the arrow of a tooltip.
+    const isShape = element.matches("svg") && resolveColor(style.backgroundColor) !== transparent;
+    if (element.matches("svg, .iconify") && !isShape) {
       look.color = resolveColor(style.color);
       return look;
     }
