@@ -8,9 +8,9 @@ export const slideover = {
     header: "min-h-auto p-6 sm:px-6",
     // Fills the header, unless an `actions` slot follows, which would end up under the close button.
     wrapper: "flex flex-col gap-1.5 last:flex-1 has-[+[data-slot=close]]:flex-1",
-    // The body scrolls, so it clips. Its padding leaves room for focus rings, and for the edge of the
-    // sheet when no footer follows. Nuxt UI renders the body even without content.
-    body: "-my-1 px-6 py-1 last:mb-0 empty:m-0 sm:px-6 sm:py-1 last:pb-6 sm:last:pb-6 empty:p-0 sm:empty:p-0",
+    // The body scrolls, so it clips. Around a control its padding leaves room for the focus ring, and
+    // without a footer it leaves the edge of the sheet. Nuxt UI renders the body even without content.
+    body: "px-6 py-0 has-[a,button,input,select,textarea]:-my-1 has-[a,button,input,select,textarea]:py-1 last:mb-0 empty:m-0 sm:px-6 sm:py-0 last:pb-6 sm:last:pb-6 empty:p-0 sm:empty:p-0",
     footer: "flex-col items-stretch gap-2 p-6 sm:px-6",
     title: "text-base font-medium text-foreground",
     description: "mt-0 text-sm text-muted-foreground",

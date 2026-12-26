@@ -16,6 +16,10 @@ const parts = {
     reference: '[data-slot="sheet-content"] p:not([data-slot])',
     skinned: '[data-slot="body"] p',
   },
+  label: {
+    reference: '[data-slot="sheet-content"] label',
+    skinned: '[data-slot="body"] label',
+  },
   input: { reference: '[data-slot="sheet-content"] input', skinned: '[data-slot="body"] input' },
   footer: { reference: '[data-slot="sheet-footer"]', skinned: '[data-slot="footer"]' },
   footerButton: {
@@ -29,25 +33,28 @@ const parts = {
   },
 } satisfies Record<string, PartSelectors>;
 
-const examples = [
-  "Right",
-  "Left",
-  "Top",
-  "Bottom",
-  "Form",
-  "No Close Button",
-  "Scrollable Content",
-];
+const examples = ["Demo", "No Close Button", "Short Content"];
+const sides = ["top", "right", "bottom", "left"];
+
+/** Both libraries move the focus to the first field a moment after the dialog shows. */
+async function waitForFocusedField(page: Page) {
+  await page.waitForFunction(() => {
+    const field = document.querySelector('[role="dialog"] input');
+    return field === null || field === document.activeElement;
+  });
+}
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
   await page.getByRole("dialog").waitFor();
+  await waitForFocusedField(page);
 }
 
 async function openByKeyboard({ page, example }: StateContext) {
   await example.getByRole("button").focus();
   await page.keyboard.press("Enter");
   await page.getByRole("dialog").waitFor();
+  await waitForFocusedField(page);
 }
 
 /** Opens the overlay, then acts on the first element of one part. */
@@ -74,19 +81,35 @@ const focus = async (element: Locator, page: Page) => {
   await element.focus();
 };
 
+const actOnTrigger =
+  (act: (element: Locator, page: Page) => Promise<unknown>) =>
+  async ({ page, example }: StateContext) => {
+    await act(example.getByRole("button"), page);
+  };
+
 export default defineParity({
   slug: "sheet",
   parts,
-  interactive: ["trigger"],
   states: [
+    { name: "hover trigger", examples: ["Demo"], enter: actOnTrigger(hover) },
+    { name: "press trigger", examples: ["Demo"], enter: actOnTrigger(press) },
+    { name: "focus trigger", examples: ["Demo"], enter: actOnTrigger(focus) },
     { name: "open", examples, enter: open },
     { name: "open by keyboard", examples, enter: openByKeyboard },
-    { name: "hover close", examples: ["Right"], enter: openThen("close", hover) },
-    { name: "press close", examples: ["Right"], enter: openThen("close", press) },
-    { name: "focus close", examples: ["Right"], enter: openThen("close", focus) },
-    { name: "hover footer button", examples: ["Right"], enter: openThen("footerButton", hover) },
-    { name: "press footer button", examples: ["Right"], enter: openThen("footerButton", press) },
-    { name: "focus footer button", examples: ["Right"], enter: openThen("footerButton", focus) },
+    ...sides.map((side) => ({
+      name: `open ${side}`,
+      examples: ["Side"],
+      enter: async ({ page, example }: StateContext) => {
+        await example.getByRole("button", { name: side }).click();
+        await page.getByRole("dialog").waitFor();
+      },
+    })),
+    { name: "hover close", examples: ["Demo"], enter: openThen("close", hover) },
+    { name: "press close", examples: ["Demo"], enter: openThen("close", press) },
+    { name: "focus close", examples: ["Demo"], enter: openThen("close", focus) },
+    { name: "hover footer button", examples: ["Demo"], enter: openThen("footerButton", hover) },
+    { name: "press footer button", examples: ["Demo"], enter: openThen("footerButton", press) },
+    { name: "focus footer button", examples: ["Demo"], enter: openThen("footerButton", focus) },
   ],
   gaps: [
     {
@@ -95,13 +118,6 @@ export default defineParity({
       properties: ["shadow", "border-top", "border-right", "border-bottom", "border-left"],
       reason:
         "A sheet opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup.",
-    },
-    {
-      examples: ["Form"],
-      parts: ["input"],
-      properties: ["shadow", "border-top", "border-right", "border-bottom", "border-left"],
-      reason:
-        "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup.",
     },
   ],
   beyondAppConfig: [

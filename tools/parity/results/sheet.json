@@ -2,22 +2,19 @@
   "slug": "sheet",
   "examples": {
     "compared": [
-      "Right",
-      "Left",
-      "Top",
-      "Bottom",
-      "Form",
+      "Demo",
+      "Side",
       "No Close Button",
-      "Scrollable Content"
+      "Short Content"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 54,
+      "states": 46,
       "matchingStates": 0,
-      "checks": 13526,
-      "matchingChecks": 8471,
+      "checks": 14426,
+      "matchingChecks": 8896,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -51,10 +48,10 @@
       ]
     },
     "config": {
-      "states": 54,
+      "states": 46,
       "matchingStates": 0,
-      "checks": 13526,
-      "matchingChecks": 11628,
+      "checks": 14426,
+      "matchingChecks": 12422,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -72,15 +69,18 @@
         "textWidth",
         "textX",
         "textY",
-        "width"
+        "width",
+        "x"
       ]
     },
     "skin": {
-      "states": 54,
-      "matchingStates": 40,
-      "checks": 13526,
-      "matchingChecks": 13396,
+      "states": 46,
+      "matchingStates": 44,
+      "checks": 14426,
+      "matchingChecks": 14406,
       "examplesAtParity": [
+        "Demo",
+        "Side",
         "No Close Button"
       ],
       "differingProperties": [
@@ -101,11 +101,7 @@
       "part": "footerButton",
       "property": "shadow",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -121,11 +117,7 @@
       "part": "footerButton",
       "property": "border-top",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -141,11 +133,7 @@
       "part": "footerButton",
       "property": "border-right",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -161,11 +149,7 @@
       "part": "footerButton",
       "property": "border-bottom",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -181,11 +165,7 @@
       "part": "footerButton",
       "property": "border-left",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -201,12 +181,7 @@
       "part": "close",
       "property": "shadow",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -222,12 +197,7 @@
       "part": "close",
       "property": "border-top",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -243,12 +213,7 @@
       "part": "close",
       "property": "border-right",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -264,12 +229,7 @@
       "part": "close",
       "property": "border-bottom",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -285,12 +245,7 @@
       "part": "close",
       "property": "border-left",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
@@ -306,114 +261,17 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Bottom",
-        "Scrollable Content",
-        "Left",
-        "Top",
-        "Form",
-        "Right"
+        "Short Content"
       ],
       "states": [
         "light open by keyboard",
-        "light open",
-        "dark open by keyboard",
-        "dark open"
+        "dark open by keyboard"
       ],
       "sample": {
         "reference": 0,
         "skinned": 8399
       },
       "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "input",
-      "property": "shadow",
-      "examples": [
-        "Form"
-      ],
-      "states": [
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
-        "skinned": "none"
-      },
-      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
-    },
-    {
-      "part": "input",
-      "property": "border-top",
-      "examples": [
-        "Form"
-      ],
-      "states": [
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
-    },
-    {
-      "part": "input",
-      "property": "border-right",
-      "examples": [
-        "Form"
-      ],
-      "states": [
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
-    },
-    {
-      "part": "input",
-      "property": "border-bottom",
-      "examples": [
-        "Form"
-      ],
-      "states": [
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
-    },
-    {
-      "part": "input",
-      "property": "border-left",
-      "examples": [
-        "Form"
-      ],
-      "states": [
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "An opened sheet focuses its first control, and a focused text field always shows its ring. In shadcn/ui that is the field. In Nuxt UI it is the close button, which comes first in the markup. A skin cannot reorder markup."
     }
   ]
 }
