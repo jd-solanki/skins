@@ -1,0 +1,112 @@
+{
+  "slug": "switch",
+  "examples": {
+    "compared": [
+      "Default",
+      "Checked",
+      "With Label",
+      "Description",
+      "Size",
+      "Invalid",
+      "Disabled"
+    ],
+    "noCounterpart": {
+      "Choice Card": "Nuxt UI's Switch has no card variant, and always puts the switch before its label."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 88,
+      "matchingStates": 0,
+      "checks": 9998,
+      "matchingChecks": 7177,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "state",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 88,
+      "matchingStates": 0,
+      "checks": 9998,
+      "matchingChecks": 9080,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "shadow",
+        "state",
+        "textWidth",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 88,
+      "matchingStates": 84,
+      "checks": 9998,
+      "matchingChecks": 9998,
+      "examplesAtParity": [
+        "Default",
+        "Checked",
+        "With Label",
+        "Description",
+        "Size",
+        "Invalid"
+      ],
+      "differingProperties": [
+        "state"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "example",
+      "property": "state",
+      "examples": [
+        "Disabled"
+      ],
+      "states": [
+        "light focus track 0",
+        "light focus track 1",
+        "dark focus track 0",
+        "dark focus track 1"
+      ],
+      "sample": {
+        "reference": "present",
+        "skinned": "missing"
+      },
+      "gap": "Base UI renders a disabled switch as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
+    }
+  ]
+}
