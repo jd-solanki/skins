@@ -1,0 +1,103 @@
+{
+  "slug": "attachment",
+  "examples": {
+    "compared": [
+      "Default",
+      "Size",
+      "Title Only",
+      "Uploading",
+      "Error",
+      "Image",
+      "Vertical Icon",
+      "Link"
+    ],
+    "noCounterpart": {
+      "Waiting": "Nuxt UI's ChatAttachment has no look for a file that waits to be uploaded. Its idle status is shadcn/ui's done.",
+      "Processing": "Nuxt UI's ChatAttachment has no processing status.",
+      "More Actions": "Nuxt UI's ChatAttachment has one button, which removes the file, and no slot for more.",
+      "Group": "Nuxt UI has no component for a row of attachments.",
+      "Thumbnail": "shadcn/ui's Attachment has no variant that shows the preview alone."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 62,
+      "matchingStates": 0,
+      "checks": 14874,
+      "matchingChecks": 9666,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 62,
+      "matchingStates": 0,
+      "checks": 14874,
+      "matchingChecks": 12470,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 62,
+      "matchingStates": 62,
+      "checks": 14874,
+      "matchingChecks": 14874,
+      "examplesAtParity": [
+        "Default",
+        "Size",
+        "Title Only",
+        "Uploading",
+        "Error",
+        "Image",
+        "Vertical Icon",
+        "Link"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
