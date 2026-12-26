@@ -29,11 +29,11 @@ export default defineParity({
     caption: { reference: "[data-example] figcaption", skinned: "[data-example] figcaption" },
   },
   states: [
-    { name: "scrolled", examples: ["Default"], enter: scrollTo({ top: 200 }) },
-    { name: "scrolled", examples: ["Horizontal"], enter: scrollTo({ left: 100 }) },
+    { name: "scrolled", examples: ["Demo"], enter: scrollTo({ top: 200 }) },
+    { name: "scrolled", examples: ["Horizontal Demo"], enter: scrollTo({ left: 100 }) },
     {
       name: "focus",
-      examples: ["Default", "Horizontal"],
+      examples: ["Demo", "Horizontal Demo"],
       enter: async ({ app, page }) => {
         await page.keyboard.press("Tab");
         await page.locator(`${scrollers[app]}:focus`).waitFor();
