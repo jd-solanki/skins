@@ -1,0 +1,217 @@
+{
+  "slug": "popover",
+  "examples": {
+    "compared": [
+      "Default",
+      "Alignments",
+      "Sides",
+      "Form",
+      "With Actions"
+    ],
+    "noCounterpart": {
+      "Arrow": "shadcn/ui's Popover has no arrow."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 36,
+      "matchingStates": 0,
+      "checks": 4680,
+      "matchingChecks": 2433,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 36,
+      "matchingStates": 0,
+      "checks": 4680,
+      "matchingChecks": 3837,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 36,
+      "matchingStates": 30,
+      "checks": 4680,
+      "matchingChecks": 4670,
+      "examplesAtParity": [
+        "Alignments",
+        "Sides",
+        "With Actions"
+      ],
+      "differingProperties": [
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "trigger",
+      "property": "shadow",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring."
+    },
+    {
+      "part": "trigger",
+      "property": "border-top",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring."
+    },
+    {
+      "part": "trigger",
+      "property": "border-right",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring."
+    },
+    {
+      "part": "trigger",
+      "property": "border-bottom",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring."
+    },
+    {
+      "part": "trigger",
+      "property": "border-left",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 715
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 452
+      },
+      "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
+    }
+  ]
+}
