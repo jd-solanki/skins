@@ -57,7 +57,7 @@ function renderSummary(kind: string, results: readonly ComponentResult[]) {
     "Checks: whole skin",
     "Matching states",
     "Examples at parity",
-    "Own CSS rules",
+    "Needs more than tokens",
     "Gaps",
   ];
   return [header, header.map(() => "---"), ...rows]
@@ -94,7 +94,7 @@ function renderDetails({
       ? [`Nuxt UI: ${entry.nuxt.join(", ")}. Examples: ${examples.compared.join(", ")}.`]
       : []),
     `With the app config only, these still differ: ${modes.config.differingProperties.join(", ") || "nothing"}.`,
-    ...list("Needs its own CSS rules, besides the shared tokens:", beyondAppConfig),
+    ...list("Needs more than the app config and the shared tokens:", beyondAppConfig),
     ...list("Gaps:", gapReasons(remaining)),
     ...list("Compared by screenshot only:", pixelsOnly),
     ...list(
