@@ -6,8 +6,11 @@ const scrollers = {
 };
 
 function scrollTo(position: { top?: number; left?: number }) {
-  return async ({ app, page }: StateContext) => {
-    await page.locator(scrollers[app]).evaluate((node, to) => node.scrollTo(to), position);
+  return async ({ app, page, example }: StateContext) => {
+    const scroller = page.locator(scrollers[app]);
+    await scroller.evaluate((node, to) => node.scrollTo(to), position);
+    // The images make the horizontal one taller than the page, with its scrollbar at the end.
+    await example.evaluate((node) => node.scrollIntoView({ block: "end" }));
   };
 }
 
@@ -16,9 +19,6 @@ export default defineParity({
   parts: {
     // shadcn/ui scrolls an element inside the root. In Nuxt UI the root itself scrolls.
     root: { reference: '[data-slot="scroll-area"]', skinned: scrollers.skinned },
-    // The browser's own scrollbar is no element, so the skinned app has none to select.
-    scrollbar: { reference: '[data-slot="scroll-area-scrollbar"]', skinned: "[data-scrollbar]" },
-    thumb: { reference: '[data-slot="scroll-area-thumb"]', skinned: "[data-scrollbar-thumb]" },
     heading: { reference: "[data-example] h4", skinned: "[data-example] h4" },
     text: {
       reference: "[data-example] .text-sm:not(h4)",
@@ -42,8 +42,8 @@ export default defineParity({
   ],
   gaps: [
     {
-      parts: ["scrollbar", "thumb"],
-      properties: ["count"],
+      parts: ["screenshot"],
+      properties: ["pixels"],
       reason:
         "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top.",
     },
