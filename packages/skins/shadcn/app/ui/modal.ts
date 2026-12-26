@@ -36,6 +36,14 @@ export const modal = {
     },
   },
   compoundVariants: [
+    // shadcn/ui's CommandDialog: a modal whose `content` slot holds only a command palette.
+    {
+      fullscreen: false,
+      class: {
+        content:
+          "has-[>[data-slot=root]>[role=listbox]]:top-1/3 has-[>[data-slot=root]>[role=listbox]]:translate-y-0 has-[>[data-slot=root]>[role=listbox]]:gap-0 has-[>[data-slot=root]>[role=listbox]]:rounded-3xl has-[>[data-slot=root]>[role=listbox]]:p-0",
+      },
+    },
     // The scrollable overlay already pads the modal away from the screen edges.
     { scrollable: true, fullscreen: false, class: { content: "max-w-full sm:max-w-md" } },
   ],
