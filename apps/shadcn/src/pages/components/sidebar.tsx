@@ -1,13 +1,9 @@
 import {
-  ChevronDownIcon,
-  ChevronsUpDownIcon,
-  ChevronUpIcon,
+  ChevronRightIcon,
   FolderIcon,
-  GalleryVerticalEndIcon,
   LifeBuoyIcon,
   type LucideIcon,
   MapIcon,
-  MoreHorizontalIcon,
   PieChartIcon,
   SendIcon,
 } from "lucide-react";
@@ -18,11 +14,9 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/component
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarGroupLabel,
-  SidebarHeader,
   SidebarInset,
   SidebarMenu,
   SidebarMenuAction,
@@ -37,6 +31,7 @@ import {
   SidebarSeparator,
   SidebarTrigger,
 } from "@/components/ui/sidebar";
+import { SidebarDemo } from "@/examples/sidebar/demo";
 
 interface Item {
   label: string;
@@ -68,7 +63,7 @@ function Frame(props: ComponentProps<typeof SidebarProvider>) {
   return <SidebarProvider className="h-96 min-h-0 overflow-hidden contain-layout" {...props} />;
 }
 
-function Menu({ items, tooltip }: { items: Item[]; tooltip?: boolean }) {
+function Menu({ items }: { items: Item[] }) {
   return (
     <SidebarMenu>
       {items.map(({ label, icon: Icon, href, active, disabled, badge }) => (
@@ -76,7 +71,6 @@ function Menu({ items, tooltip }: { items: Item[]; tooltip?: boolean }) {
           <SidebarMenuButton
             isActive={active}
             disabled={disabled}
-            tooltip={tooltip ? label : undefined}
             render={href ? <a href={href} /> : undefined}
           >
             {Icon && <Icon />}
@@ -89,7 +83,7 @@ function Menu({ items, tooltip }: { items: Item[]; tooltip?: boolean }) {
   );
 }
 
-function Group({ label, ...props }: { label: string; items: Item[]; tooltip?: boolean }) {
+function Group({ label, ...props }: { label: string; items: Item[] }) {
   return (
     <SidebarGroup>
       <SidebarGroupLabel>{label}</SidebarGroupLabel>
@@ -111,48 +105,8 @@ function Inset({ children }: { children?: ReactNode }) {
 export default function SidebarPage() {
   return (
     <ComponentPage slug="sidebar">
-      <Example name="Default">
-        <Frame>
-          <Sidebar className="h-full">
-            <SidebarHeader>
-              <SidebarMenu>
-                <SidebarMenuItem>
-                  <SidebarMenuButton>
-                    <GalleryVerticalEndIcon />
-                    <span>Acme Inc</span>
-                    <ChevronsUpDownIcon className="ml-auto" />
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              </SidebarMenu>
-            </SidebarHeader>
-            <SidebarContent>
-              <Group label="Projects" items={projects} />
-            </SidebarContent>
-            <SidebarFooter>
-              <SidebarMenu>
-                <SidebarMenuItem>
-                  <SidebarMenuButton>
-                    <span>Username</span>
-                    <ChevronUpIcon className="ml-auto" />
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              </SidebarMenu>
-            </SidebarFooter>
-          </Sidebar>
-          <Inset>
-            <SidebarTrigger />
-          </Inset>
-        </Frame>
-      </Example>
-      <Example name="Groups">
-        <Frame>
-          <Sidebar collapsible="none">
-            <SidebarContent>
-              <Group label="Projects" items={projects} />
-              <Group label="Help" items={help} />
-            </SidebarContent>
-          </Sidebar>
-        </Frame>
+      <Example name="Demo" docs="sidebar-demo">
+        <SidebarDemo />
       </Example>
       <Example name="Separator">
         <Frame>
@@ -173,56 +127,45 @@ export default function SidebarPage() {
           </Sidebar>
         </Frame>
       </Example>
+      {/* The link opens a page and the button beside it the submenu, as in the block sidebar-08. */}
       <Example name="Submenu">
         <Frame>
           <Sidebar collapsible="none">
             <SidebarContent>
               <SidebarGroup>
-                <SidebarGroupContent>
-                  <SidebarMenu>
-                    <SidebarMenuItem>
-                      <Collapsible defaultOpen>
-                        <CollapsibleTrigger render={<SidebarMenuButton />}>
-                          <FolderIcon />
-                          <span>Playground</span>
-                          <ChevronDownIcon className="ml-auto group-data-panel-open/menu-button:rotate-180" />
-                        </CollapsibleTrigger>
-                        <CollapsibleContent>
-                          <SidebarMenuSub>
-                            <SidebarMenuSubItem>
-                              <SidebarMenuSubButton href="/components/card" isActive>
-                                <span>History</span>
+                <SidebarMenu>
+                  {[
+                    { label: "Playground", icon: FolderIcon, children: ["History", "Starred"] },
+                    { label: "Models", icon: PieChartIcon, children: ["Genesis"] },
+                  ].map(({ label, icon: Icon, children }, index) => (
+                    <Collapsible key={label} defaultOpen={index === 0} render={<SidebarMenuItem />}>
+                      <SidebarMenuButton render={<a href="/components/badge" />}>
+                        <Icon />
+                        <span>{label}</span>
+                      </SidebarMenuButton>
+                      <CollapsibleTrigger
+                        render={<SidebarMenuAction className="aria-expanded:rotate-90" />}
+                      >
+                        <ChevronRightIcon />
+                        <span className="sr-only">Toggle {label}</span>
+                      </CollapsibleTrigger>
+                      <CollapsibleContent>
+                        <SidebarMenuSub>
+                          {children.map((child) => (
+                            <SidebarMenuSubItem key={child}>
+                              <SidebarMenuSubButton
+                                href="/components/card"
+                                isActive={child === "History"}
+                              >
+                                <span>{child}</span>
                               </SidebarMenuSubButton>
                             </SidebarMenuSubItem>
-                            <SidebarMenuSubItem>
-                              <SidebarMenuSubButton href="/components/badge">
-                                <span>Starred</span>
-                              </SidebarMenuSubButton>
-                            </SidebarMenuSubItem>
-                          </SidebarMenuSub>
-                        </CollapsibleContent>
-                      </Collapsible>
-                    </SidebarMenuItem>
-                    <SidebarMenuItem>
-                      <Collapsible>
-                        <CollapsibleTrigger render={<SidebarMenuButton />}>
-                          <PieChartIcon />
-                          <span>Models</span>
-                          <ChevronDownIcon className="ml-auto group-data-panel-open/menu-button:rotate-180" />
-                        </CollapsibleTrigger>
-                        <CollapsibleContent>
-                          <SidebarMenuSub>
-                            <SidebarMenuSubItem>
-                              <SidebarMenuSubButton href="/components/button">
-                                <span>Genesis</span>
-                              </SidebarMenuSubButton>
-                            </SidebarMenuSubItem>
-                          </SidebarMenuSub>
-                        </CollapsibleContent>
-                      </Collapsible>
-                    </SidebarMenuItem>
-                  </SidebarMenu>
-                </SidebarGroupContent>
+                          ))}
+                        </SidebarMenuSub>
+                      </CollapsibleContent>
+                    </Collapsible>
+                  ))}
+                </SidebarMenu>
               </SidebarGroup>
             </SidebarContent>
           </Sidebar>
@@ -239,7 +182,7 @@ export default function SidebarPage() {
       </Example>
       <Example name="Floating">
         <Frame>
-          <Sidebar variant="floating" className="h-full">
+          <Sidebar variant="floating" collapsible="icon" className="h-full">
             <SidebarContent>
               <Group label="Projects" items={projects} />
             </SidebarContent>
@@ -255,18 +198,6 @@ export default function SidebarPage() {
               <Group label="Projects" items={projects} />
             </SidebarContent>
           </Sidebar>
-          <Inset />
-        </Frame>
-      </Example>
-      <Example name="Icon">
-        <Frame defaultOpen={false}>
-          <Sidebar collapsible="icon" className="h-full">
-            <SidebarContent>
-              <Group label="Projects" items={projects} tooltip />
-              <Group label="Help" items={help} tooltip />
-            </SidebarContent>
-            <SidebarRail />
-          </Sidebar>
           <Inset>
             <SidebarTrigger />
           </Inset>
@@ -280,30 +211,6 @@ export default function SidebarPage() {
               <Group label="Projects" items={projects} />
             </SidebarContent>
             <SidebarRail />
-          </Sidebar>
-        </Frame>
-      </Example>
-      <Example
-        name="Menu Action"
-        noCounterpart="Nuxt UI's NavigationMenu has no action beside an item. Its trailing slot sits inside the link, where a second button is not valid HTML."
-      >
-        <Frame>
-          <Sidebar collapsible="none">
-            <SidebarContent>
-              <SidebarGroup>
-                <SidebarMenu>
-                  <SidebarMenuItem>
-                    <SidebarMenuButton>
-                      <FolderIcon />
-                      <span>Design Engineering</span>
-                    </SidebarMenuButton>
-                    <SidebarMenuAction aria-label="More">
-                      <MoreHorizontalIcon />
-                    </SidebarMenuAction>
-                  </SidebarMenuItem>
-                </SidebarMenu>
-              </SidebarGroup>
-            </SidebarContent>
           </Sidebar>
         </Frame>
       </Example>

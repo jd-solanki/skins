@@ -2,27 +2,24 @@
   "slug": "sidebar",
   "examples": {
     "compared": [
-      "Default",
-      "Groups",
+      "Demo",
       "Separator",
       "Submenu",
       "Badge",
       "Floating",
       "Inset",
-      "Icon",
       "Right"
     ],
     "noCounterpart": {
-      "Menu Action": "Nuxt UI's NavigationMenu has no action beside an item. Its trailing slot sits inside the link, where a second button is not valid HTML.",
       "Size": "Nuxt UI's NavigationMenu has one size and no outline variant."
     }
   },
   "modes": {
     "stock": {
-      "states": 268,
+      "states": 122,
       "matchingStates": 0,
-      "checks": 80508,
-      "matchingChecks": 48128,
+      "checks": 57038,
+      "matchingChecks": 34575,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -45,7 +42,6 @@
         "radius-top-left",
         "radius-top-right",
         "shadow",
-        "state",
         "textDecoration",
         "textHeight",
         "textWidth",
@@ -57,10 +53,10 @@
       ]
     },
     "config": {
-      "states": 268,
+      "states": 122,
       "matchingStates": 0,
-      "checks": 80508,
-      "matchingChecks": 64613,
+      "checks": 57038,
+      "matchingChecks": 47408,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -74,15 +70,12 @@
         "fontWeight",
         "letterSpacing",
         "lineHeight",
-        "opacity",
-        "outline",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
-        "state",
         "textDecoration",
         "textHeight",
         "textWidth",
@@ -92,15 +85,12 @@
       ]
     },
     "skin": {
-      "states": 268,
-      "matchingStates": 176,
-      "checks": 80508,
-      "matchingChecks": 76480,
+      "states": 122,
+      "matchingStates": 76,
+      "checks": 57038,
+      "matchingChecks": 56490,
       "examplesAtParity": [
-        "Default",
-        "Groups",
         "Submenu",
-        "Floating",
         "Inset",
         "Right"
       ],
@@ -112,9 +102,7 @@
         "fontWeight",
         "letterSpacing",
         "lineHeight",
-        "opacity",
         "pixels",
-        "state",
         "textDecoration",
         "textHeight",
         "textWidth",
@@ -127,6 +115,719 @@
   "beyondAppConfig": [],
   "remaining": [
     {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 15
+      },
+      "gap": "The chevron of the open submenu. The docs example asks for a turned one with `data-[state=open]`, which Base UI never sets, so shadcn/ui's keeps pointing right. Nuxt UI's turns."
+    },
+    {
+      "part": "icon",
+      "property": "color",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hover menuButton 8",
+        "light press menuButton 8",
+        "dark hover menuButton 8",
+        "dark press menuButton 8"
+      ],
+      "sample": {
+        "reference": "[83 83 83 / 7 7 7]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The icon of the hovered \"More\" item. Nuxt UI sets the colour of an icon again on hover, so the faded colour the example gives it does not hold there."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hover menuButton 8",
+        "light press menuButton 8",
+        "dark hover menuButton 8",
+        "dark press menuButton 8"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 4
+      },
+      "gap": "The icon of the hovered \"More\" item. Nuxt UI sets the colour of an icon again on hover, so the faded colour the example gives it does not hold there."
+    },
+    {
+      "part": "menuButton",
+      "property": "background",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hovered team",
+        "light hovered add",
+        "dark hovered team",
+        "dark hovered add"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hovered team",
+        "light hovered add"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "chevron",
+      "property": "color",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hovered team",
+        "light hovered add"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hovered team",
+        "light hovered add",
+        "dark hovered team",
+        "dark hovered add",
+        "dark hovered project action"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 164
+      },
+      "gap": "The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "action",
+      "property": "background",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light hovered project action",
+        "dark hovered project action"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "The button of the open project menu. The skin keeps the background of an open ghost button. shadcn/ui's sidebar blocks ask for it with a class, but this example does not, and an app config cannot tell the two apart."
+    },
+    {
+      "part": "container",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60,
+        "skinned": 88
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60,
+        "skinned": 88
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textY",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 72
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 120.63
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 150
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "color",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontFamily",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontSize",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontWeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "lineHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "letterSpacing",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textDecoration",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 80
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textY",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 103
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 74.73
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 17
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontFamily",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontSize",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "14px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontWeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "lineHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "20px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "letterSpacing",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textDecoration",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
       "part": "menuButton",
       "property": "textWidth",
       "examples": [
@@ -134,16 +835,10 @@
       ],
       "states": [
         "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
         "light hover menuButton 1",
         "light press menuButton 1",
         "light focus menuButton 1",
         "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
         "dark hover menuButton 1",
         "dark press menuButton 1",
         "dark focus menuButton 1"
@@ -153,6 +848,312 @@
         "skinned": 198
       },
       "gap": "Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge."
+    },
+    {
+      "part": "container",
+      "property": "textY",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 32
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 116
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "color",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontFamily",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontSize",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontWeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "lineHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "letterSpacing",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textDecoration",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textY",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 32
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 116
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "color",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontFamily",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontSize",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontWeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "lineHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "letterSpacing",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textDecoration",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
     },
     {
       "part": "separator",
@@ -165,12 +1166,6 @@
         "light hover menuButton 0",
         "light press menuButton 0",
         "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
         "light hover menuButton 3",
         "light press menuButton 3",
         "light focus menuButton 3",
@@ -180,12 +1175,6 @@
         "dark hover menuButton 0",
         "dark press menuButton 0",
         "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
         "dark hover menuButton 3",
         "dark press menuButton 3",
         "dark focus menuButton 3",
@@ -197,2744 +1186,6 @@
         "skinned": 248
       },
       "gap": "Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge."
-    },
-    {
-      "part": "container",
-      "property": "textX",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 60
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textY",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 24
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textWidth",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 206
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "color",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontFamily",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontSize",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontWeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "lineHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "letterSpacing",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textDecoration",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textX",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 60
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textY",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 24
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textWidth",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 206
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "color",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontFamily",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontSize",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontWeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "lineHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "letterSpacing",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textDecoration",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textX",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 60
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textY",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 24
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textWidth",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 206
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "color",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontFamily",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontSize",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontWeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "lineHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "letterSpacing",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textDecoration",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textX",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 80
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textY",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 55
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textWidth",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 130.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 17
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "color",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "[23 23 23 / 23 23 23]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontFamily",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontSize",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "14px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontWeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "500"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "lineHeight",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "20px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "letterSpacing",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textDecoration",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "opacity",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light toggled",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark toggled",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0.5
-      },
-      "gap": "shadcn/ui's disabled menu button is not disabled once it has a tooltip: the tooltip's trigger keeps the `disabled` prop for itself. Nuxt UI's stays disabled, as it should."
-    },
-    {
-      "part": "icon",
-      "property": "opacity",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light toggled",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark toggled",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0.5
-      },
-      "gap": "shadcn/ui's disabled menu button is not disabled once it has a tooltip: the tooltip's trigger keeps the `disabled` prop for itself. Nuxt UI's stays disabled, as it should."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "light hover menuButton 2",
-        "light press menuButton 2",
-        "light focus menuButton 2",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "light hover trigger 0",
-        "light press trigger 0",
-        "light focus trigger 0",
-        "light hover rail 0",
-        "light press rail 0",
-        "light focus rail 0",
-        "light toggled",
-        "light tooltip",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1",
-        "dark hover menuButton 2",
-        "dark press menuButton 2",
-        "dark focus menuButton 2",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4",
-        "dark hover trigger 0",
-        "dark press trigger 0",
-        "dark focus trigger 0",
-        "dark hover rail 0",
-        "dark press rail 0",
-        "dark focus rail 0",
-        "dark toggled",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 59
-      },
-      "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "menuButton",
-      "property": "background",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "dark hover menuButton 4",
-        "dark press menuButton 4"
-      ],
-      "sample": {
-        "reference": "[245 245 245 / 245 245 245]",
-        "skinned": "[255 255 255 / 0 0 0]"
-      },
-      "gap": "shadcn/ui's disabled menu button is not disabled once it has a tooltip: the tooltip's trigger keeps the `disabled` prop for itself. Nuxt UI's stays disabled, as it should."
-    },
-    {
-      "part": "icon",
-      "property": "color",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light hover menuButton 4",
-        "light press menuButton 4"
-      ],
-      "sample": {
-        "reference": "[23 23 23 / 23 23 23]",
-        "skinned": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "shadcn/ui's disabled menu button is not disabled once it has a tooltip: the tooltip's trigger keeps the `disabled` prop for itself. Nuxt UI's stays disabled, as it should."
-    },
-    {
-      "part": "example",
-      "property": "state",
-      "examples": [
-        "Icon"
-      ],
-      "states": [
-        "light focus menuButton 4",
-        "dark focus menuButton 4"
-      ],
-      "sample": {
-        "reference": "present",
-        "skinned": "missing"
-      },
-      "gap": "shadcn/ui's disabled menu button is not disabled once it has a tooltip: the tooltip's trigger keeps the `disabled` prop for itself. Nuxt UI's stays disabled, as it should."
     }
   ]
 }

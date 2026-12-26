@@ -1,17 +1,34 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-/** How many items the menu of each example has. */
-const itemCounts = {
-  Default: 6,
-  Icons: 4,
-  Shortcuts: 3,
-  Destructive: 3,
-  Checkboxes: 3,
-  "Checkboxes With Icons": 3,
-  Submenu: 3,
-  "Long Text": 4,
+const examples = [
+  "Demo",
+  "Basic",
+  "Submenu",
+  "Shortcuts",
+  "Icons",
+  "Checkboxes",
+  "Checkboxes Icons",
+  "Radio Group",
+  "Radio Icons",
+  "Destructive",
+  "Avatar",
+  "Complex",
+  "Long Text",
+];
+
+/** The items to hover, one at a time. The other examples only repeat their looks. */
+const hoveredItems = {
+  Demo: [0, 4, 5, 8],
+  Checkboxes: [0, 1, 2],
+  "Radio Icons": [0, 1],
+  Destructive: [0, 2],
+  Complex: [2, 5, 7, 10, 13],
+  "Long Text": [0, 2],
 };
-const examples = Object.keys(itemCounts);
+
+const triggers = ["Demo", "Avatar"];
+
+const hoverTrigger = ({ example }: StateContext) => example.getByRole("button").hover();
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
@@ -24,30 +41,31 @@ async function openByKeyboard({ page, example }: StateContext) {
   await page.getByRole("menu").waitFor();
 }
 
-async function openSubmenu(context: StateContext) {
-  await open(context);
-  await context.page.getByRole("menuitem", { name: "Invite users" }).hover();
-  await context.page.getByRole("menuitem", { name: "Email" }).waitFor();
-}
-
-async function openNestedSubmenu(context: StateContext) {
-  await openSubmenu(context);
-  await context.page.getByRole("menuitem", { name: "More options" }).hover();
-  await context.page.getByRole("menuitem", { name: "Slack" }).waitFor();
-}
-
-const hoverItems = Array.from({ length: Math.max(...Object.values(itemCounts)) }, (_, index) => ({
-  name: `hover item ${index}`,
-  examples: examples.filter((name) => itemCounts[name as keyof typeof itemCounts] > index),
-  enter: async (context: StateContext) => {
+/** Opens the menu, then one submenu inside the other. */
+function openSubmenus(...path: { name: string; opens: string }[]) {
+  return async (context: StateContext) => {
     await open(context);
-    // Forced, because a disabled item lets the pointer through.
-    await context.page.locator('[role^="menuitem"]').nth(index).hover({ force: true });
-    if (await isSubmenuTrigger(context, index)) {
-      await context.page.getByRole("menu").nth(1).waitFor();
+    for (const { name, opens } of path) {
+      await context.page.getByRole("menuitem", { name }).hover();
+      await context.page.locator('[role^="menuitem"]', { hasText: opens }).first().waitFor();
     }
-  },
-}));
+  };
+}
+
+const hoverItems = Object.entries(hoveredItems).flatMap(([example, indexes]) =>
+  indexes.map((index) => ({
+    name: `hover item ${index}`,
+    examples: [example],
+    enter: async (context: StateContext) => {
+      await open(context);
+      // Forced, because a disabled item lets the pointer through.
+      await context.page.locator('[role^="menuitem"]').nth(index).hover({ force: true });
+      if (await isSubmenuTrigger(context, index)) {
+        await context.page.getByRole("menu").nth(1).waitFor();
+      }
+    },
+  })),
+);
 
 async function isSubmenuTrigger({ page }: StateContext, index: number) {
   const item = page.locator('[role^="menuitem"]').nth(index);
@@ -84,14 +102,32 @@ export default defineParity({
       skinned: '[data-slot="itemTrailingKbds"]',
     },
   },
-  interactive: ["trigger"],
   states: [
+    // The other triggers repeat the look of the first.
+    { name: "hover trigger", examples: triggers, enter: hoverTrigger },
+    {
+      name: "press trigger",
+      examples: triggers,
+      enter: async (context) => {
+        await hoverTrigger(context);
+        await context.page.mouse.down();
+      },
+    },
+    {
+      name: "focus trigger",
+      examples: triggers,
+      enter: async ({ page, example }) => {
+        // A key press first makes the browser treat the focus as keyboard focus.
+        await page.keyboard.press("Shift");
+        await example.getByRole("button").focus();
+      },
+    },
     { name: "open by pointer", examples, enter: open },
-    { name: "open by keyboard", examples, enter: openByKeyboard },
+    { name: "open by keyboard", examples: ["Demo", "Avatar", "Complex"], enter: openByKeyboard },
     ...hoverItems,
     {
-      name: "press item",
-      examples: ["Default"],
+      name: "hold item",
+      examples: ["Demo"],
       enter: async (context) => {
         await open(context);
         await context.page.getByRole("menuitem").first().hover();
@@ -102,22 +138,44 @@ export default defineParity({
       name: "hover submenu item",
       examples: ["Submenu"],
       enter: async (context) => {
-        await openSubmenu(context);
+        await openSubmenus({ name: "Invite users", opens: "Email" })(context);
         await context.page.getByRole("menuitem", { name: "Email" }).hover();
       },
     },
-    { name: "open nested submenu", examples: ["Submenu"], enter: openNestedSubmenu },
+    {
+      name: "open nested submenu",
+      examples: ["Submenu"],
+      enter: openSubmenus(
+        { name: "Invite users", opens: "Email" },
+        { name: "More options", opens: "Slack" },
+      ),
+    },
+    {
+      name: "open recent projects",
+      examples: ["Complex"],
+      enter: openSubmenus(
+        { name: "Open Recent", opens: "Project Alpha" },
+        { name: "More Projects", opens: "Project Gamma" },
+      ),
+    },
+    {
+      name: "open notification types",
+      examples: ["Complex"],
+      enter: openSubmenus(
+        { name: "Settings", opens: "Keyboard Shortcuts" },
+        { name: "Notifications", opens: "Push Notifications" },
+      ),
+    },
   ],
   gaps: [
     {
-      examples: ["Checkboxes With Icons"],
-      parts: ["screenshot"],
-      properties: ["pixels"],
+      examples: triggers,
+      states: ["press"],
       reason:
-        "One pixel on the edge of the bell icon. Nuxt UI draws an icon as a CSS mask and shadcn/ui as an SVG, which the browser smooths differently.",
+        "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released.",
     },
     {
-      examples: ["Shortcuts"],
+      examples: ["Demo", "Shortcuts", "Complex"],
       parts: ["screenshot"],
       properties: ["pixels"],
       reason:

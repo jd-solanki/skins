@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 import { blocks } from "@skins/catalog";
-import type { Browser, BrowserContext, Locator, Page } from "playwright";
+import type { Browser, BrowserContext, Locator, Page, Request } from "playwright";
 import { PNG } from "pngjs";
 
 import { compareSnapshots, type Difference, findGap } from "./compare.ts";
@@ -194,6 +194,7 @@ function readIconBoxes(): PixelBox[] {
 }
 
 async function openPage(page: Page, url: string) {
+  const imagesLoaded = trackImages(page);
   try {
     await page.goto(url);
   } catch {
@@ -212,6 +213,22 @@ async function openPage(page: Page, url: string) {
   await page.evaluate(() => document.fonts.ready);
   await page.mouse.move(0, 0);
   await settle(page);
+  await imagesLoaded();
+}
+
+/** shadcn/ui's avatar loads its photo outside the page, and shows initials until it has it. */
+function trackImages(page: Page) {
+  const loading = new Set<Request>();
+  const start = (request: Request) => {
+    if (request.resourceType() === "image") loading.add(request);
+  };
+  const finish = (request: Request) => loading.delete(request);
+  page.on("request", start).on("requestfinished", finish).on("requestfailed", finish);
+  return async () => {
+    while (loading.size > 0) await settle(page);
+    await settle(page);
+    page.off("request", start).off("requestfinished", finish).off("requestfailed", finish);
+  };
 }
 
 /** The skinned app arrives rendered, before its components can react. */

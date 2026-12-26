@@ -1,11 +1,140 @@
 <script setup lang="ts">
 import type { DropdownMenuItem } from "@nuxt/ui";
 
-const statusBar = ref(true);
-const panel = ref(false);
+import DropdownMenuComplex from "~/examples/dropdown-menu/Complex.vue";
+
+const demoItems: DropdownMenuItem[] = [
+  { type: "label", label: "My Account" },
+  { label: "Profile", kbds: ["shift", "command", "p"] },
+  { label: "Billing", kbds: ["command", "b"] },
+  { label: "Settings", kbds: ["command", "s"] },
+  { type: "separator" },
+  { label: "Team" },
+  {
+    label: "Invite users",
+    children: [
+      { label: "Email" },
+      { label: "Message" },
+      { type: "separator" },
+      { label: "More..." },
+    ],
+  },
+  { label: "New Team", kbds: ["command", "+", "t"] },
+  { type: "separator" },
+  { label: "GitHub" },
+  { label: "Support" },
+  { label: "API", disabled: true },
+  { type: "separator" },
+  { label: "Log out", kbds: ["shift", "command", "q"] },
+];
+
+const basicItems: DropdownMenuItem[] = [
+  { type: "label", label: "My Account" },
+  { label: "Profile" },
+  { label: "Billing" },
+  { label: "Settings" },
+  { type: "separator" },
+  { label: "GitHub" },
+  { label: "Support" },
+  { label: "API", disabled: true },
+];
+
+const submenuItems: DropdownMenuItem[] = [
+  { label: "Team" },
+  {
+    label: "Invite users",
+    children: [
+      { label: "Email" },
+      { label: "Message" },
+      {
+        label: "More options",
+        children: [
+          { label: "Calendly" },
+          { label: "Slack" },
+          { type: "separator" },
+          { label: "Webhook" },
+        ],
+      },
+      { type: "separator" },
+      { label: "Advanced..." },
+    ],
+  },
+  { label: "New Team", kbds: ["command", "+", "t"] },
+];
+
+const shortcutItems: DropdownMenuItem[] = [
+  { type: "label", label: "My Account" },
+  { label: "Profile", kbds: ["shift", "command", "p"] },
+  { label: "Billing", kbds: ["command", "b"] },
+  { label: "Settings", kbds: ["command", "s"] },
+  { type: "separator" },
+  { label: "Log out", kbds: ["shift", "command", "q"] },
+];
+
+const iconItems: DropdownMenuItem[] = [
+  { label: "Profile", icon: "i-lucide-user" },
+  { label: "Billing", icon: "i-lucide-credit-card" },
+  { label: "Settings", icon: "i-lucide-settings" },
+  { type: "separator" },
+  { label: "Log out", icon: "i-lucide-log-out", color: "error" },
+];
+
+const showStatusBar = ref(true);
+const showPanel = ref(false);
+const checkboxItems = computed<DropdownMenuItem[]>(() => [
+  { type: "label", label: "Appearance" },
+  checkbox("Status Bar", showStatusBar),
+  { type: "checkbox", label: "Activity Bar", disabled: true },
+  checkbox("Panel", showPanel),
+]);
+
 const email = ref(true);
 const sms = ref(false);
 const push = ref(true);
+const checkboxIconItems = computed<DropdownMenuItem[]>(() => [
+  { type: "label", label: "Notification Preferences" },
+  checkbox("Email notifications", email, "i-lucide-mail"),
+  checkbox("SMS notifications", sms, "i-lucide-message-square"),
+  checkbox("Push notifications", push, "i-lucide-bell"),
+]);
+
+const position = ref("bottom");
+const radioItems = computed<DropdownMenuItem[]>(() => [
+  { type: "label", label: "Panel Position" },
+  radio("Top", "top", position),
+  radio("Bottom", "bottom", position),
+  radio("Right", "right", position),
+]);
+
+const paymentMethod = ref("card");
+const radioIconItems = computed<DropdownMenuItem[]>(() => [
+  { type: "label", label: "Select Payment Method" },
+  radio("Credit Card", "card", paymentMethod, "i-lucide-credit-card"),
+  radio("PayPal", "paypal", paymentMethod, "i-lucide-wallet"),
+  radio("Bank Transfer", "bank", paymentMethod, "i-lucide-building-2"),
+]);
+
+const destructiveItems: DropdownMenuItem[] = [
+  { label: "Edit", icon: "i-lucide-pencil" },
+  { label: "Share", icon: "i-lucide-share" },
+  { type: "separator" },
+  { label: "Delete", icon: "i-lucide-trash", color: "error" },
+];
+
+const avatarItems: DropdownMenuItem[] = [
+  { label: "Account", icon: "i-lucide-badge-check" },
+  { label: "Billing", icon: "i-lucide-credit-card" },
+  { label: "Notifications", icon: "i-lucide-bell" },
+  { type: "separator" },
+  { label: "Sign Out", icon: "i-lucide-log-out" },
+];
+
+const longTextItems: DropdownMenuItem[] = [
+  { label: "Invite people to the workspace", icon: "i-lucide-user" },
+  { label: "Copy the link" },
+  { type: "checkbox", label: "Notify all members", checked: true },
+  { type: "checkbox", label: "Notify all owners" },
+];
 
 function checkbox(label: string, checked: Ref<boolean>, icon?: string): DropdownMenuItem {
   return {
@@ -17,117 +146,86 @@ function checkbox(label: string, checked: Ref<boolean>, icon?: string): Dropdown
   };
 }
 
-const defaultItems: DropdownMenuItem[] = [
-  { type: "label", label: "My Account" },
-  { label: "Profile" },
-  { label: "Billing" },
-  { label: "Settings" },
-  { type: "separator" },
-  { label: "GitHub" },
-  { label: "Support" },
-  { label: "API", disabled: true },
-];
-
-const iconItems: DropdownMenuItem[] = [
-  { label: "Profile", icon: "i-lucide-user" },
-  { label: "Billing", icon: "i-lucide-credit-card" },
-  { label: "Settings", icon: "i-lucide-settings", disabled: true },
-  { type: "separator" },
-  { label: "Log out", icon: "i-lucide-log-out", color: "error" },
-];
-
-const shortcutItems: DropdownMenuItem[] = [
-  { type: "label", label: "My Account" },
-  { label: "Profile", kbds: ["shift", "command", "p"] },
-  { label: "Billing", kbds: ["command", "b"] },
-  { type: "separator" },
-  { label: "Log out", kbds: ["shift", "command", "q"] },
-];
-
-const destructiveItems: DropdownMenuItem[] = [
-  { label: "Edit", icon: "i-lucide-pencil" },
-  { label: "Share", icon: "i-lucide-share" },
-  { type: "separator" },
-  { label: "Delete", icon: "i-lucide-trash", color: "error" },
-];
-
-const checkboxItems = computed<DropdownMenuItem[]>(() => [
-  { type: "label", label: "Appearance" },
-  checkbox("Status Bar", statusBar),
-  { type: "checkbox", label: "Activity Bar", disabled: true },
-  checkbox("Panel", panel),
-]);
-
-const checkboxIconItems = computed<DropdownMenuItem[]>(() => [
-  { type: "label", label: "Notification Preferences" },
-  checkbox("Email notifications", email, "i-lucide-mail"),
-  checkbox("SMS notifications", sms, "i-lucide-message-square"),
-  checkbox("Push notifications", push, "i-lucide-bell"),
-]);
-
-const submenuItems: DropdownMenuItem[] = [
-  { label: "Team" },
-  {
-    label: "Invite users",
-    children: [
-      { label: "Email" },
-      { label: "Message" },
-      { label: "More options", children: [{ label: "Calendly" }, { label: "Slack" }] },
-      { type: "separator" },
-      { label: "Advanced..." },
-    ],
-  },
-  { label: "New Team", kbds: ["command", "t"] },
-];
-
-const longTextItems: DropdownMenuItem[] = [
-  { label: "Invite people to the workspace", icon: "i-lucide-user" },
-  { label: "Copy the link" },
-  { type: "checkbox", label: "Notify all members", checked: true },
-  { type: "checkbox", label: "Notify all owners" },
-];
+/** Nuxt UI's menu has no radio item: checkboxes that share one value look and act the same. */
+function radio(
+  label: string,
+  value: string,
+  selected: Ref<string>,
+  icon?: string,
+): DropdownMenuItem {
+  return {
+    type: "checkbox",
+    label,
+    icon,
+    checked: selected.value === value,
+    onUpdateChecked: () => (selected.value = value),
+  };
+}
 </script>
 
 <template>
   <ComponentPage slug="dropdown-menu">
-    <Example name="Default">
-      <UDropdownMenu :items="defaultItems">
+    <Example name="Demo" docs="dropdown-menu-demo">
+      <UDropdownMenu :items="demoItems" :ui="{ content: 'w-40' }">
         <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
     </Example>
-    <Example name="Icons">
-      <UDropdownMenu :items="iconItems">
+    <Example name="Basic" docs="dropdown-menu-basic">
+      <UDropdownMenu :items="basicItems">
         <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
     </Example>
-    <Example name="Shortcuts">
+    <Example name="Submenu" docs="dropdown-menu-submenu">
+      <UDropdownMenu :items="submenuItems">
+        <UButton color="neutral" variant="outline" label="Open" />
+      </UDropdownMenu>
+    </Example>
+    <Example name="Shortcuts" docs="dropdown-menu-shortcuts">
       <UDropdownMenu :items="shortcutItems">
         <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
     </Example>
-    <Example name="Destructive">
-      <UDropdownMenu :items="destructiveItems">
-        <UButton color="neutral" variant="outline" label="Actions" />
+    <Example name="Icons" docs="dropdown-menu-icons">
+      <UDropdownMenu :items="iconItems">
+        <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
     </Example>
-    <Example name="Checkboxes">
+    <Example name="Checkboxes" docs="dropdown-menu-checkboxes">
       <UDropdownMenu :items="checkboxItems" :ui="{ content: 'w-40' }">
         <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
     </Example>
-    <Example name="Checkboxes With Icons">
+    <Example name="Checkboxes Icons" docs="dropdown-menu-checkboxes-icons">
       <UDropdownMenu :items="checkboxIconItems" :ui="{ content: 'w-48' }">
         <UButton color="neutral" variant="outline" label="Notifications" />
       </UDropdownMenu>
     </Example>
-    <Example
-      name="Radio Group"
-      no-counterpart="Nuxt UI's menu has no radio item. Checkbox items with one checked stand in for it."
-    />
-    <Example name="Submenu">
-      <UDropdownMenu :items="submenuItems">
+    <Example name="Radio Group" docs="dropdown-menu-radio-group">
+      <UDropdownMenu :items="radioItems" :ui="{ content: 'w-32' }">
         <UButton color="neutral" variant="outline" label="Open" />
       </UDropdownMenu>
+    </Example>
+    <Example name="Radio Icons" docs="dropdown-menu-radio-icons">
+      <UDropdownMenu :items="radioIconItems" :ui="{ content: 'min-w-56' }">
+        <UButton color="neutral" variant="outline" label="Payment Method" />
+      </UDropdownMenu>
+    </Example>
+    <Example name="Destructive" docs="dropdown-menu-destructive">
+      <UDropdownMenu :items="destructiveItems">
+        <UButton color="neutral" variant="outline" label="Actions" />
+      </UDropdownMenu>
+    </Example>
+    <Example name="Avatar" docs="dropdown-menu-avatar">
+      <div class="flex justify-center">
+        <UDropdownMenu :items="avatarItems" :content="{ align: 'end' }">
+          <UButton color="neutral" variant="ghost" square class="rounded-full">
+            <UAvatar src="https://github.com/shadcn.png" alt="shadcn" text="LR" />
+          </UButton>
+        </UDropdownMenu>
+      </div>
+    </Example>
+    <Example name="Complex" docs="dropdown-menu-complex">
+      <DropdownMenuComplex />
     </Example>
     <Example name="Long Text">
       <UDropdownMenu :items="longTextItems">

@@ -1,11 +1,22 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-const examples = ["Default", "Icon Button", "Long Text", "Disabled Button"];
+const examples = ["Demo", "With Keyboard Shortcut", "Disabled Button", "Long Text"];
 const sides = ["left", "top", "bottom", "right"];
 
 async function waitForTooltip({ app, page }: StateContext) {
   const content = { reference: '[data-slot="tooltip-content"]', skinned: '[data-slot="content"]' };
-  await page.locator(content[app]).waitFor();
+  const tooltip = page.locator(content[app]);
+  await tooltip.waitFor();
+  // On a busy machine it gets its final place some frames after it shows.
+  await tooltip.evaluate(async (element) => {
+    let place = "";
+    for (let still = 0; still < 10;) {
+      await new Promise((resolve) => requestAnimationFrame(resolve));
+      const { x, y } = element.getBoundingClientRect();
+      still = place === `${x} ${y}` ? still + 1 : 0;
+      place = `${x} ${y}`;
+    }
+  });
 }
 
 function hover(index: number) {
@@ -30,7 +41,15 @@ export default defineParity({
   parts: {
     trigger: { reference: "[data-example] button", skinned: "[data-example] button" },
     content: { reference: '[data-slot="tooltip-content"]', skinned: '[data-slot="content"]' },
-    text: { reference: '[data-slot="tooltip-content"] > p', skinned: '[data-slot="text"]' },
+    // With a key beside it, shadcn/ui's text has no element of its own.
+    text: {
+      reference: '[data-slot="tooltip-content"] > p',
+      skinned: '[data-slot="text"]:not(:has(~ [data-slot="kbds"]))',
+    },
+    key: {
+      reference: '[data-slot="tooltip-content"] > kbd',
+      skinned: '[data-slot="kbds"] > kbd',
+    },
     arrow: {
       reference: '[data-slot="tooltip-content"] > [data-side]',
       skinned: '[data-slot="arrow"]',
@@ -44,8 +63,8 @@ export default defineParity({
       enter: focus(0),
     },
     ...sides.flatMap((side, index) => [
-      { name: `hover ${side}`, examples: ["Sides"], enter: hover(index) },
-      { name: `focus ${side}`, examples: ["Sides"], enter: focus(index) },
+      { name: `hover ${side}`, examples: ["Side"], enter: hover(index) },
+      { name: `focus ${side}`, examples: ["Side"], enter: focus(index) },
     ]),
   ],
 });
