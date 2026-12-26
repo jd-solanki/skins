@@ -1,0 +1,90 @@
+{
+  "slug": "hover-card",
+  "examples": {
+    "compared": [
+      "Default",
+      "Sides",
+      "Alignments",
+      "With Avatar"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 44,
+      "matchingStates": 0,
+      "checks": 6586,
+      "matchingChecks": 3478,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 44,
+      "matchingStates": 0,
+      "checks": 6586,
+      "matchingChecks": 5424,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 44,
+      "matchingStates": 44,
+      "checks": 6586,
+      "matchingChecks": 6586,
+      "examplesAtParity": [
+        "Default",
+        "Sides",
+        "Alignments",
+        "With Avatar"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
