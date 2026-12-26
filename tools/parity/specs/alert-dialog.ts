@@ -31,7 +31,7 @@ const parts = {
   },
 } satisfies Record<string, PartSelectors>;
 
-const examples = ["Default", "Small", "Media", "Small With Media", "Destructive"];
+const examples = ["Demo", "Basic", "Small", "Media", "Small with Media", "Destructive"];
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
@@ -75,9 +75,9 @@ export default defineParity({
   states: [
     { name: "open", examples, enter: open },
     { name: "open by keyboard", examples, enter: openByKeyboard },
-    { name: "hover footer button", examples: ["Default"], enter: openThen("footerButton", hover) },
-    { name: "press footer button", examples: ["Default"], enter: openThen("footerButton", press) },
-    { name: "focus footer button", examples: ["Default"], enter: openThen("footerButton", focus) },
+    { name: "hover footer button", examples: ["Demo"], enter: openThen("footerButton", hover) },
+    { name: "press footer button", examples: ["Demo"], enter: openThen("footerButton", press) },
+    { name: "focus footer button", examples: ["Demo"], enter: openThen("footerButton", focus) },
     {
       name: "hover footer button",
       examples: ["Destructive"],

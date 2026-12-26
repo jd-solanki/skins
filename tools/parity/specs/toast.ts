@@ -55,7 +55,7 @@ function showThen(selectors: Record<AppName, string>, act: Act, times?: number) 
   };
 }
 
-const single = ["Default", "Title Only", "Description Only", "Long Text"];
+const single = ["Demo", "Title Only", "Long Text"];
 
 export default defineParity({
   slug: "toast",
@@ -73,19 +73,35 @@ export default defineParity({
   },
   states: [
     { name: "shown", examples: single, enter: show },
-    ...["success", "info", "warning", "error", "loading"].map((type) => ({
-      name: `shown ${type}`,
+    ...["Default", "Success", "Info", "Warning", "Error"].map((type) => ({
+      name: `shown ${type.toLowerCase()}`,
       examples: ["Types"],
       enter: async ({ app, page, example }: StateContext) => {
         await example.getByRole("button", { name: type }).click();
         await page.locator(toasts[app]).waitFor();
       },
     })),
+    {
+      name: "promise loading",
+      examples: ["Promise"],
+      enter: async (context) => {
+        await show(context);
+        await context.page.getByText("Creating event…").first().waitFor();
+      },
+    },
+    {
+      name: "promise fulfilled",
+      examples: ["Promise"],
+      enter: async (context) => {
+        await show(context);
+        await context.page.getByText("Event created.").first().waitFor();
+      },
+    },
     ...(["hover", "press", "focus"] as const).flatMap((act) => [
-      { name: `${act} close`, examples: ["Default"], enter: showThen(close, act) },
-      { name: `${act} action`, examples: ["Default"], enter: showThen(action, act) },
+      { name: `${act} close`, examples: ["Demo"], enter: showThen(close, act) },
+      { name: `${act} action`, examples: ["Demo"], enter: showThen(action, act) },
     ]),
-    { name: "focus toast", examples: ["Default"], enter: showThen(newest(1), "focus") },
+    { name: "focus toast", examples: ["Demo"], enter: showThen(newest(1), "focus") },
     { name: "two shown", examples: ["Several"], enter: (context) => show(context, 2) },
     { name: "three shown", examples: ["Several"], enter: (context) => show(context, 3) },
     { name: "four shown", examples: ["Several"], enter: (context) => show(context, 4) },

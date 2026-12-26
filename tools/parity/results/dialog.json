@@ -2,22 +2,21 @@
   "slug": "dialog",
   "examples": {
     "compared": [
-      "Default",
-      "Small",
+      "Demo",
       "Custom Close Button",
       "No Close Button",
-      "Description With Link",
+      "Sticky Footer",
       "Scrollable Content",
-      "Sticky Footer"
+      "Description With Link"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 58,
+      "states": 88,
       "matchingStates": 0,
-      "checks": 14570,
-      "matchingChecks": 8575,
+      "checks": 16388,
+      "matchingChecks": 10286,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -27,6 +26,7 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
         "fontFamily",
         "fontSize",
         "fontWeight",
@@ -34,6 +34,7 @@
         "lineHeight",
         "outline",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -50,10 +51,10 @@
       ]
     },
     "config": {
-      "states": 58,
+      "states": 88,
       "matchingStates": 0,
-      "checks": 14570,
-      "matchingChecks": 12530,
+      "checks": 16388,
+      "matchingChecks": 14080,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -65,6 +66,7 @@
         "fontFamily",
         "outline",
         "pixels",
+        "placeholderColor",
         "shadow",
         "textHeight",
         "textWidth",
@@ -75,14 +77,16 @@
       ]
     },
     "skin": {
-      "states": 58,
-      "matchingStates": 50,
-      "checks": 14570,
-      "matchingChecks": 14490,
+      "states": 88,
+      "matchingStates": 86,
+      "checks": 16388,
+      "matchingChecks": 16368,
       "examplesAtParity": [
+        "Demo",
+        "Custom Close Button",
         "No Close Button",
-        "Description With Link",
-        "Scrollable Content"
+        "Scrollable Content",
+        "Description With Link"
       ],
       "differingProperties": [
         "border-bottom",
@@ -100,9 +104,6 @@
       "part": "footerButton",
       "property": "shadow",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -119,9 +120,6 @@
       "part": "footerButton",
       "property": "border-top",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -130,7 +128,7 @@
       ],
       "sample": {
         "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
+        "skinned": "1px solid [229 229 229 / 229 229 229]"
       },
       "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
     },
@@ -138,9 +136,6 @@
       "part": "footerButton",
       "property": "border-right",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -149,7 +144,7 @@
       ],
       "sample": {
         "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
+        "skinned": "1px solid [229 229 229 / 229 229 229]"
       },
       "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
     },
@@ -157,9 +152,6 @@
       "part": "footerButton",
       "property": "border-bottom",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -168,7 +160,7 @@
       ],
       "sample": {
         "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
+        "skinned": "1px solid [229 229 229 / 229 229 229]"
       },
       "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
     },
@@ -176,9 +168,6 @@
       "part": "footerButton",
       "property": "border-left",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -187,7 +176,7 @@
       ],
       "sample": {
         "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
+        "skinned": "1px solid [229 229 229 / 229 229 229]"
       },
       "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
     },
@@ -195,9 +184,6 @@
       "part": "close",
       "property": "shadow",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -214,9 +200,6 @@
       "part": "close",
       "property": "border-top",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -233,9 +216,6 @@
       "part": "close",
       "property": "border-right",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -252,9 +232,6 @@
       "part": "close",
       "property": "border-bottom",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -271,9 +248,6 @@
       "part": "close",
       "property": "border-left",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -290,9 +264,6 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Custom Close Button",
-        "Default",
-        "Small",
         "Sticky Footer"
       ],
       "states": [
@@ -301,7 +272,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 1102
+        "skinned": 1152
       },
       "gap": "The pixels of the gaps above."
     }

@@ -91,6 +91,15 @@
   }
 }
 
+/* shadcn/ui ships this utility with its stylesheet, and its examples use it on scrolling content. */
+@utility no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 /* Select. Nuxt UI renders no scroll arrows, so the skin draws shadcn/ui's on the menu.
  * They show in browsers with scroll-state container queries, and do not scroll on hover. */
 @utility scroll-arrows {

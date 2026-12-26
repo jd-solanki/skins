@@ -13,7 +13,11 @@ export const input = {
     size: {
       xs: { base: "h-6 px-2 py-0" },
       sm: { base: "h-7 px-2.5 py-0", leadingIcon: "size-4", trailingIcon: "size-4" },
-      md: { base: "h-8 px-2.5 py-1", leadingIcon: "size-4", trailingIcon: "size-4" },
+      md: {
+        base: "h-8 px-2.5 py-1 text-base md:text-sm",
+        leadingIcon: "size-4",
+        trailingIcon: "size-4",
+      },
       lg: { base: "h-9 px-3 py-1", leadingIcon: "size-4", trailingIcon: "size-4" },
       xl: { base: "h-10 px-3 py-1", leadingIcon: "size-5", trailingIcon: "size-5" },
     },

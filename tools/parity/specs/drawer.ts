@@ -5,39 +5,79 @@ import { defineParity, type PartSelectors, type StateContext } from "../src/spec
 /** The bar of the swipe handle has no part: shadcn/ui draws it as a pseudo-element. Its pixels are compared. */
 const parts = {
   trigger: { reference: "[data-example] > button", skinned: "[data-example] > button" },
-  overlay: { reference: '[data-slot="drawer-overlay"]', skinned: '[data-slot="overlay"]' },
-  content: { reference: '[data-slot="drawer-popup"]', skinned: '[data-slot="content"]' },
-  header: { reference: '[data-slot="drawer-header"]', skinned: '[data-slot="header"]' },
-  title: { reference: '[data-slot="drawer-title"]', skinned: '[data-slot="title"]' },
+  overlay: { reference: '[data-slot="drawer-overlay"]', skinned: "[data-vaul-overlay]" },
+  content: { reference: '[data-slot="drawer-popup"]', skinned: "[data-vaul-drawer]" },
+  header: {
+    reference: '[data-slot="drawer-header"]',
+    skinned: '[data-vaul-drawer] [data-slot="header"]',
+  },
+  title: {
+    reference: '[data-slot="drawer-title"]',
+    skinned: '[data-vaul-drawer] [data-slot="header"] [data-slot="title"]',
+  },
   description: {
     reference: '[data-slot="drawer-description"]',
-    skinned: '[data-slot="description"]',
+    skinned: '[data-vaul-drawer] [data-slot="header"] [data-slot="description"]',
   },
   body: {
-    reference: '[data-slot="drawer-header"] + div:not([data-slot])',
-    skinned: '[data-slot="body"]',
+    reference: '[data-slot="drawer-header"] + :is(div, form):not([data-slot])',
+    skinned: '[data-vaul-drawer] [data-slot="body"]',
   },
   bodyText: {
     reference: '[data-slot="drawer-content"] p:not([data-slot])',
-    skinned: '[data-slot="body"] p',
+    skinned: '[data-vaul-drawer] [data-slot="body"] p:not([data-slot])',
   },
-  footer: { reference: '[data-slot="drawer-footer"]', skinned: '[data-slot="footer"]' },
+  card: {
+    reference: '[data-slot="drawer-content"] label[data-slot="field-label"]',
+    skinned: '[data-vaul-drawer] [data-slot="body"] [data-slot="item"]',
+  },
+  cardTitle: {
+    reference: '[data-slot="drawer-content"] div[data-slot="field-label"]',
+    skinned: '[data-vaul-drawer] [data-slot="body"] [data-slot="label"] > span',
+  },
+  cardDescription: {
+    reference: '[data-slot="field-description"]',
+    skinned: '[data-vaul-drawer] [data-slot="body"] [data-slot="description"]',
+  },
+  badge: { reference: '[data-slot="badge"]', skinned: '[data-slot="label"] [data-slot="base"]' },
+  radio: {
+    reference: '[data-slot="radio-group-item"]',
+    skinned: '[data-slot="container"] > [data-slot="base"]',
+  },
+  dialog: {
+    reference: '[data-slot="dialog-content"]',
+    skinned: '[role="dialog"]:not([data-vaul-drawer])',
+  },
+  label: { reference: 'label[data-slot="label"]', skinned: '[data-slot="body"] form label' },
+  input: {
+    reference: '[role="dialog"] input[data-slot="input"]',
+    skinned: '[data-slot="body"] form input',
+  },
+  footer: {
+    reference: '[data-slot="drawer-footer"]',
+    skinned: '[data-vaul-drawer] [data-slot="footer"]',
+  },
   footerButton: {
     reference: '[data-slot="drawer-footer"] button',
-    skinned: '[data-slot="footer"] button',
+    skinned: '[data-vaul-drawer] [data-slot="footer"] button',
   },
 } satisfies Record<string, PartSelectors>;
 
 const examples = [
-  "Default",
+  "Demo",
+  "Position",
   "Swipe Handle",
+  "Nested",
+  "Non Modal",
+  "Snap Points",
   "Top",
   "Left",
   "Right",
   "Scrollable Content",
-  "Snap Points",
-  "Nested",
 ];
+
+const desktop = { width: 1024, height: 768 };
+const phone = { width: 390, height: 844 };
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
@@ -74,27 +114,62 @@ const focus = async (element: Locator, page: Page) => {
   await element.focus();
 };
 
+function onScreen(
+  size: { width: number; height: number },
+  enter: (context: StateContext) => Promise<void>,
+) {
+  return async (context: StateContext) => {
+    await context.page.setViewportSize(size);
+    await enter(context);
+  };
+}
+
+async function confirmDeliveryTime(context: StateContext) {
+  await open(context);
+  await context.page.getByRole("button", { name: "Confirm Delivery Time" }).click();
+  await context.page.getByRole("dialog").waitFor({ state: "detached" });
+  await context.page.getByText("Delivery time confirmed").first().waitFor();
+}
+
+async function openNested(context: StateContext, depth: number) {
+  await open(context);
+  for (const name of ["Nested", "Third", "Fourth"].slice(0, depth)) {
+    await context.page.getByRole("button", { name: `Open ${name} Drawer` }).click();
+    await context.page.getByRole("dialog", { name: `${name} Drawer` }).waitFor();
+    // The next drawer has a button under the pointer, which not every browser frame notices.
+    await context.page.mouse.move(0, 0);
+  }
+}
+
 export default defineParity({
   slug: "drawer",
   parts,
   interactive: ["trigger"],
   states: [
     { name: "open", examples, enter: open },
-    { name: "open by keyboard", examples, enter: openByKeyboard },
-    { name: "hover footer button", examples: ["Default"], enter: openThen("footerButton", hover) },
-    { name: "press footer button", examples: ["Default"], enter: openThen("footerButton", press) },
-    { name: "focus footer button", examples: ["Default"], enter: openThen("footerButton", focus) },
+    { name: "open by keyboard", examples: ["Demo", "Swipe Handle"], enter: openByKeyboard },
+    // The next example opens in the same window, so each of these ends with a state on a desktop.
+    { name: "open on a phone", examples: ["Demo", "Responsive"], enter: onScreen(phone, open) },
+    { name: "open on a desktop", examples: ["Demo", "Responsive"], enter: onScreen(desktop, open) },
+    { name: "delivery time confirmed", examples: ["Demo"], enter: confirmDeliveryTime },
+    { name: "hover footer button", examples: ["Demo"], enter: openThen("footerButton", hover) },
+    { name: "press footer button", examples: ["Demo"], enter: openThen("footerButton", press) },
+    { name: "focus footer button", examples: ["Demo"], enter: openThen("footerButton", focus) },
+    { name: "nested open", examples: ["Nested"], enter: (context) => openNested(context, 1) },
     {
-      name: "nested open",
+      name: "nested open three deep",
       examples: ["Nested"],
-      enter: async (context) => {
-        await open(context);
-        await context.page.getByRole("button", { name: "Open Nested Drawer" }).click();
-        await context.page.getByRole("dialog", { name: "Nested Drawer" }).waitFor();
-      },
+      enter: (context) => openNested(context, 3),
     },
   ],
   gaps: [
+    {
+      examples: ["Demo"],
+      states: ["confirmed"],
+      parts: ["screenshot"],
+      reason:
+        "The docs confirm with Sonner, a toast library of its own look. The skin gives Nuxt UI's toast the look of shadcn/ui's Toast component.",
+    },
     {
       states: ["keyboard"],
       parts: ["trigger"],

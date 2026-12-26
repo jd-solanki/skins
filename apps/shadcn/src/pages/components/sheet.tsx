@@ -1,6 +1,7 @@
 import { ComponentPage, Example } from "@/components/example";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 import {
   Sheet,
   SheetClose,
@@ -12,14 +13,14 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 
-const paragraphs = Array.from({ length: 10 }, (_, index) => index);
+const SHEET_SIDES = ["top", "right", "bottom", "left"] as const;
 
 export default function SheetPage() {
   return (
     <ComponentPage slug="sheet">
-      <Example name="Right">
+      <Example name="Demo" docs="sheet-demo">
         <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Right</SheetTrigger>
+          <SheetTrigger render={<Button variant="outline" />}>Open</SheetTrigger>
           <SheetContent>
             <SheetHeader>
               <SheetTitle>Edit profile</SheetTitle>
@@ -27,101 +28,64 @@ export default function SheetPage() {
                 Make changes to your profile here. Click save when you&apos;re done.
               </SheetDescription>
             </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
-              <p>Your name and username are visible to everyone in the workspace.</p>
-            </div>
-            <SheetFooter>
-              <Button>Save changes</Button>
-              <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
-            </SheetFooter>
-          </SheetContent>
-        </Sheet>
-      </Example>
-      <Example name="Left">
-        <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Left</SheetTrigger>
-          <SheetContent side="left">
-            <SheetHeader>
-              <SheetTitle>Edit profile</SheetTitle>
-              <SheetDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </SheetDescription>
-            </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
-              <p>Your name and username are visible to everyone in the workspace.</p>
-            </div>
-            <SheetFooter>
-              <Button>Save changes</Button>
-              <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
-            </SheetFooter>
-          </SheetContent>
-        </Sheet>
-      </Example>
-      <Example name="Top">
-        <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Top</SheetTrigger>
-          <SheetContent side="top">
-            <SheetHeader>
-              <SheetTitle>Edit profile</SheetTitle>
-              <SheetDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </SheetDescription>
-            </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
-              <p>Your name and username are visible to everyone in the workspace.</p>
-            </div>
-            <SheetFooter>
-              <Button>Save changes</Button>
-              <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
-            </SheetFooter>
-          </SheetContent>
-        </Sheet>
-      </Example>
-      <Example name="Bottom">
-        <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Bottom</SheetTrigger>
-          <SheetContent side="bottom">
-            <SheetHeader>
-              <SheetTitle>Edit profile</SheetTitle>
-              <SheetDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </SheetDescription>
-            </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
-              <p>Your name and username are visible to everyone in the workspace.</p>
-            </div>
-            <SheetFooter>
-              <Button>Save changes</Button>
-              <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
-            </SheetFooter>
-          </SheetContent>
-        </Sheet>
-      </Example>
-      <Example name="Form">
-        <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Open Form</SheetTrigger>
-          <SheetContent>
-            <SheetHeader>
-              <SheetTitle>Edit profile</SheetTitle>
-              <SheetDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </SheetDescription>
-            </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
+            <div className="grid flex-1 auto-rows-min gap-6 px-4">
               <div className="grid gap-3">
-                <Input aria-label="Name" defaultValue="Pedro Duarte" />
-                <Input aria-label="Username" defaultValue="@peduarte" />
+                <Label htmlFor="sheet-demo-name">Name</Label>
+                <Input id="sheet-demo-name" defaultValue="Pedro Duarte" />
+              </div>
+              <div className="grid gap-3">
+                <Label htmlFor="sheet-demo-username">Username</Label>
+                <Input id="sheet-demo-username" defaultValue="@peduarte" />
               </div>
             </div>
             <SheetFooter>
-              <Button>Save changes</Button>
+              <Button type="submit">Save changes</Button>
+              <SheetClose render={<Button variant="outline" />}>Close</SheetClose>
             </SheetFooter>
           </SheetContent>
         </Sheet>
       </Example>
-      <Example name="No Close Button">
+      <Example name="Side" docs="sheet-side">
+        <div className="flex flex-wrap gap-2">
+          {SHEET_SIDES.map((side) => (
+            <Sheet key={side}>
+              <SheetTrigger render={<Button variant="outline" className="capitalize" />}>
+                {side}
+              </SheetTrigger>
+              <SheetContent
+                side={side}
+                className="data-[side=bottom]:max-h-[50vh] data-[side=top]:max-h-[50vh]"
+              >
+                <SheetHeader>
+                  <SheetTitle>Edit profile</SheetTitle>
+                  <SheetDescription>
+                    Make changes to your profile here. Click save when you&apos;re done.
+                  </SheetDescription>
+                </SheetHeader>
+                <div className="no-scrollbar overflow-y-auto px-4">
+                  {Array.from({ length: 10 }).map((_, index) => (
+                    <p key={index} className="mb-2 leading-relaxed">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                      incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+                      nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                      Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+                      eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt
+                      in culpa qui officia deserunt mollit anim id est laborum.
+                    </p>
+                  ))}
+                </div>
+                <SheetFooter>
+                  <Button type="submit">Save changes</Button>
+                  <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
+                </SheetFooter>
+              </SheetContent>
+            </Sheet>
+          ))}
+        </div>
+      </Example>
+      <Example name="No Close Button" docs="sheet-no-close-button">
         <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>No Close Button</SheetTrigger>
+          <SheetTrigger render={<Button variant="outline" />}>Open Sheet</SheetTrigger>
           <SheetContent showCloseButton={false}>
             <SheetHeader>
               <SheetTitle>No Close Button</SheetTitle>
@@ -133,27 +97,22 @@ export default function SheetPage() {
           </SheetContent>
         </Sheet>
       </Example>
-      <Example name="Scrollable Content">
+      <Example name="Short Content">
         <Sheet>
-          <SheetTrigger render={<Button variant="outline" />}>Scrollable Content</SheetTrigger>
-          <SheetContent side="bottom" className="max-h-[50vh]">
+          <SheetTrigger render={<Button variant="outline" />}>Bottom</SheetTrigger>
+          <SheetContent side="bottom">
             <SheetHeader>
-              <SheetTitle>Scrollable Content</SheetTitle>
+              <SheetTitle>Edit profile</SheetTitle>
               <SheetDescription>
-                The footer stays visible while the content scrolls.
+                Make changes to your profile here. Click save when you&apos;re done.
               </SheetDescription>
             </SheetHeader>
-            <div className="-my-1 flex-1 overflow-y-auto px-6 py-1">
-              {paragraphs.map((index) => (
-                <p key={index} className="mb-2 leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                </p>
-              ))}
+            <div className="px-6">
+              <p>Your name and username are visible to everyone in the workspace.</p>
             </div>
             <SheetFooter>
-              <SheetClose render={<Button variant="outline" />}>Close</SheetClose>
+              <Button>Save changes</Button>
+              <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>
             </SheetFooter>
           </SheetContent>
         </Sheet>
