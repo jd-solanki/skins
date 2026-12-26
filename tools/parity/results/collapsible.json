@@ -1,0 +1,84 @@
+{
+  "slug": "collapsible",
+  "examples": {
+    "compared": [
+      "Default",
+      "Open By Default",
+      "Disabled",
+      "Trigger In A Header",
+      "Nested"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 58,
+      "matchingStates": 0,
+      "checks": 5080,
+      "matchingChecks": 3646,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 58,
+      "matchingStates": 0,
+      "checks": 5080,
+      "matchingChecks": 4581,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "shadow",
+        "textWidth"
+      ]
+    },
+    "skin": {
+      "states": 58,
+      "matchingStates": 58,
+      "checks": 5080,
+      "matchingChecks": 5080,
+      "examplesAtParity": [
+        "Default",
+        "Open By Default",
+        "Disabled",
+        "Trigger In A Header",
+        "Nested"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
