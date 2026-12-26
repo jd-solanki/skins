@@ -11,16 +11,29 @@ const propDefaults = {
 const menuButton =
   "[:where(&>.w-full)[data-slot=base]]:h-12 [:where(&>.w-full)[data-slot=base]]:justify-start [:where(&>.w-full)[data-slot=base]]:gap-2 [:where(&>.w-full)[data-slot=base]]:overflow-hidden [:where(&>.w-full)[data-slot=base]]:rounded-xl [:where(&>.w-full)[data-slot=base]]:border-0 [:where(&>.w-full)[data-slot=base]]:px-3 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=leadingIcon]:first-child]:ps-2.5 [:where(&>.w-full)[data-slot=base]]:has-[>[data-slot=trailingIcon]:last-child]:pe-2.5 [:where(&>.w-full)[data-slot=base]]:font-normal [:where(&>.w-full)[data-slot=base]]:text-sidebar-foreground [:where(&>.w-full)[data-slot=base]]:hover:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:hover:text-sidebar-accent-foreground [:where(&>.w-full)[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&>.w-full)[data-slot=base]]:active:translate-y-0 [:where(&>.w-full)[data-slot=base]]:active:bg-sidebar-accent [:where(&>.w-full)[data-slot=base]]:active:text-sidebar-accent-foreground group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:size-8 group-data-[collapsible=icon]/sidebar:[:where(&>.w-full)[data-slot=base]]:p-0";
 
+// Any other button that opens a menu is shadcn/ui's menu button of the default size: in a list, or in
+// the header without `block`.
+const menuTrigger =
+  "[:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:justify-start [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:gap-2 [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:overflow-hidden [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:rounded-xl [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:border-0 [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:font-normal [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:text-sidebar-foreground [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:has-[>.iconify:first-child]:ps-2.5 [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:has-[>.iconify:last-child]:pe-2.5 [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:hover:bg-sidebar-accent [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:hover:text-sidebar-accent-foreground [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:focus-visible:ring-sidebar-ring [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:active:bg-sidebar-accent [:where(&>[aria-haspopup=menu]:not(.w-full),&_li>[aria-haspopup=menu])[data-slot=base]]:active:text-sidebar-accent-foreground";
+
 /** The menu inside is a vertical NavigationMenu, so its look is in `navigation-menu.ts`. */
 export const sidebar = {
   slots: {
     root: "text-sidebar-foreground [--sidebar-width-icon:3rem]",
     inner: "divide-y-0 bg-sidebar text-sidebar-foreground",
-    header: ["min-h-0 flex-col items-stretch gap-2 p-2 [--radius:var(--radius-xl)]", menuButton],
+    header: [
+      "min-h-0 flex-col items-stretch gap-2 p-2 [--radius:var(--radius-xl)]",
+      menuButton,
+      menuTrigger,
+    ],
     // The gap is shadcn/ui's between two groups, with the padding of both.
     // shadcn/ui's separator runs to the edge of the sidebar.
-    body: "gap-6 p-2 [--radius:var(--radius-xl)] [scrollbar-width:none] [&_[data-slot=separator]]:-me-2",
-    footer: ["flex-col items-stretch gap-2 p-2", menuButton],
+    body: [
+      "gap-6 p-2 [--radius:var(--radius-xl)] [scrollbar-width:none] [&_[data-slot=separator]]:-me-2",
+      menuTrigger,
+    ],
+    // The radius of the page again, for a sidebar in the body of another one.
+    footer: ["flex-col items-stretch gap-2 p-2 [--radius:var(--radius-lg)]", menuButton],
     rail: "after:w-[2px] hover:after:bg-sidebar-border",
   },
   variants: {
