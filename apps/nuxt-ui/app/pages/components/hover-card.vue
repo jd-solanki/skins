@@ -5,22 +5,34 @@ const alignments = ["start", "center", "end"] as const;
 
 <template>
   <ComponentPage slug="hover-card">
-    <Example name="Default">
+    <Example name="Demo" docs="hover-card-demo">
       <div class="flex justify-center">
-        <UPopover mode="hover" :ui="{ content: 'flex w-64 flex-col gap-0.5' }">
+        <UPopover
+          mode="hover"
+          :open-delay="10"
+          :close-delay="100"
+          :ui="{ content: 'flex w-64 flex-col gap-0.5' }"
+        >
           <UButton variant="link" label="Hover Here" />
           <template #content>
             <div class="font-semibold">@nextjs</div>
-            <div>The React Framework, created and maintained by @vercel.</div>
+            <div>The React Framework – created and maintained by @vercel.</div>
             <div class="mt-1 text-xs text-muted">Joined December 2021</div>
           </template>
         </UPopover>
       </div>
     </Example>
-    <Example name="Sides">
-      <div class="flex justify-center gap-2 py-32">
-        <UPopover v-for="side in sides" :key="side" mode="hover" :content="{ side }">
-          <UButton color="neutral" variant="outline" :label="side" />
+    <Example name="Sides" docs="hover-card-sides">
+      <div class="flex flex-wrap justify-center gap-2 py-32">
+        <UPopover
+          v-for="side in sides"
+          :key="side"
+          mode="hover"
+          :open-delay="100"
+          :close-delay="100"
+          :content="{ side }"
+        >
+          <UButton color="neutral" variant="outline" class="capitalize" :label="side" />
           <template #content>
             <div class="flex flex-col gap-1">
               <h4 class="font-medium">Hover Card</h4>
