@@ -5,40 +5,60 @@ const variants = ["solid", "outline", "soft", "subtle"] as const;
 
 <template>
   <ComponentPage slug="kbd">
-    <Example name="Default">
-      <UKbd value="K" />
-    </Example>
-    <Example name="Symbols">
-      <kbd class="inline-flex items-center gap-1">
-        <UKbd value="command" />
-        <UKbd value="shift" />
-        <UKbd value="option" />
-        <UKbd value="control" />
-      </kbd>
-    </Example>
-    <Example name="Group">
-      <p class="text-sm">
-        Use
+    <Example name="Demo" docs="kbd-demo">
+      <div class="flex flex-col items-center gap-4">
+        <kbd class="inline-flex items-center gap-1">
+          <UKbd value="command" />
+          <UKbd value="shift" />
+          <UKbd value="option" />
+          <UKbd value="control" />
+        </kbd>
         <kbd class="inline-flex items-center gap-1">
           <UKbd value="Ctrl" />
           <span>+</span>
           <UKbd value="B" />
         </kbd>
-        to open the sidebar
-      </p>
+      </div>
     </Example>
-    <Example name="In Button">
+    <Example name="Group" docs="kbd-group">
+      <div class="flex flex-col items-center gap-4">
+        <p class="text-sm text-muted-foreground">
+          Use
+          <kbd class="inline-flex items-center gap-1">
+            <UKbd value="Ctrl + B" />
+            <UKbd value="Ctrl + K" />
+          </kbd>
+          to open the command palette
+        </p>
+      </div>
+    </Example>
+    <Example name="Button" docs="kbd-button">
       <UButton color="neutral" variant="outline" label="Accept">
         <template #trailing>
-          <UKbd value="⏎" />
+          <UKbd value="⏎" class="translate-x-0.5" />
         </template>
       </UButton>
     </Example>
-    <Example name="In Tooltip">
-      <div class="flex justify-center p-10">
-        <UTooltip text="Save changes" :kbds="['command', 's']">
-          <UButton color="neutral" variant="outline" label="Save" />
-        </UTooltip>
+    <Example name="Tooltip" docs="kbd-tooltip">
+      <div class="flex flex-wrap gap-4">
+        <UFieldGroup>
+          <UTooltip text="Save Changes" :kbds="['S']">
+            <UButton color="neutral" variant="outline" label="Save" />
+          </UTooltip>
+          <UTooltip text="Print Document" :kbds="['Ctrl', 'P']">
+            <UButton color="neutral" variant="outline" label="Print" />
+          </UTooltip>
+        </UFieldGroup>
+      </div>
+    </Example>
+    <Example name="Input Group" docs="kbd-input-group">
+      <div class="flex w-full max-w-xs flex-col gap-6">
+        <UInput icon="i-lucide-search" placeholder="Search...">
+          <template #trailing>
+            <UKbd value="command" />
+            <UKbd value="K" />
+          </template>
+        </UInput>
       </div>
     </Example>
     <Example name="Size" no-counterpart="shadcn/ui's Kbd has one size, Nuxt UI's md.">

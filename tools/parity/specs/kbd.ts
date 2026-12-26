@@ -1,28 +1,35 @@
-import { defineParity } from "../src/spec.ts";
+import { defineParity, type StateContext } from "../src/spec.ts";
+
+const tooltip = { reference: '[data-slot="tooltip-content"]', skinned: '[data-slot="content"]' };
+
+function hoverTooltip(label: string) {
+  return async ({ app, page, example }: StateContext) => {
+    await example.getByRole("button", { name: label }).hover();
+    await page.locator(tooltip[app]).waitFor();
+  };
+}
 
 export default defineParity({
   slug: "kbd",
   parts: {
     root: { reference: '[data-slot="kbd"]', skinned: "kbd:not(:has(kbd))" },
-    button: {
-      reference: 'button[data-slot="button"], button[data-slot="tooltip-trigger"]',
-      skinned: 'button[data-slot="base"]',
-    },
-    tooltip: { reference: '[data-slot="tooltip-content"]', skinned: '[data-slot="content"]' },
+    button: { reference: "[data-example] button", skinned: "[data-example] button" },
+    tooltip,
+    group: { reference: '[data-slot="input-group"]', skinned: '[data-slot="root"]' },
+    icon: { reference: '[data-slot="input-group"] svg', skinned: '[data-slot="leadingIcon"]' },
   },
   states: [
     {
       name: "hover button",
-      examples: ["In Button", "In Tooltip"],
-      enter: async ({ app, page, example }) => {
-        await example.getByRole("button").hover();
-        if (!(await example.getByText("Save").count())) return;
-        const content = {
-          reference: '[data-slot="tooltip-content"]',
-          skinned: '[data-slot="content"]',
-        };
-        await page.locator(content[app]).waitFor();
-      },
+      examples: ["Button"],
+      enter: ({ example }) => example.getByRole("button").hover(),
+    },
+    { name: "hover Save", examples: ["Tooltip"], enter: hoverTooltip("Save") },
+    { name: "hover Print", examples: ["Tooltip"], enter: hoverTooltip("Print") },
+    {
+      name: "focus input",
+      examples: ["Input Group"],
+      enter: ({ example }) => example.getByRole("textbox").focus(),
     },
   ],
 });
