@@ -6,12 +6,10 @@ export const alert = {
     root: "group/alert rounded-2xl border border-transparent px-4 py-3 text-left text-sm has-[>[data-slot=actions]>:only-child]:pr-18",
     // shadcn/ui's icon spans two rows, so the row gap stays when one of the two texts is missing.
     wrapper: "gap-0.5 group-has-[>[data-slot=icon]]/alert:has-[>:only-child]:pb-0.5",
-    // Nuxt UI sets `color-scheme: dark`, which recolours the browser's own focus ring. shadcn/ui
-    // leaves it light.
     title:
-      "[&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_a]:focus-visible:outline-offset-1 dark:[&_a]:scheme-light",
+      "[&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_a]:focus-visible:outline-offset-1",
     description:
-      "text-balance md:text-pretty [&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_a]:focus-visible:outline-offset-1 dark:[&_a]:scheme-light [&_p:not(:last-child)]:mb-4",
+      "text-balance md:text-pretty [&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_a]:focus-visible:outline-offset-1 [&_p:not(:last-child)]:mb-4",
     icon: "size-4 translate-y-0.5 text-current",
     close: "size-6",
   },

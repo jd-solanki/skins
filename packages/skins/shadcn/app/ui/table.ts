@@ -2,9 +2,8 @@ import type { SkinConfig } from "../../types";
 
 export const table = {
   slots: {
-    // The browser's own focus outline, as in shadcn/ui. Its shade follows the colour scheme, which
-    // Nuxt sets to dark in dark mode and the reference app leaves light.
-    root: "w-full overflow-x-auto outline-ring/50 focus-visible:outline-1 focus-visible:[outline-style:auto] focus-visible:scheme-light",
+    // The browser's own focus outline, as in shadcn/ui.
+    root: "w-full overflow-x-auto outline-ring/50 focus-visible:outline-1 focus-visible:[outline-style:auto]",
     base: "w-full caption-bottom text-sm",
     caption: "not-sr-only mt-4 text-sm text-muted-foreground",
     // Not positioned or isolated by default: a section that is paints its rows over their borders.

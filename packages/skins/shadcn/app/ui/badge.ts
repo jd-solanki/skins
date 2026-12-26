@@ -2,9 +2,7 @@ import type { SkinConfig } from "../../types";
 
 export const badge = {
   slots: {
-    // Nuxt UI sets `color-scheme: dark`, which recolours the browser's own focus ring and text
-    // selection. shadcn/ui leaves it light.
-    base: "group/badge w-fit shrink-0 justify-center overflow-hidden border border-transparent whitespace-nowrap transition-all focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-offset-1 dark:scheme-light aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40",
+    base: "group/badge w-fit shrink-0 justify-center overflow-hidden border border-transparent whitespace-nowrap transition-all focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-offset-1 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40",
   },
   variants: {
     // Nuxt UI's Badge has neither variant. The app config can add them.

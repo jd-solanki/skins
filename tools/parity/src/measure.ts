@@ -163,6 +163,9 @@ async function openPage(page: Page, url: string) {
   await page.goto(url);
   await page.waitForSelector("[data-example]");
   await page.waitForFunction(isHydrated);
+  // Nuxt UI tells the browser about dark mode. shadcn/ui leaves that to the app, and the Vite
+  // template does not do it, so both get it here: it is not part of either library's look.
+  await page.addStyleTag({ content: ".dark { color-scheme: dark; }" });
   await page.addStyleTag({
     content:
       "*, *::before, *::after { transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }",
