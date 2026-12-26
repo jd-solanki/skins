@@ -2,29 +2,31 @@
   "slug": "button",
   "examples": {
     "compared": [
+      "Demo",
+      "Size",
       "Default",
       "Outline",
       "Secondary",
       "Ghost",
       "Destructive",
       "Link",
-      "Size",
       "Icon",
       "With Icon",
-      "With Icon Sizes",
       "Rounded",
       "Spinner",
-      "Disabled",
-      "As Link"
+      "Group Demo",
+      "As Link",
+      "With Icon Sizes",
+      "Disabled"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 192,
+      "states": 32,
       "matchingStates": 0,
-      "checks": 17556,
-      "matchingChecks": 9277,
+      "checks": 2332,
+      "matchingChecks": 1274,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -38,14 +40,12 @@
         "height",
         "lineHeight",
         "opacity",
-        "outline",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
-        "textDecoration",
         "textHeight",
         "textWidth",
         "textX",
@@ -56,10 +56,10 @@
       ]
     },
     "config": {
-      "states": 192,
+      "states": 32,
       "matchingStates": 0,
-      "checks": 17556,
-      "matchingChecks": 14185,
+      "checks": 2332,
+      "matchingChecks": 1938,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -74,7 +74,6 @@
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
-        "shadow",
         "textWidth",
         "textX",
         "width",
@@ -82,29 +81,83 @@
       ]
     },
     "skin": {
-      "states": 192,
-      "matchingStates": 192,
-      "checks": 17556,
-      "matchingChecks": 17556,
+      "states": 32,
+      "matchingStates": 30,
+      "checks": 2332,
+      "matchingChecks": 2328,
       "examplesAtParity": [
+        "Demo",
+        "Size",
         "Default",
         "Outline",
         "Secondary",
         "Ghost",
         "Destructive",
         "Link",
-        "Size",
         "Icon",
         "With Icon",
-        "With Icon Sizes",
         "Rounded",
-        "Spinner",
-        "Disabled",
-        "As Link"
+        "Group Demo",
+        "As Link",
+        "With Icon Sizes",
+        "Disabled"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "pixels",
+        "textX",
+        "x"
+      ]
     }
   },
   "beyondAppConfig": [],
-  "remaining": []
+  "remaining": [
+    {
+      "part": "root",
+      "property": "textX",
+      "examples": [
+        "Spinner"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 179.02,
+        "skinned": 181.02
+      },
+      "gap": "The docs mark the spinner after \"Downloading\" as an icon at the start, which trims the padding on the side without the icon. Nuxt UI knows where its icon is, so the skin trims the side of the icon, as shadcn/ui does for a correctly marked one."
+    },
+    {
+      "part": "icon",
+      "property": "x",
+      "examples": [
+        "Spinner"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 272.72,
+        "skinned": 274.72
+      },
+      "gap": "The docs mark the spinner after \"Downloading\" as an icon at the start, which trims the padding on the side without the icon. Nuxt UI knows where its icon is, so the skin trims the side of the icon, as shadcn/ui does for a correctly marked one."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Spinner"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 267
+      },
+      "gap": "The docs mark the spinner after \"Downloading\" as an icon at the start, which trims the padding on the side without the icon. Nuxt UI knows where its icon is, so the skin trims the side of the icon, as shadcn/ui does for a correctly marked one."
+    }
+  ]
 }
