@@ -10,12 +10,12 @@ export default defineParity({
     },
     value: { reference: '[data-slot="progress-value"]', skinned: '[data-slot="status"]' },
   },
-  gaps: [
+  pixelsOnly: [
     {
       parts: ["indicator"],
       properties: ["x", "width", "count"],
       reason:
-        "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured.",
+        "shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured.",
     },
   ],
 });

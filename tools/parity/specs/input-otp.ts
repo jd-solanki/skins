@@ -79,6 +79,11 @@ export default defineParity({
   ],
   gaps: [
     {
+      examples: ["Controlled"],
+      parts: ["screenshot"],
+      reason: "One pixel at the edge of a digit: the browser places text in an input differently.",
+    },
+    {
       examples: ["Pattern", "Separator", "Four Digits", "Form"],
       states: ["empty", "half"],
       parts: ["screenshot"],
@@ -103,6 +108,15 @@ export default defineParity({
         "Three edge pixels on the round corner of a group, shaded differently because the skin clips the ring there.",
     },
     {
+      examples: ["Invalid"],
+      parts: ["slot"],
+      properties: ["shadow"],
+      reason:
+        "shadcn/ui draws the error ring around a group of slots. Nuxt UI has no element for that group, so the skin draws the ring on the slots and clips it to the outside of the group.",
+    },
+  ],
+  pixelsOnly: [
+    {
       parts: ["slot"],
       properties: ["textX", "textY", "textWidth", "textHeight", "placeholderColor", "contentX"],
       reason:
@@ -122,13 +136,6 @@ export default defineParity({
       ],
       reason:
         "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character.",
-    },
-    {
-      examples: ["Invalid"],
-      parts: ["slot"],
-      properties: ["shadow"],
-      reason:
-        "shadcn/ui draws the error ring around a group of slots. Nuxt UI has no element for that group, so the skin draws the ring on the slots and clips it to the outside of the group.",
     },
   ],
 });

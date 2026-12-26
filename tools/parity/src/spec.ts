@@ -19,6 +19,14 @@ export interface CustomState {
   enter: (context: StateContext) => Promise<void>;
 }
 
+/** Looks the two apps build in ways that cannot be compared one by one. Screenshots still are. */
+export interface PixelsOnly {
+  parts: readonly string[];
+  properties: readonly string[];
+  examples?: readonly string[];
+  reason: string;
+}
+
 /** Matches differences by every field it sets. An unset field matches anything. */
 export interface Gap {
   examples?: readonly string[];
@@ -37,6 +45,7 @@ export interface ParitySpec {
   interactive?: readonly string[];
   states?: readonly CustomState[];
   gaps?: readonly Gap[];
+  pixelsOnly?: readonly PixelsOnly[];
   /** What the skin needs beyond the app config for this component, besides the theme tokens. */
   beyondAppConfig?: readonly string[];
 }

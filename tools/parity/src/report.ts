@@ -69,6 +69,7 @@ function renderComponent({
   examples,
   modes,
   beyondAppConfig,
+  pixelsOnly,
   remaining,
 }: ComponentResult): string {
   const { shadcn, nuxt } = findEntry(slug);
@@ -81,6 +82,7 @@ function renderComponent({
     `With the app config only, these still differ: ${modes.config.differingProperties.join(", ") || "nothing"}.`,
     ...list("Needs its own CSS rules, besides the shared tokens:", beyondAppConfig),
     ...list("Gaps:", gapReasons(remaining)),
+    ...list("Compared by screenshot only:", pixelsOnly),
     ...list(
       "Differences without an explanation:",
       unexplained.map(({ part, property }) => `${part} ${property}`),

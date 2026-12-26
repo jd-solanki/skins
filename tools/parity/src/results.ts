@@ -34,6 +34,8 @@ export interface ComponentResult {
   examples: ExampleList;
   modes: Record<SkinMode, ModeResult>;
   beyondAppConfig: readonly string[];
+  /** Looks only the screenshots compare, and why. */
+  pixelsOnly: readonly string[];
   remaining: RemainingDifference[];
 }
 

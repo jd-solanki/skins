@@ -5,7 +5,7 @@ import { blocks } from "@skins/catalog";
 import type { Browser, BrowserContext, Locator, Page } from "playwright";
 import { PNG } from "pngjs";
 
-import { compareSnapshots, type Difference } from "./compare.ts";
+import { compareSnapshots, type Difference, findGap } from "./compare.ts";
 import { comparePixels, type PixelBox } from "./pixels.ts";
 import { type SkinMode, waitUntilReady } from "./servers.ts";
 import { type Snapshot, takeSnapshot } from "./snapshot.ts";
@@ -253,13 +253,11 @@ export async function compareCaptures(
 
       const { example, state } = capture;
       const looks = compareSnapshots(capture.snapshot, counterpart.snapshot);
-      checks += looks.checks;
+      const lookDifferences = looks.differences.map((look) => ({ example, state, ...look }));
+      const comparable = lookDifferences.filter((look) => !findGap(spec.pixelsOnly ?? [], look));
+      checks += looks.checks - (lookDifferences.length - comparable.length);
       const pixels = await compareScreenshots(spec.slug, mode, capture, counterpart);
-      return [...looks.differences, ...pixels].map((difference) => ({
-        example,
-        state,
-        ...difference,
-      }));
+      return [...comparable, ...pixels.map((pixel) => ({ example, state, ...pixel }))];
     }),
   );
   return { checks, differences: [...missingInReference, ...compared.flat()] };

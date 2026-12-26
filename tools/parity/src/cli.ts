@@ -110,6 +110,7 @@ async function measureComponent(browser: Browser, spec: ParitySpec): Promise<num
       examples,
       modes: results as ComponentResult["modes"],
       beyondAppConfig: spec.beyondAppConfig ?? [],
+      pixelsOnly: (spec.pixelsOnly ?? []).map(({ reason }) => reason),
       remaining,
     });
   }
