@@ -2,19 +2,23 @@
   "slug": "date-picker",
   "examples": {
     "compared": [
-      "Default",
-      "With Value",
-      "Range",
+      "Demo",
+      "Basic",
+      "Range Picker",
+      "Date of Birth",
+      "Input",
+      "Time Picker",
+      "Natural Language Picker",
       "Disabled"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 40,
+      "states": 70,
       "matchingStates": 0,
-      "checks": 10804,
-      "matchingChecks": 5694,
+      "checks": 20792,
+      "matchingChecks": 11411,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -23,6 +27,7 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
         "count",
         "fontFamily",
         "fontSize",
@@ -32,6 +37,7 @@
         "opacity",
         "outline",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -47,10 +53,10 @@
       ]
     },
     "config": {
-      "states": 40,
+      "states": 70,
       "matchingStates": 0,
-      "checks": 67644,
-      "matchingChecks": 62493,
+      "checks": 114172,
+      "matchingChecks": 105452,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -59,8 +65,11 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
+        "count",
         "fontFamily",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -73,19 +82,65 @@
       ]
     },
     "skin": {
-      "states": 40,
-      "matchingStates": 40,
-      "checks": 67644,
-      "matchingChecks": 67644,
+      "states": 70,
+      "matchingStates": 65,
+      "checks": 114172,
+      "matchingChecks": 114168,
       "examplesAtParity": [
-        "Default",
-        "With Value",
-        "Range",
+        "Demo",
+        "Basic",
+        "Date of Birth",
+        "Input",
+        "Time Picker",
+        "Natural Language Picker",
         "Disabled"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "count",
+        "pixels"
+      ]
     }
   },
-  "beyondAppConfig": [],
-  "remaining": []
+  "beyondAppConfig": [
+    "The distance of the popover in \"Input\" and \"Natural Language Picker\". The skin moves every popover 4px towards its trigger, because Nuxt UI's default is 8px and shadcn/ui's 4px. An example with its own `sideOffset` therefore writes 4px more than shadcn/ui's."
+  ],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Range Picker"
+      ],
+      "states": [
+        "light rest",
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "React writes the two dates as several pieces of text, Nuxt UI's label as one. The browser rounds the letters of each piece apart, which shades one pixel differently."
+    },
+    {
+      "part": "caption",
+      "property": "count",
+      "examples": [
+        "Range Picker"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"January - February 2025\", and a skin cannot split it."
+    }
+  ]
 }
