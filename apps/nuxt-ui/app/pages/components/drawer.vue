@@ -1,54 +1,85 @@
 <script setup lang="ts">
+import DrawerDemo from "~/examples/drawer/DrawerDemo.vue";
+import NestedDrawer from "~/examples/drawer/NestedDrawer.vue";
+import ResponsiveDrawer from "~/examples/drawer/ResponsiveDrawer.vue";
+
 const longText =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
 
 // UDrawer hands no `close` to its slots, unlike UModal and USlideover.
 const open = reactive({
-  default: false,
+  position: false,
   swipeHandle: false,
+  nonModal: false,
+  snapPoints: false,
   top: false,
   left: false,
   right: false,
   scrollable: false,
-  snapPoints: false,
-  nested: false,
-  nestedChild: false,
 });
 </script>
 
 <template>
   <ComponentPage slug="drawer">
-    <Example name="Default">
+    <Example name="Demo" docs="drawer-demo">
+      <DrawerDemo />
+    </Example>
+    <Example name="Position" docs="drawer-sides">
       <UDrawer
-        v-model:open="open.default"
+        v-model:open="open.position"
+        direction="left"
         :handle="false"
         title="Move Goal"
         description="Set your daily activity goal."
       >
-        <UButton color="neutral" variant="outline" label="Open Drawer" />
-        <template #body><div class="h-80 rounded-2xl bg-muted" /></template>
-        <template #footer
-          ><UButton label="Save" />
-          <UButton color="neutral" variant="outline" label="Close" @click="open.default = false"
-        /></template> </UDrawer
-    ></Example>
-    <Example name="Swipe Handle">
+        <UButton color="neutral" variant="soft" label="Open Left Drawer" />
+        <template #body><div class="size-full rounded-2xl bg-muted" /></template>
+        <template #footer><UButton label="Close" @click="open.position = false" /></template>
+      </UDrawer>
+    </Example>
+    <Example name="Swipe Handle" docs="drawer-swipe-handle">
       <UDrawer
         v-model:open="open.swipeHandle"
-        title="Move Goal"
+        title="Drawer"
         description="Drawer with a swipe handle."
       >
-        <UButton color="neutral" variant="outline" label="Open Drawer" />
-        <template #body><div class="h-80 rounded-2xl bg-muted" /></template>
-        <template #footer
-          ><UButton label="Save" />
-          <UButton
-            color="neutral"
-            variant="outline"
-            label="Close"
-            @click="open.swipeHandle = false"
-        /></template> </UDrawer
-    ></Example>
+        <UButton color="neutral" variant="soft" label="Open Drawer" />
+        <template #body><div class="h-80 w-full rounded-2xl bg-muted" /></template>
+        <template #footer><UButton label="Close" @click="open.swipeHandle = false" /></template>
+      </UDrawer>
+    </Example>
+    <Example name="Nested" docs="drawer-nested">
+      <NestedDrawer />
+    </Example>
+    <Example name="Non Modal" docs="drawer-non-modal">
+      <UDrawer
+        v-model:open="open.nonModal"
+        direction="right"
+        :modal="false"
+        :overlay="false"
+        :handle="false"
+        title="Non Modal Drawer"
+      >
+        <UButton color="neutral" variant="outline" label="Non Modal" />
+        <template #body><div class="size-full rounded-2xl bg-muted" /></template>
+        <template #footer><UButton label="Close" @click="open.nonModal = false" /></template>
+      </UDrawer>
+    </Example>
+    <Example name="Snap Points" docs="drawer-snap-points">
+      <UDrawer
+        v-model:open="open.snapPoints"
+        :snap-points="['496px', 1]"
+        title="Snap points"
+        description="Drag the drawer to snap between a compact peek and a near full-height view."
+      >
+        <UButton color="neutral" variant="outline" label="Open Snap Drawer" />
+        <template #body><div class="h-80 w-full rounded-2xl bg-muted" /></template>
+        <template #footer><UButton label="Close" @click="open.snapPoints = false" /></template>
+      </UDrawer>
+    </Example>
+    <Example name="Responsive" docs="drawer-dialog">
+      <ResponsiveDrawer />
+    </Example>
     <Example name="Top">
       <UDrawer
         v-model:open="open.top"
@@ -61,8 +92,9 @@ const open = reactive({
         <template #footer
           ><UButton label="Save" />
           <UButton color="neutral" variant="outline" label="Close" @click="open.top = false"
-        /></template> </UDrawer
-    ></Example>
+        /></template>
+      </UDrawer>
+    </Example>
     <Example name="Left">
       <UDrawer
         v-model:open="open.left"
@@ -75,8 +107,9 @@ const open = reactive({
         <template #footer
           ><UButton label="Save" />
           <UButton color="neutral" variant="outline" label="Close" @click="open.left = false"
-        /></template> </UDrawer
-    ></Example>
+        /></template>
+      </UDrawer>
+    </Example>
     <Example name="Right">
       <UDrawer
         v-model:open="open.right"
@@ -89,8 +122,9 @@ const open = reactive({
         <template #footer
           ><UButton label="Save" />
           <UButton color="neutral" variant="outline" label="Close" @click="open.right = false"
-        /></template> </UDrawer
-    ></Example>
+        /></template>
+      </UDrawer>
+    </Example>
     <Example name="Scrollable Content">
       <UDrawer
         v-model:open="open.scrollable"
@@ -108,44 +142,8 @@ const open = reactive({
         <template #footer
           ><UButton label="Save" />
           <UButton color="neutral" variant="outline" label="Close" @click="open.scrollable = false"
-        /></template> </UDrawer
-    ></Example>
-    <Example name="Snap Points">
-      <UDrawer
-        v-model:open="open.snapPoints"
-        :snap-points="['496px', 1]"
-        title="Move Goal"
-        description="Drag the drawer to snap between a compact peek and a near full-height view."
-      >
-        <UButton color="neutral" variant="outline" label="Open Drawer" />
-        <template #body><div class="h-80 rounded-2xl bg-muted" /></template>
-        <template #footer
-          ><UButton label="Save" />
-          <UButton color="neutral" variant="outline" label="Close" @click="open.snapPoints = false"
-        /></template> </UDrawer
-    ></Example>
-    <Example name="Nested">
-      <UDrawer
-        v-model:open="open.nested"
-        :handle="false"
-        title="Drawer"
-        description="Open another drawer from the same direction."
-      >
-        <UButton color="neutral" variant="outline" label="Open Drawer" />
-        <template #body><div class="h-80 rounded-2xl bg-muted" /></template>
-        <template #footer
-          ><UDrawer
-            v-model:open="open.nestedChild"
-            nested
-            :handle="false"
-            title="Nested Drawer"
-            description="The parent drawer stays mounted behind this one."
-            ><UButton color="neutral" variant="outline" label="Open Nested Drawer" /><template
-              #footer
-              ><UButton label="Close" @click="open.nestedChild = false" /></template
-          ></UDrawer>
-          <UButton color="neutral" variant="outline" label="Close" @click="open.nested = false"
-        /></template> </UDrawer
-    ></Example>
+        /></template>
+      </UDrawer>
+    </Example>
   </ComponentPage>
 </template>

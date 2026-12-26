@@ -2,23 +2,26 @@
   "slug": "drawer",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
+      "Position",
       "Swipe Handle",
+      "Nested",
+      "Non Modal",
+      "Snap Points",
+      "Responsive",
       "Top",
       "Left",
       "Right",
-      "Scrollable Content",
-      "Snap Points",
-      "Nested"
+      "Scrollable Content"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 56,
+      "states": 72,
       "matchingStates": 0,
-      "checks": 13260,
-      "matchingChecks": 7683,
+      "checks": 23064,
+      "matchingChecks": 13854,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -28,6 +31,7 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
         "count",
         "fontFamily",
         "fontSize",
@@ -37,6 +41,7 @@
         "opacity",
         "outline",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -52,10 +57,10 @@
       ]
     },
     "config": {
-      "states": 56,
+      "states": 72,
       "matchingStates": 0,
-      "checks": 13296,
-      "matchingChecks": 11159,
+      "checks": 23136,
+      "matchingChecks": 19373,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -68,6 +73,7 @@
         "height",
         "opacity",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -83,11 +89,19 @@
       ]
     },
     "skin": {
-      "states": 56,
-      "matchingStates": 36,
-      "checks": 13296,
-      "matchingChecks": 13006,
-      "examplesAtParity": [],
+      "states": 72,
+      "matchingStates": 60,
+      "checks": 23136,
+      "matchingChecks": 22490,
+      "examplesAtParity": [
+        "Position",
+        "Non Modal",
+        "Responsive",
+        "Top",
+        "Left",
+        "Right",
+        "Scrollable Content"
+      ],
       "differingProperties": [
         "border-bottom",
         "border-left",
@@ -117,14 +131,8 @@
       "part": "trigger",
       "property": "shadow",
       "examples": [
-        "Default",
         "Swipe Handle",
-        "Right",
-        "Nested",
-        "Left",
-        "Scrollable Content",
-        "Top",
-        "Snap Points"
+        "Demo"
       ],
       "states": [
         "light open by keyboard",
@@ -140,21 +148,15 @@
       "part": "trigger",
       "property": "border-top",
       "examples": [
-        "Default",
         "Swipe Handle",
-        "Right",
-        "Nested",
-        "Left",
-        "Scrollable Content",
-        "Top",
-        "Snap Points"
+        "Demo"
       ],
       "states": [
         "light open by keyboard",
         "dark open by keyboard"
       ],
       "sample": {
-        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "reference": "none",
         "skinned": "1px solid [161 161 161 / 161 161 161]"
       },
       "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
@@ -163,21 +165,15 @@
       "part": "trigger",
       "property": "border-right",
       "examples": [
-        "Default",
         "Swipe Handle",
-        "Right",
-        "Nested",
-        "Left",
-        "Scrollable Content",
-        "Top",
-        "Snap Points"
+        "Demo"
       ],
       "states": [
         "light open by keyboard",
         "dark open by keyboard"
       ],
       "sample": {
-        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "reference": "none",
         "skinned": "1px solid [161 161 161 / 161 161 161]"
       },
       "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
@@ -186,21 +182,15 @@
       "part": "trigger",
       "property": "border-bottom",
       "examples": [
-        "Default",
         "Swipe Handle",
-        "Right",
-        "Nested",
-        "Left",
-        "Scrollable Content",
-        "Top",
-        "Snap Points"
+        "Demo"
       ],
       "states": [
         "light open by keyboard",
         "dark open by keyboard"
       ],
       "sample": {
-        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "reference": "none",
         "skinned": "1px solid [161 161 161 / 161 161 161]"
       },
       "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
@@ -209,1049 +199,28 @@
       "part": "trigger",
       "property": "border-left",
       "examples": [
-        "Default",
         "Swipe Handle",
-        "Right",
-        "Nested",
-        "Left",
-        "Scrollable Content",
-        "Top",
-        "Snap Points"
+        "Demo"
       ],
       "states": [
         "light open by keyboard",
         "dark open by keyboard"
       ],
       "sample": {
-        "reference": "1px solid [229 229 229 / 229 229 229]",
+        "reference": "none",
         "skinned": "1px solid [161 161 161 / 161 161 161]"
       },
       "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
     },
     {
       "part": "content",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 33.2,
-        "skinned": 15.88
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 628,
-        "skinned": 240.22
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 957.6,
-        "skinned": 992.25
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 110.2,
-        "skinned": 500.06
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 366.69,
-        "skinned": 361.44
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 646.05,
-        "skinned": 258.92
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 290.61,
-        "skinned": 301.13
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "content",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 440.8,
-        "skinned": 456.75
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 34.15,
-        "skinned": 16.86
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 628.95,
-        "skinned": 241.2
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 955.7,
-        "skinned": 990.28
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 62.7,
-        "skinned": 64.97
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 366.69,
-        "skinned": 361.44
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 646.05,
-        "skinned": 258.92
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 290.61,
-        "skinned": 301.13
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "header",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 43.7,
-        "skinned": 45.28
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 49.35,
-        "skinned": 32.61
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 644.15,
-        "skinned": 256.95
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 925.3,
-        "skinned": 958.78
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 22.8,
-        "skinned": 23.63
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 485.71,
-        "skinned": 484.76
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 646.05,
-        "skinned": 258.92
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 52.58,
-        "skinned": 54.48
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "title",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 19,
-        "skinned": 19.69
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 49.35,
-        "skinned": 32.61
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 672.65,
-        "skinned": 286.48
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 925.3,
-        "skinned": 958.78
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 19,
-        "skinned": 19.69
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 366.69,
-        "skinned": 361.44
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 673.6,
-        "skinned": 287.47
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 290.61,
-        "skinned": 301.13
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "description",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 16.15,
-        "skinned": 16.73
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "body",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 34.15,
-        "skinned": 16.86
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "body",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 691.65,
-        "skinned": 306.17
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "body",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 955.7,
-        "skinned": 990.28
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "body",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 334.4,
-        "skinned": 346.5
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "body",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 34.15,
-        "skinned": 16.86
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 1026.05,
-        "skinned": 652.67
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 955.7,
-        "skinned": 990.28
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 83.6,
-        "skinned": 86.63
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 445.6,
-        "skinned": 443.2
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 1032.7,
-        "skinned": 659.56
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 132.78,
-        "skinned": 137.58
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footer",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 54.15,
-        "skinned": 56.11
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "x",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 49.35,
-        "skinned": 32.61
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "y",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 1026.05,
-        "skinned": 652.67
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "width",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 925.3,
-        "skinned": 958.78
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "height",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 30.4,
-        "skinned": 31.5
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "opacity",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "radius-top-left",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 15.2,
-        "skinned": 15.75
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "radius-top-right",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 15.2,
-        "skinned": 15.75
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "radius-bottom-right",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 15.2,
-        "skinned": 15.75
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "radius-bottom-left",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 15.2,
-        "skinned": 15.75
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "textX",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 445.6,
-        "skinned": 443.2
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 1032.7,
-        "skinned": 659.56
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "textWidth",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 132.78,
-        "skinned": 137.58
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "footerButton",
-      "property": "textHeight",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light nested open",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 16.15,
-        "skinned": 16.73
-      },
-      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Nested",
-        "Snap Points"
-      ],
-      "states": [
-        "light nested open",
-        "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard",
-        "dark nested open"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 407147
-      },
-      "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "content",
       "property": "y",
       "examples": [
         "Snap Points"
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 264,
@@ -1267,9 +236,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 295,
@@ -1285,9 +252,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 277,
@@ -1303,9 +268,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 295,
@@ -1321,9 +284,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 293,
@@ -1339,9 +300,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 295,
@@ -1357,9 +316,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 323,
@@ -1375,9 +332,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 324,
@@ -1393,9 +348,7 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
         "reference": 343,
@@ -1411,13 +364,11 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
-        "reference": 847,
-        "skinned": 943
+        "reference": 887,
+        "skinned": 983
       },
       "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
     },
@@ -1429,13 +380,11 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
-        "reference": 854,
-        "skinned": 950
+        "reference": 894,
+        "skinned": 990
       },
       "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
     },
@@ -1447,13 +396,11 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
-        "reference": 847,
-        "skinned": 943
+        "reference": 887,
+        "skinned": 983
       },
       "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
     },
@@ -1465,15 +412,1166 @@
       ],
       "states": [
         "light open",
-        "light open by keyboard",
-        "dark open",
-        "dark open by keyboard"
+        "dark open"
       ],
       "sample": {
-        "reference": 854,
-        "skinned": 950
+        "reference": 894,
+        "skinned": 990
       },
       "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Snap Points",
+        "Nested"
+      ],
+      "states": [
+        "light open",
+        "light nested open",
+        "light nested open three deep",
+        "dark open",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 274812
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "content",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 616,
+        "skinned": 635
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 26.8,
+        "skinned": -1.87
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 364.8,
+        "skinned": 378
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 714.4,
+        "skinned": 740.25
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 44.85,
+        "skinned": 16.83
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 290.61,
+        "skinned": 301.13
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "content",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 672.6,
+        "skinned": 696.94
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 616.95,
+        "skinned": 635.98
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 27.75,
+        "skinned": -0.89
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 362.9,
+        "skinned": 376.03
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 62.7,
+        "skinned": 64.97
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 44.85,
+        "skinned": 16.83
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 290.61,
+        "skinned": 301.13
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "header",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 43.7,
+        "skinned": 45.28
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 42.95,
+        "skinned": 14.86
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 332.5,
+        "skinned": 344.53
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 22.8,
+        "skinned": 23.63
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 44.85,
+        "skinned": 16.83
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 52.58,
+        "skinned": 54.48
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "title",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 19,
+        "skinned": 19.69
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 71.45,
+        "skinned": 44.39
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 332.5,
+        "skinned": 344.53
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 19,
+        "skinned": 19.69
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 72.4,
+        "skinned": 45.38
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 290.61,
+        "skinned": 301.13
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "description",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 16.15,
+        "skinned": 16.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "body",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 616.95,
+        "skinned": 635.98
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "body",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 90.45,
+        "skinned": 64.08
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "body",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 362.9,
+        "skinned": 376.03
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "body",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 566.2,
+        "skinned": 586.69
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "body",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 616.95,
+        "skinned": 635.98
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 656.65,
+        "skinned": 650.77
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 362.9,
+        "skinned": 376.03
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 83.6,
+        "skinned": 86.63
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 732,
+        "skinned": 755.2
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 663.3,
+        "skinned": 657.66
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 132.78,
+        "skinned": 137.58
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footer",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 54.15,
+        "skinned": 56.11
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 632.15,
+        "skinned": 651.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 656.65,
+        "skinned": 650.77
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "width",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 332.5,
+        "skinned": 344.53
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "height",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 30.4,
+        "skinned": 31.5
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "opacity",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "radius-top-left",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 15.2,
+        "skinned": 15.75
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "radius-top-right",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 15.2,
+        "skinned": 15.75
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "radius-bottom-right",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 15.2,
+        "skinned": 15.75
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "radius-bottom-left",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 15.2,
+        "skinned": 15.75
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 732,
+        "skinned": 755.2
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 663.3,
+        "skinned": 657.66
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "textWidth",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 132.78,
+        "skinned": 137.58
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "footerButton",
+      "property": "textHeight",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 16.15,
+        "skinned": 16.73
+      },
+      "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light delivery time confirmed",
+        "dark delivery time confirmed"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 9880
+      },
+      "gap": "The docs confirm with Sonner, a toast library of its own look. The skin gives Nuxt UI's toast the look of shadcn/ui's Toast component."
     }
   ]
 }
