@@ -111,14 +111,15 @@ async function captureExample(
     });
   };
 
-  const example = await open();
+  await open();
   const brokenClass = page.locator('[class*="[object Object]"]');
   if ((await brokenClass.count()) > 0) {
     throw new Error(`${app}: "${name}" has a skin class of the wrong shape for its slot`);
   }
   await capture("rest");
   for (const part of spec.interactive ?? []) {
-    await sweepPart(page, example.locator(spec.parts[part]![app]), part, capture);
+    // From the page, like the snapshots: inside the example, a selector that names it finds nothing.
+    await sweepPart(page, page.locator(spec.parts[part]![app]), part, capture);
   }
   for (const state of spec.states ?? []) {
     if (!state.examples.includes(name)) continue;
@@ -278,6 +279,20 @@ export async function compareCaptures(
     }),
   );
   return { checks, differences: [...missingInReference, ...compared.flat()] };
+}
+
+/** A selector that finds nothing compares nothing, and would pass as a match. */
+export function findIdleParts(spec: ParitySpec, app: AppName, captures: readonly Capture[]) {
+  const neverFound = Object.keys(spec.parts).filter((part) =>
+    captures.every(({ snapshot }) => snapshot[part]?.length === 0),
+  );
+  const neverSwept = (spec.interactive ?? []).filter((part) =>
+    captures.every(({ state }) => !state.includes(` hover ${part} `)),
+  );
+  return [
+    ...neverFound.map((part) => `${app}: "${part}" matches no element`),
+    ...neverSwept.map((part) => `${app}: "${part}" is interactive, but no example holds one`),
+  ];
 }
 
 function missingState({ example, state }: Capture, reference: string, skinned: string) {
