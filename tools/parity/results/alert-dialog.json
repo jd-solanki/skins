@@ -1,0 +1,90 @@
+{
+  "slug": "alert-dialog",
+  "examples": {
+    "compared": [
+      "Default",
+      "Small",
+      "Media",
+      "Small With Media",
+      "Destructive"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 46,
+      "matchingStates": 0,
+      "checks": 10730,
+      "matchingChecks": 6566,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 46,
+      "matchingStates": 0,
+      "checks": 10730,
+      "matchingChecks": 9292,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 46,
+      "matchingStates": 46,
+      "checks": 10730,
+      "matchingChecks": 10730,
+      "examplesAtParity": [
+        "Default",
+        "Small",
+        "Media",
+        "Small With Media",
+        "Destructive"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
