@@ -1,0 +1,207 @@
+{
+  "slug": "calendar",
+  "examples": {
+    "compared": [
+      "Default",
+      "Multiple",
+      "Range",
+      "Two Months",
+      "Disabled Dates",
+      "Booked Dates",
+      "Week Numbers",
+      "Large Cells"
+    ],
+    "noCounterpart": {
+      "Month and Year Dropdowns": "Nuxt UI's Calendar has no dropdowns. Its heading is a button that switches to a grid of months, then of years."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 174,
+      "matchingStates": 0,
+      "checks": 57942,
+      "matchingChecks": 28556,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 174,
+      "matchingStates": 0,
+      "checks": 446484,
+      "matchingChecks": 408660,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 174,
+      "matchingStates": 152,
+      "checks": 446484,
+      "matchingChecks": 446462,
+      "examplesAtParity": [
+        "Multiple",
+        "Range",
+        "Disabled Dates",
+        "Week Numbers",
+        "Large Cells"
+      ],
+      "differingProperties": [
+        "count",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "The two-letter names of the weekdays, which the examples write in the `week-day` slot. Nuxt UI's `weekdayFormat` offers one letter, three letters or the whole name."
+  ],
+  "remaining": [
+    {
+      "part": "caption",
+      "property": "count",
+      "examples": [
+        "Two Months"
+      ],
+      "states": [
+        "light rest",
+        "light hover navButton 0",
+        "light press navButton 0",
+        "light focus navButton 0",
+        "light hover navButton 1",
+        "light press navButton 1",
+        "light focus navButton 1",
+        "light next month",
+        "dark rest",
+        "dark hover navButton 0",
+        "dark press navButton 0",
+        "dark focus navButton 0",
+        "dark hover navButton 1",
+        "dark press navButton 1",
+        "dark focus navButton 1",
+        "dark next month"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"June - July 2025\", and a skin cannot split it."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Two Months",
+        "Booked Dates",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "light hover navButton 0",
+        "light press navButton 0",
+        "light focus navButton 0",
+        "light hover navButton 1",
+        "light press navButton 1",
+        "light focus navButton 1",
+        "light next month",
+        "light focus booked day",
+        "light press outside day",
+        "light focus outside day",
+        "dark press outside day",
+        "dark focus outside day",
+        "dark rest",
+        "dark hover navButton 0",
+        "dark press navButton 0",
+        "dark focus navButton 0",
+        "dark hover navButton 1",
+        "dark press navButton 1",
+        "dark focus navButton 1",
+        "dark next month",
+        "dark focus booked day"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1434
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "day",
+      "property": "shadow",
+      "examples": [
+        "Booked Dates"
+      ],
+      "states": [
+        "light focus booked day",
+        "dark focus booked day"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is."
+    },
+    {
+      "part": "day",
+      "property": "shadow",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light press outside day",
+        "light focus outside day",
+        "dark press outside day",
+        "dark focus outside day"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [208 208 208 / 81 81 81]",
+        "skinned": "none"
+      },
+      "gap": "A day of the next or previous month takes focus in shadcn/ui when it is clicked, and shows the ring. Reka UI gives such a day no tab index, so it can be clicked but not focused."
+    }
+  ]
+}
