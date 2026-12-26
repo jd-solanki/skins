@@ -1,0 +1,136 @@
+{
+  "slug": "message",
+  "examples": {
+    "compared": [
+      "Avatar",
+      "Group",
+      "Header and Footer",
+      "Header and Footer with Avatar",
+      "Actions",
+      "Unframed"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 42,
+      "matchingStates": 0,
+      "checks": 7426,
+      "matchingChecks": 4204,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 42,
+      "matchingStates": 0,
+      "checks": 7426,
+      "matchingChecks": 6785,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 42,
+      "matchingStates": 6,
+      "checks": 7426,
+      "matchingChecks": 7390,
+      "examplesAtParity": [
+        "Avatar",
+        "Header and Footer",
+        "Header and Footer with Avatar"
+      ],
+      "differingProperties": [
+        "textWidth"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "bubble",
+      "property": "textWidth",
+      "examples": [
+        "Actions",
+        "Group",
+        "Unframed"
+      ],
+      "states": [
+        "light rest",
+        "light hover action 0",
+        "light press action 0",
+        "light focus action 0",
+        "light hover action 1",
+        "light press action 1",
+        "light focus action 1",
+        "light hover action 2",
+        "light press action 2",
+        "light focus action 2",
+        "light hover action 3",
+        "light press action 3",
+        "light focus action 3",
+        "dark rest",
+        "dark hover action 0",
+        "dark press action 0",
+        "dark focus action 0",
+        "dark hover action 1",
+        "dark press action 1",
+        "dark focus action 1",
+        "dark hover action 2",
+        "dark press action 2",
+        "dark focus action 2",
+        "dark hover action 3",
+        "dark press action 3",
+        "dark focus action 3"
+      ],
+      "sample": {
+        "reference": 240.13,
+        "skinned": 244.06
+      },
+      "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
+    }
+  ]
+}
