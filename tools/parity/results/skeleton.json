@@ -2,35 +2,40 @@
   "slug": "skeleton",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
       "Avatar",
+      "Card",
       "Text",
-      "Image",
-      "Form"
+      "Form",
+      "Table"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 10,
+      "states": 12,
       "matchingStates": 0,
-      "checks": 550,
-      "matchingChecks": 416,
+      "checks": 1164,
+      "matchingChecks": 840,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
+        "height",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
-        "radius-top-right"
+        "radius-top-right",
+        "width",
+        "x",
+        "y"
       ]
     },
     "config": {
-      "states": 10,
+      "states": 12,
       "matchingStates": 0,
-      "checks": 550,
-      "matchingChecks": 527,
+      "checks": 1164,
+      "matchingChecks": 1124,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -42,16 +47,17 @@
       ]
     },
     "skin": {
-      "states": 10,
-      "matchingStates": 10,
-      "checks": 550,
-      "matchingChecks": 550,
+      "states": 12,
+      "matchingStates": 12,
+      "checks": 1164,
+      "matchingChecks": 1164,
       "examplesAtParity": [
-        "Default",
+        "Demo",
         "Avatar",
+        "Card",
         "Text",
-        "Image",
-        "Form"
+        "Form",
+        "Table"
       ],
       "differingProperties": []
     }
