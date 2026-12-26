@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
-import { catalog, docsExamples } from "@skins/catalog";
+import { blocks, catalog, docsExamples } from "@skins/catalog";
 import { describe, expect, test } from "vite-plus/test";
 
 import { renderReport } from "../src/report.ts";
@@ -47,15 +47,29 @@ describe.each(catalog.map(({ slug }) => slug))("%s", (slug) => {
   });
 });
 
+test.each(blocks.map(({ slug }) => slug))(
+  "%s is in both apps, with a parity spec and a result",
+  (slug) => {
+    const files = [
+      `apps/shadcn/src/blocks/${slug}/page.tsx`,
+      `apps/nuxt-ui/app/pages/blocks/${slug}.vue`,
+      `tools/parity/specs/${slug}.ts`,
+      `tools/parity/results/${slug}.json`,
+    ];
+    expect(files.filter((file) => !existsSync(new URL(file, workspace)))).toEqual([]);
+  },
+);
+
 test("every component page is in the catalog", () => {
   const slugs = catalog.map(({ slug }) => slug).sort();
   const pages = (folder: string) =>
     readdirSync(new URL(folder, workspace)).map((file) => file.replace(/\.\w+$/, ""));
   for (const folder of ["apps/shadcn/src/pages/components/", "apps/nuxt-ui/app/pages/components/"])
-    expect(slugs).toEqual(expect.arrayContaining(pages(folder)));
+    expect(slugs).toEqual(expect.arrayContaining(pages(folder).filter((page) => page !== "index")));
 });
 
 test("the written report shows the latest results", async () => {
-  const results = await Promise.all(catalog.map(({ slug }) => readResult(slug)));
+  const slugs = [...catalog, ...blocks].map(({ slug }) => slug);
+  const results = await Promise.all(slugs.map((slug) => readResult(slug)));
   expect(read("docs/parity-results.md")).toBe(renderReport(results));
 });
