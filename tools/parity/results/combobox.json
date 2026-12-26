@@ -2,23 +2,27 @@
   "slug": "combobox",
   "examples": {
     "compared": [
-      "Default",
-      "Clear",
-      "Groups",
-      "With Icon",
+      "Demo",
+      "Basic",
       "Multiple",
-      "Popup",
+      "Clear Button",
+      "Groups",
+      "Custom Items",
+      "Invalid",
       "Disabled",
-      "Invalid"
+      "Auto Highlight",
+      "Popup",
+      "Input Group",
+      "Popup With Placeholder"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 154,
+      "states": 174,
       "matchingStates": 0,
-      "checks": 27660,
-      "matchingChecks": 16428,
+      "checks": 51360,
+      "matchingChecks": 31126,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -32,6 +36,7 @@
         "fontFamily",
         "fontWeight",
         "height",
+        "lineHeight",
         "opacity",
         "outline",
         "pixels",
@@ -41,6 +46,7 @@
         "radius-top-left",
         "radius-top-right",
         "shadow",
+        "textHeight",
         "textWidth",
         "textX",
         "textY",
@@ -50,10 +56,10 @@
       ]
     },
     "config": {
-      "states": 154,
+      "states": 174,
       "matchingStates": 0,
-      "checks": 27660,
-      "matchingChecks": 23557,
+      "checks": 51360,
+      "matchingChecks": 43038,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -72,16 +78,19 @@
         "radius-top-right",
         "shadow",
         "textWidth",
-        "textX"
+        "textX",
+        "width"
       ]
     },
     "skin": {
-      "states": 154,
-      "matchingStates": 110,
-      "checks": 27660,
-      "matchingChecks": 27547,
+      "states": 174,
+      "matchingStates": 126,
+      "checks": 51360,
+      "matchingChecks": 51235,
       "examplesAtParity": [
-        "Disabled"
+        "Basic",
+        "Disabled",
+        "Popup With Placeholder"
       ],
       "differingProperties": [
         "background",
@@ -99,102 +108,229 @@
   "beyondAppConfig": [],
   "remaining": [
     {
-      "part": "content",
-      "property": "count",
+      "part": "item",
+      "property": "background",
       "examples": [
-        "Clear",
-        "Popup",
-        "With Icon",
+        "Groups",
+        "Custom Items",
+        "Auto Highlight",
         "Invalid",
-        "Multiple",
-        "Default"
+        "Demo",
+        "Input Group"
       ],
       "states": [
-        "light press input",
-        "light press trigger",
-        "light press fieldButton",
-        "light press chipsInput",
-        "dark press input",
-        "dark press fieldButton",
-        "dark press chipsInput",
-        "dark press trigger"
+        "light open by pointer",
+        "light open by its button",
+        "dark open by pointer",
+        "dark open by its button"
       ],
       "sample": {
-        "reference": 1,
-        "skinned": 0
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
       },
-      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+      "gap": "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
     },
     {
       "part": "item",
-      "property": "count",
+      "property": "color",
       "examples": [
-        "Clear",
-        "Popup",
-        "With Icon",
+        "Groups",
+        "Custom Items",
+        "Auto Highlight",
         "Invalid",
-        "Multiple",
-        "Default"
+        "Demo",
+        "Input Group"
       ],
       "states": [
-        "light press input",
-        "light press trigger",
-        "light press fieldButton",
-        "light press chipsInput",
-        "dark press input",
-        "dark press fieldButton",
-        "dark press chipsInput",
-        "dark press trigger"
+        "light open by pointer",
+        "light open by its button"
       ],
       "sample": {
-        "reference": 5,
-        "skinned": 0
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
       },
-      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
-    },
-    {
-      "part": "check",
-      "property": "count",
-      "examples": [
-        "Clear",
-        "Multiple"
-      ],
-      "states": [
-        "light press input",
-        "light press chipsInput",
-        "dark press chipsInput",
-        "dark press input"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
+      "gap": "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
     },
     {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Clear",
-        "Popup",
-        "With Icon",
+        "Groups",
+        "Custom Items",
+        "Auto Highlight",
         "Invalid",
-        "Multiple",
-        "Default"
+        "Demo",
+        "Input Group"
       ],
       "states": [
-        "light press input",
+        "light open by pointer",
+        "light open by keyboard",
+        "light open by its button",
+        "dark open by pointer",
+        "dark open by its button",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 29196
+      },
+      "gap": "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "title",
+      "property": "color",
+      "examples": [
+        "Custom Items"
+      ],
+      "states": [
+        "light open by pointer"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "description",
+      "property": "color",
+      "examples": [
+        "Custom Items"
+      ],
+      "states": [
+        "light open by pointer",
+        "dark open by pointer"
+      ],
+      "sample": {
+        "reference": "[115 115 115 / 115 115 115]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Custom Items"
+      ],
+      "states": [
+        "light open, second item hovered",
+        "dark open, second item hovered"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2
+      },
+      "gap": "Two pixels in the \"(br)\" of a description. React writes it as four pieces of text and Nuxt UI as one, and the browser rounds where each piece starts."
+    },
+    {
+      "part": "item",
+      "property": "background",
+      "examples": [
+        "Custom Items",
+        "Popup",
+        "Demo"
+      ],
+      "states": [
+        "light filtered",
+        "dark filtered"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off."
+    },
+    {
+      "part": "item",
+      "property": "color",
+      "examples": [
+        "Custom Items",
+        "Popup",
+        "Demo"
+      ],
+      "states": [
+        "light filtered"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off."
+    },
+    {
+      "part": "title",
+      "property": "color",
+      "examples": [
+        "Custom Items"
+      ],
+      "states": [
+        "light filtered"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off."
+    },
+    {
+      "part": "description",
+      "property": "color",
+      "examples": [
+        "Custom Items"
+      ],
+      "states": [
+        "light filtered",
+        "dark filtered"
+      ],
+      "sample": {
+        "reference": "[115 115 115 / 115 115 115]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Custom Items",
+        "Popup",
+        "Demo"
+      ],
+      "states": [
+        "light filtered",
+        "dark filtered"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 50512
+      },
+      "gap": "Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off."
+    },
+    {
+      "part": "content",
+      "property": "count",
+      "examples": [
+        "Popup",
+        "Clear Button",
+        "Multiple",
+        "Invalid",
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
         "light press trigger",
-        "light press fieldButton",
+        "light press input",
         "light press chipsInput",
+        "light press fieldButton",
         "dark press input",
         "dark press fieldButton",
         "dark press chipsInput",
         "dark press trigger"
       ],
       "sample": {
-        "reference": 0,
-        "skinned": 11817
+        "reference": 1,
+        "skinned": 0
       },
       "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
     },
@@ -232,173 +368,87 @@
     },
     {
       "part": "item",
-      "property": "background",
+      "property": "count",
       "examples": [
         "Popup",
-        "With Icon",
-        "Invalid",
-        "Groups",
+        "Clear Button",
         "Multiple",
-        "Default"
+        "Invalid",
+        "Demo",
+        "Input Group"
       ],
       "states": [
-        "light open by keyboard",
-        "light open by pointer",
-        "light filtered",
-        "light open by its button",
-        "dark open by pointer",
-        "dark open by its button",
-        "dark filtered",
-        "dark open by keyboard"
+        "light press trigger",
+        "light press input",
+        "light press chipsInput",
+        "light press fieldButton",
+        "dark press input",
+        "dark press fieldButton",
+        "dark press chipsInput",
+        "dark press trigger"
       ],
       "sample": {
-        "reference": "[255 255 255 / 0 0 0]",
-        "skinned": "[245 245 245 / 245 245 245]"
+        "reference": 20,
+        "skinned": 0
       },
-      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
     },
     {
-      "part": "item",
-      "property": "color",
+      "part": "check",
+      "property": "count",
       "examples": [
         "Popup",
-        "With Icon",
-        "Invalid",
-        "Groups",
-        "Multiple",
-        "Default"
+        "Clear Button",
+        "Multiple"
       ],
       "states": [
-        "light open by keyboard",
-        "light open by pointer",
-        "light filtered",
-        "light open by its button"
+        "light press trigger",
+        "light press input",
+        "light press chipsInput",
+        "dark press chipsInput",
+        "dark press trigger",
+        "dark press input"
       ],
       "sample": {
-        "reference": "[10 10 10 / 10 10 10]",
-        "skinned": "[23 23 23 / 23 23 23]"
+        "reference": 1,
+        "skinned": 0
       },
-      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
     },
     {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
         "Popup",
-        "With Icon",
-        "Invalid",
-        "Groups",
+        "Clear Button",
         "Multiple",
-        "Default"
+        "Invalid",
+        "Demo",
+        "Input Group"
       ],
       "states": [
-        "light open by keyboard",
-        "light open by pointer",
-        "light filtered",
-        "light open by its button",
-        "dark open by pointer",
-        "dark open by its button",
-        "dark filtered",
-        "dark open by keyboard"
+        "light press trigger",
+        "light press input",
+        "light press chipsInput",
+        "light press fieldButton",
+        "dark press input",
+        "dark press fieldButton",
+        "dark press chipsInput",
+        "dark press trigger"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 8410
+        "skinned": 24738
       },
-      "gap": "Reka UI highlights the first item when the popup opens and after every typed letter, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks."
-    },
-    {
-      "part": "field",
-      "property": "shadow",
-      "examples": [
-        "With Icon",
-        "Default"
-      ],
-      "states": [
-        "light press fieldButton",
-        "dark press fieldButton"
-      ],
-      "sample": {
-        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
-        "skinned": "none"
-      },
-      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
-    },
-    {
-      "part": "field",
-      "property": "border-top",
-      "examples": [
-        "With Icon",
-        "Default"
-      ],
-      "states": [
-        "light press fieldButton",
-        "dark press fieldButton"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
-    },
-    {
-      "part": "field",
-      "property": "border-right",
-      "examples": [
-        "With Icon",
-        "Default"
-      ],
-      "states": [
-        "light press fieldButton",
-        "dark press fieldButton"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
-    },
-    {
-      "part": "field",
-      "property": "border-bottom",
-      "examples": [
-        "With Icon",
-        "Default"
-      ],
-      "states": [
-        "light press fieldButton",
-        "dark press fieldButton"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
-    },
-    {
-      "part": "field",
-      "property": "border-left",
-      "examples": [
-        "With Icon",
-        "Default"
-      ],
-      "states": [
-        "light press fieldButton",
-        "dark press fieldButton"
-      ],
-      "sample": {
-        "reference": "1px solid [161 161 161 / 161 161 161]",
-        "skinned": "none"
-      },
-      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
     },
     {
       "part": "fieldButton",
       "property": "background",
       "examples": [
-        "With Icon",
         "Invalid",
-        "Default"
+        "Demo",
+        "Input Group"
       ],
       "states": [
         "light press fieldButton"
@@ -413,7 +463,92 @@
       "part": "field",
       "property": "shadow",
       "examples": [
-        "Default"
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-top",
+      "examples": [
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-right",
+      "examples": [
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-bottom",
+      "examples": [
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "border-left",
+      "examples": [
+        "Demo",
+        "Input Group"
+      ],
+      "states": [
+        "light press fieldButton",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup."
+    },
+    {
+      "part": "field",
+      "property": "shadow",
+      "examples": [
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -429,7 +564,7 @@
       "part": "field",
       "property": "border-top",
       "examples": [
-        "Default"
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -445,7 +580,7 @@
       "part": "field",
       "property": "border-right",
       "examples": [
-        "Default"
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -461,7 +596,7 @@
       "part": "field",
       "property": "border-bottom",
       "examples": [
-        "Default"
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -477,7 +612,7 @@
       "part": "field",
       "property": "border-left",
       "examples": [
-        "Default"
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -493,7 +628,7 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Default"
+        "Demo"
       ],
       "states": [
         "light chosen",
@@ -501,9 +636,27 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 2276
+        "skinned": 7780
       },
       "gap": "Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes."
+    },
+    {
+      "part": "label",
+      "property": "count",
+      "examples": [
+        "Input Group"
+      ],
+      "states": [
+        "light press input",
+        "light press fieldButton",
+        "dark press input",
+        "dark press fieldButton"
+      ],
+      "sample": {
+        "reference": 3,
+        "skinned": 0
+      },
+      "gap": "Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach."
     }
   ]
 }
