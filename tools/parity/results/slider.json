@@ -1,0 +1,67 @@
+{
+  "slug": "slider",
+  "examples": {
+    "compared": [
+      "Default",
+      "Range",
+      "Multiple",
+      "Minimum and Maximum",
+      "Vertical",
+      "Disabled"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 82,
+      "matchingStates": 0,
+      "checks": 7338,
+      "matchingChecks": 5411,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "count",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 82,
+      "matchingStates": 0,
+      "checks": 7842,
+      "matchingChecks": 7562,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "pixels",
+        "shadow"
+      ]
+    },
+    "skin": {
+      "states": 82,
+      "matchingStates": 82,
+      "checks": 7842,
+      "matchingChecks": 7842,
+      "examplesAtParity": [
+        "Default",
+        "Range",
+        "Multiple",
+        "Minimum and Maximum",
+        "Vertical",
+        "Disabled"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
