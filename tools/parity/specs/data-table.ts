@@ -73,6 +73,14 @@ export default defineParity({
   gaps: [
     {
       examples: ["Demo"],
+      states: ["nothing"],
+      parts: ["screenshot"],
+      properties: ["pixels"],
+      reason:
+        "Two pixels of one letter in the row count. React writes the sentence as several texts and Vue as one, and the browser shades the letters of each text by itself. Split the same way, the letter changes in Nuxt UI too.",
+    },
+    {
+      examples: ["Demo"],
       states: ["press"],
       parts: ["menu", "menuItem", "screenshot"],
       properties: ["count", "pixels"],

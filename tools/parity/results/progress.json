@@ -84,8 +84,8 @@
       "examples": [
         "Demo",
         "Label",
-        "Controlled",
-        "With Value"
+        "With Value",
+        "Controlled"
       ],
       "states": [
         "light rest",
@@ -103,8 +103,8 @@
       "examples": [
         "Demo",
         "Label",
-        "Controlled",
-        "With Value"
+        "With Value",
+        "Controlled"
       ],
       "states": [
         "light rest",
@@ -165,6 +165,22 @@
       "gap": "Not visible. Nuxt UI's Progress has no label, so the example puts it in a FormField, whose label fills the row and has a tighter line height. The text is in the same place."
     },
     {
+      "part": "indicator",
+      "property": "count",
+      "examples": [
+        "Empty and Full"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 3
+      },
+      "gap": "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured."
+    },
+    {
       "part": "sliderThumb",
       "property": "count",
       "examples": [
@@ -195,22 +211,6 @@
         "skinned": 34
       },
       "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "indicator",
-      "property": "count",
-      "examples": [
-        "Empty and Full"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 2,
-        "skinned": 3
-      },
-      "gap": "No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured."
     }
   ]
 }

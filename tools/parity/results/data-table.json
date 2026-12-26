@@ -230,7 +230,8 @@
       "sample": {
         "reference": 0,
         "skinned": 2
-      }
+      },
+      "gap": "Two pixels of one letter in the row count. React writes the sentence as several texts and Vue as one, and the browser shades the letters of each text by itself. Split the same way, the letter changes in Nuxt UI too."
     },
     {
       "part": "button",
