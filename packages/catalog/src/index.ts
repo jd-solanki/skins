@@ -1,3 +1,6 @@
+export * from "./blocks.ts";
+export * from "./docs-examples.ts";
+
 export interface CatalogEntry {
   slug: string;
   /** The shadcn/ui component the page is about. */
