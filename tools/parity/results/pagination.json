@@ -1,0 +1,84 @@
+{
+  "slug": "pagination",
+  "examples": {
+    "compared": [
+      "Default",
+      "Simple",
+      "Ellipsis",
+      "Large Numbers"
+    ],
+    "noCounterpart": {
+      "Icon Controls": "shadcn/ui's previous and next links always carry a label, and it has no first or last page link."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 128,
+      "matchingStates": 0,
+      "checks": 28672,
+      "matchingChecks": 18884,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 128,
+      "matchingStates": 0,
+      "checks": 28672,
+      "matchingChecks": 25432,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 128,
+      "matchingStates": 128,
+      "checks": 28672,
+      "matchingChecks": 28672,
+      "examplesAtParity": [
+        "Default",
+        "Simple",
+        "Ellipsis",
+        "Large Numbers"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
