@@ -1,0 +1,661 @@
+{
+  "slug": "sidebar-07",
+  "examples": {
+    "compared": [
+      "sidebar-07"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 42,
+      "matchingStates": 0,
+      "checks": 44796,
+      "matchingChecks": 27994,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "letterSpacing",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 42,
+      "matchingStates": 0,
+      "checks": 44796,
+      "matchingChecks": 36885,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "letterSpacing",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 42,
+      "matchingStates": 35,
+      "checks": 44796,
+      "matchingChecks": 44554,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "letterSpacing",
+        "lineHeight",
+        "pixels",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "The block shows the first item of its breadcrumb with `md:block`, which leaves shadcn/ui's link inline and its box 17px high. Nuxt UI's link is a flex box of 20px around the same text."
+  ],
+  "remaining": [
+    {
+      "part": "menuButton",
+      "property": "background",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened team-menu with-hovered-item",
+        "dark opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "The button of the open team menu. The block highlights it with `data-open`, which Base UI never sets on the button of a menu, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The button of the open team menu. The block highlights it with `data-open`, which Base UI never sets on the button of a menu, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "chevron",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]",
+        "skinned": "[23 23 23 / 23 23 23]"
+      },
+      "gap": "The button of the open team menu. The block highlights it with `data-open`, which Base UI never sets on the button of a menu, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened team-menu with-hovered-item",
+        "dark opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 164
+      },
+      "gap": "The button of the open team menu. The block highlights it with `data-open`, which Base UI never sets on the button of a menu, so shadcn/ui's is plain. Nuxt UI's is highlighted."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened user-menu"
+      ],
+      "sample": {
+        "reference": "[23 23 23 / 23 23 23]",
+        "skinned": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "chevron",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened user-menu"
+      ],
+      "sample": {
+        "reference": "[23 23 23 / 23 23 23]",
+        "skinned": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light opened user-menu"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 170
+      },
+      "gap": "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "container",
+      "property": "textX",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 20,
+        "skinned": 48
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textX",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 20,
+        "skinned": 48
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textX",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 20
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textY",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 32
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 120.63
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textHeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 150
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontFamily",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontSize",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontWeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "lineHeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "letterSpacing",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textDecoration",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textX",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 40
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textY",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 63
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 74.73
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textHeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": 17
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontFamily",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontSize",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "14px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontWeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "lineHeight",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "20px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "letterSpacing",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textDecoration",
+      "examples": [
+        "sidebar-07"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    }
+  ]
+}
