@@ -5,29 +5,35 @@ const longMessage =
 
 <template>
   <ComponentPage slug="textarea">
-    <Example name="Default">
+    <Example name="Demo" docs="textarea-demo">
       <UTextarea placeholder="Type your message here." />
     </Example>
-    <Example name="With Value">
-      <UTextarea default-value="Thanks for the help." aria-label="Message" />
+    <Example name="Field" docs="textarea-field">
+      <UFormField label="Message" description="Enter your message below.">
+        <UTextarea placeholder="Type your message here." />
+      </UFormField>
+    </Example>
+    <Example name="Disabled" docs="textarea-disabled">
+      <UFormField label="Message">
+        <UTextarea placeholder="Type your message here." disabled />
+      </UFormField>
+    </Example>
+    <Example name="Invalid" docs="textarea-invalid">
+      <UFormField label="Message" help="Please enter a valid message." error>
+        <UTextarea placeholder="Type your message here." />
+      </UFormField>
+    </Example>
+    <Example name="Button" docs="textarea-button">
+      <div class="grid w-full gap-2">
+        <UTextarea placeholder="Type your message here." />
+        <UButton label="Send message" />
+      </div>
     </Example>
     <Example name="Long Value">
       <UTextarea :default-value="longMessage" autoresize aria-label="Message" />
     </Example>
     <Example name="Width">
       <UTextarea class="max-w-48" placeholder="Type your message here." />
-    </Example>
-    <Example name="Disabled">
-      <div class="flex flex-col gap-2">
-        <UTextarea placeholder="Type your message here." disabled />
-        <UTextarea default-value="Thanks for the help." aria-label="Message" disabled />
-      </div>
-    </Example>
-    <Example name="Invalid">
-      <div class="flex flex-col gap-2">
-        <UTextarea placeholder="Type your message here." color="error" highlight />
-        <UTextarea default-value="Too short." aria-label="Message" color="error" highlight />
-      </div>
     </Example>
   </ComponentPage>
 </template>
