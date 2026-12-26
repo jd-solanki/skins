@@ -2,23 +2,28 @@
   "slug": "button-group",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
+      "Orientation",
       "Size",
-      "Vertical",
-      "Separator",
       "Nested",
-      "With Input",
-      "With Text",
-      "With Select"
+      "Separator",
+      "Split",
+      "Input",
+      "Input Group",
+      "Dropdown Menu",
+      "Select",
+      "Popover",
+      "Vertical Separator",
+      "With Text"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 154,
+      "states": 78,
       "matchingStates": 0,
-      "checks": 16170,
-      "matchingChecks": 9647,
+      "checks": 10790,
+      "matchingChecks": 6560,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -33,6 +38,7 @@
         "fontSize",
         "height",
         "lineHeight",
+        "opacity",
         "outline",
         "pixels",
         "placeholderColor",
@@ -51,10 +57,10 @@
       ]
     },
     "config": {
-      "states": 154,
+      "states": 78,
       "matchingStates": 0,
-      "checks": 17106,
-      "matchingChecks": 14279,
+      "checks": 10862,
+      "matchingChecks": 8915,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -65,90 +71,397 @@
         "color",
         "contentX",
         "fontFamily",
+        "height",
+        "opacity",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
+        "textHeight",
         "textWidth",
         "textX",
+        "textY",
         "width",
-        "x"
+        "x",
+        "y"
       ]
     },
     "skin": {
-      "states": 154,
-      "matchingStates": 102,
-      "checks": 17106,
-      "matchingChecks": 17106,
+      "states": 78,
+      "matchingStates": 70,
+      "checks": 10862,
+      "matchingChecks": 10786,
       "examplesAtParity": [
-        "Default",
+        "Demo",
+        "Orientation",
+        "Size",
         "Separator",
-        "Nested",
-        "With Input",
-        "With Text",
-        "With Select"
+        "Split",
+        "Input",
+        "Select",
+        "Vertical Separator",
+        "With Text"
       ],
       "differingProperties": [
-        "pixels"
+        "contentX",
+        "opacity",
+        "pixels",
+        "textWidth",
+        "textX",
+        "textY",
+        "x",
+        "y"
       ]
     }
   },
   "beyondAppConfig": [],
   "remaining": [
     {
+      "part": "popup",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 229,
+        "skinned": 225
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 16
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 241,
+        "skinned": 237
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 16,
+        "skinned": 22
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Size",
-        "Vertical"
+        "Nested"
       ],
       "states": [
-        "light rest",
-        "light hover button 0",
-        "light press button 0",
-        "light focus button 0",
-        "light hover button 1",
-        "light press button 1",
-        "light focus button 1",
-        "light hover button 2",
-        "light press button 2",
-        "light focus button 2",
-        "light hover button 3",
-        "light press button 3",
-        "light focus button 3",
-        "light hover button 4",
-        "light press button 4",
-        "light focus button 4",
-        "light hover button 5",
-        "light press button 5",
-        "light focus button 5",
-        "dark rest",
-        "dark hover button 0",
-        "dark press button 0",
-        "dark focus button 0",
-        "dark hover button 1",
-        "dark press button 1",
-        "dark focus button 1",
-        "dark hover button 2",
-        "dark press button 2",
-        "dark focus button 2",
-        "dark hover button 3",
-        "dark press button 3",
-        "dark focus button 3",
-        "dark hover button 4",
-        "dark press button 4",
-        "dark focus button 4",
-        "dark hover button 5",
-        "dark press button 5",
-        "dark focus button 5"
+        "light tooltip",
+        "dark tooltip"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 4
+        "skinned": 1772
       },
-      "gap": "Two or three pixels in the middle of each plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "light open popover",
+        "dark open menu",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 109,
+        "skinned": 8
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "popup",
+      "property": "textX",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "light open popover",
+        "dark open menu",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 145,
+        "skinned": 44
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuItem",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 113,
+        "skinned": 12
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuItem",
+      "property": "textX",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 145,
+        "skinned": 44
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuIcon",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 121,
+        "skinned": 20
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "light open popover",
+        "dark open menu",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 18091
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "popup",
+      "property": "textWidth",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 226.72,
+        "skinned": 225.72
+      },
+      "gap": "shadcn/ui's hidden label sits 1px left of the visible text. The Nuxt UI example names the textarea with `aria-label`, because a FormField keeps a gap below a label nobody sees."
+    },
+    {
+      "part": "title",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "title",
+      "property": "textX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "textarea",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "textarea",
+      "property": "contentX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 163,
+        "skinned": 35
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "help",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "help",
+      "property": "textX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "icon",
+      "property": "opacity",
+      "examples": [
+        "Input Group"
+      ],
+      "states": [
+        "light voice enabled",
+        "dark voice enabled"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0.5
+      },
+      "gap": "shadcn/ui dims an addon when the app also sets `data-disabled` on the group, which the docs do not do here. Nuxt UI has only the input's `disabled`, so the skin dims the slots of every disabled input."
+    },
+    {
+      "part": "voiceButton",
+      "property": "opacity",
+      "examples": [
+        "Input Group"
+      ],
+      "states": [
+        "light voice enabled",
+        "dark voice enabled"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0.5
+      },
+      "gap": "shadcn/ui dims an addon when the app also sets `data-disabled` on the group, which the docs do not do here. Nuxt UI has only the input's `disabled`, so the skin dims the slots of every disabled input."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Input Group"
+      ],
+      "states": [
+        "light voice enabled",
+        "dark voice enabled"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 331
+      },
+      "gap": "shadcn/ui dims an addon when the app also sets `data-disabled` on the group, which the docs do not do here. Nuxt UI has only the input's `disabled`, so the skin dims the slots of every disabled input."
     }
   ]
 }
