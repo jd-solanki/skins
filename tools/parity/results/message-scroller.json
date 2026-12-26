@@ -1,0 +1,134 @@
+{
+  "slug": "message-scroller",
+  "examples": {
+    "compared": [
+      "Default",
+      "Short",
+      "With Avatars",
+      "Primary User Messages"
+    ],
+    "noCounterpart": {
+      "Scroll to Start": "Nuxt UI's ChatMessages only has a button that scrolls to the end.",
+      "Indicator": "shadcn/ui's Message Scroller has no indicator for a reply that is on its way."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 20,
+      "matchingStates": 0,
+      "checks": 4264,
+      "matchingChecks": 2200,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 20,
+      "matchingStates": 0,
+      "checks": 4264,
+      "matchingChecks": 3183,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 20,
+      "matchingStates": 10,
+      "checks": 4264,
+      "matchingChecks": 4264,
+      "examplesAtParity": [
+        "Short"
+      ],
+      "differingProperties": [
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "The thin scrollbar and its reserved room, set on the element around ChatMessages, because the scroll area is the app's own element."
+  ],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "With Avatars",
+        "Primary User Messages"
+      ],
+      "states": [
+        "light scrolled up",
+        "dark scrolled up"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 150
+      },
+      "gap": "shadcn/ui fades the messages at the bottom of the scroll area. In Nuxt UI that area is the app's own element and holds the scroll button too, so a fade on it would also fade the button."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Default"
+      ],
+      "states": [
+        "light scrolled up",
+        "light scrolled up, button hovered",
+        "light scrolled up, button focused",
+        "dark scrolled up",
+        "dark scrolled up, button hovered",
+        "dark scrolled up, button focused"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2
+      },
+      "gap": "Two pixels of the button's arrow are shaded differently: Nuxt UI draws an icon as a mask, shadcn/ui as an SVG. The app config cannot change the icon's drawing."
+    }
+  ]
+}

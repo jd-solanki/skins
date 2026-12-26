@@ -1,0 +1,168 @@
+{
+  "slug": "bubble",
+  "examples": {
+    "compared": [
+      "Default",
+      "Secondary",
+      "Muted",
+      "Tinted",
+      "Outline",
+      "Destructive",
+      "Ghost",
+      "Long Text",
+      "Group"
+    ],
+    "noCounterpart": {
+      "Reactions": "Nuxt UI's ChatMessage has no reactions, and no slot that sits on the edge of its box.",
+      "Button": "Nuxt UI's ChatMessage cannot turn its box into a link or a button. Its as prop changes the whole row."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 18,
+      "matchingStates": 0,
+      "checks": 1120,
+      "matchingChecks": 532,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 18,
+      "matchingStates": 0,
+      "checks": 1120,
+      "matchingChecks": 886,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 18,
+      "matchingStates": 9,
+      "checks": 1120,
+      "matchingChecks": 1104,
+      "examplesAtParity": [
+        "Default",
+        "Outline",
+        "Destructive",
+        "Group"
+      ],
+      "differingProperties": [
+        "color",
+        "pixels",
+        "textWidth",
+        "width"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "content",
+      "property": "textWidth",
+      "examples": [
+        "Muted",
+        "Tinted",
+        "Long Text"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 280.38,
+        "skinned": 284.31
+      },
+      "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
+    },
+    {
+      "part": "content",
+      "property": "width",
+      "examples": [
+        "Ghost"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 200.91,
+        "skinned": 384
+      },
+      "gap": "Nuxt UI stretches a message without a frame over the whole row, so the tool calls and code inside can fill it. The box is invisible."
+    },
+    {
+      "part": "content",
+      "property": "color",
+      "examples": [
+        "Secondary"
+      ],
+      "states": [
+        "light rest"
+      ],
+      "sample": {
+        "reference": "[23 23 23 / 23 23 23]",
+        "skinned": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nuxt UI has one grey message without a frame, neutral soft, and the skin gives it the look of shadcn/ui's muted bubble. The secondary bubble only differs by a slightly lighter text in light mode."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Secondary"
+      ],
+      "states": [
+        "light rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 497
+      },
+      "gap": "The lighter text of the secondary bubble, as above."
+    }
+  ]
+}

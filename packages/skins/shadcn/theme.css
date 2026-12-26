@@ -136,3 +136,11 @@
     }
   }
 }
+
+/* Chat Messages. The scroll area is the app's own element around it, which no app config reaches. */
+@layer base {
+  :has(> [data-slot="root"][role="log"]) {
+    scrollbar-width: thin;
+    scrollbar-gutter: stable;
+  }
+}
