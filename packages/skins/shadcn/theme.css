@@ -90,3 +90,49 @@
     -moz-osx-font-smoothing: auto;
   }
 }
+
+/* Select. Nuxt UI renders no scroll arrows, so the skin draws shadcn/ui's on the menu.
+ * They show in browsers with scroll-state container queries, and do not scroll on hover. */
+@utility scroll-arrows {
+  container-type: scroll-state;
+
+  &::before,
+  &::after {
+    --stroke: transparent calc(50% - 0.67px), currentColor 0 calc(50% + 0.67px), transparent 0;
+    content: "";
+    position: sticky;
+    z-index: 10;
+    display: none;
+    height: 1.5rem;
+    background-color: var(--popover);
+    background-position:
+      calc(50% - 2px) center,
+      calc(50% + 2px) center;
+    background-size: 5.33px 5.33px;
+    background-repeat: no-repeat;
+  }
+
+  &::before {
+    top: 0;
+    margin-bottom: -1.5rem;
+    background-image: linear-gradient(135deg, var(--stroke)), linear-gradient(45deg, var(--stroke));
+  }
+
+  &::after {
+    bottom: 0;
+    margin-top: -1.5rem;
+    background-image: linear-gradient(45deg, var(--stroke)), linear-gradient(135deg, var(--stroke));
+  }
+
+  @container scroll-state(scrollable: top) {
+    &::before {
+      display: block;
+    }
+  }
+
+  @container scroll-state(scrollable: bottom) {
+    &::after {
+      display: block;
+    }
+  }
+}
