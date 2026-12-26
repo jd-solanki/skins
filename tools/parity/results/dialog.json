@@ -13,10 +13,10 @@
   },
   "modes": {
     "stock": {
-      "states": 58,
+      "states": 88,
       "matchingStates": 0,
-      "checks": 15098,
-      "matchingChecks": 9445,
+      "checks": 16388,
+      "matchingChecks": 10286,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -51,10 +51,10 @@
       ]
     },
     "config": {
-      "states": 58,
+      "states": 88,
       "matchingStates": 0,
-      "checks": 15098,
-      "matchingChecks": 13008,
+      "checks": 16388,
+      "matchingChecks": 14080,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -77,10 +77,10 @@
       ]
     },
     "skin": {
-      "states": 58,
-      "matchingStates": 56,
-      "checks": 15098,
-      "matchingChecks": 15078,
+      "states": 88,
+      "matchingStates": 86,
+      "checks": 16388,
+      "matchingChecks": 16368,
       "examplesAtParity": [
         "Demo",
         "Custom Close Button",

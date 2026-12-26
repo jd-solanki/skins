@@ -18,10 +18,10 @@
   },
   "modes": {
     "stock": {
-      "states": 72,
+      "states": 132,
       "matchingStates": 0,
-      "checks": 23064,
-      "matchingChecks": 13854,
+      "checks": 25884,
+      "matchingChecks": 15827,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -57,10 +57,10 @@
       ]
     },
     "config": {
-      "states": 72,
+      "states": 132,
       "matchingStates": 0,
-      "checks": 23136,
-      "matchingChecks": 19373,
+      "checks": 25956,
+      "matchingChecks": 21790,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -89,10 +89,10 @@
       ]
     },
     "skin": {
-      "states": 72,
-      "matchingStates": 60,
-      "checks": 23136,
-      "matchingChecks": 22490,
+      "states": 132,
+      "matchingStates": 120,
+      "checks": 25956,
+      "matchingChecks": 25310,
       "examplesAtParity": [
         "Position",
         "Non Modal",
@@ -127,320 +127,6 @@
   },
   "beyondAppConfig": [],
   "remaining": [
-    {
-      "part": "trigger",
-      "property": "shadow",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-top",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-right",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-bottom",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-left",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "content",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 264,
-        "skinned": 360
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "content",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 295,
-        "skinned": 391
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "header",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 277,
-        "skinned": 373
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "header",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 295,
-        "skinned": 391
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "title",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 293,
-        "skinned": 389
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "title",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 295,
-        "skinned": 391
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "description",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 323,
-        "skinned": 419
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "description",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 324,
-        "skinned": 420
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "body",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 343,
-        "skinned": 439
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "footer",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 887,
-        "skinned": 983
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "footer",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 894,
-        "skinned": 990
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "footerButton",
-      "property": "y",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 887,
-        "skinned": 983
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "footerButton",
-      "property": "textY",
-      "examples": [
-        "Snap Points"
-      ],
-      "states": [
-        "light open",
-        "dark open"
-      ],
-      "sample": {
-        "reference": 894,
-        "skinned": 990
-      },
-      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Snap Points",
-        "Nested"
-      ],
-      "states": [
-        "light open",
-        "light nested open",
-        "light nested open three deep",
-        "dark open",
-        "dark nested open",
-        "dark nested open three deep"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 274812
-      },
-      "gap": "The pixels of the gaps above."
-    },
     {
       "part": "content",
       "property": "x",
@@ -1556,6 +1242,320 @@
         "skinned": 16.73
       },
       "gap": "shadcn/ui shrinks the drawer behind a nested one to the height of the front drawer, scales it to 95% and hides its content. Vaul scales it by 16px in an inline style, and gives CSS no height of the front drawer. Without that height, hidden content would leave a large empty panel."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Nested",
+        "Snap Points"
+      ],
+      "states": [
+        "light nested open",
+        "light nested open three deep",
+        "light open",
+        "dark open",
+        "dark nested open",
+        "dark nested open three deep"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 14301
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "trigger",
+      "property": "shadow",
+      "examples": [
+        "Swipe Handle",
+        "Demo"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-top",
+      "examples": [
+        "Swipe Handle",
+        "Demo"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-right",
+      "examples": [
+        "Swipe Handle",
+        "Demo"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-bottom",
+      "examples": [
+        "Swipe Handle",
+        "Demo"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-left",
+      "examples": [
+        "Swipe Handle",
+        "Demo"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "content",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 264,
+        "skinned": 360
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 295,
+        "skinned": 391
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "header",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 277,
+        "skinned": 373
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "header",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 295,
+        "skinned": 391
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "title",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 293,
+        "skinned": 389
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "title",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 295,
+        "skinned": 391
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "description",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 323,
+        "skinned": 419
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "description",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 324,
+        "skinned": 420
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "body",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 343,
+        "skinned": 439
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "footer",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 887,
+        "skinned": 983
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "footer",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 894,
+        "skinned": 990
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "footerButton",
+      "property": "y",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 887,
+        "skinned": 983
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
+    },
+    {
+      "part": "footerButton",
+      "property": "textY",
+      "examples": [
+        "Snap Points"
+      ],
+      "states": [
+        "light open",
+        "dark open"
+      ],
+      "sample": {
+        "reference": 894,
+        "skinned": 990
+      },
+      "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
     },
     {
       "part": "screenshot",

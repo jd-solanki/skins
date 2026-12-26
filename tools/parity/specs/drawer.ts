@@ -141,19 +141,11 @@ async function openNested(context: StateContext, depth: number) {
   }
 }
 
-const actOnTrigger =
-  (act: (element: Locator, page: Page) => Promise<unknown>) =>
-  async ({ page, example }: StateContext) => {
-    await act(example.getByRole("button"), page);
-  };
-
 export default defineParity({
   slug: "drawer",
   parts,
+  interactive: ["trigger"],
   states: [
-    { name: "hover trigger", examples: ["Demo"], enter: actOnTrigger(hover) },
-    { name: "press trigger", examples: ["Demo"], enter: actOnTrigger(press) },
-    { name: "focus trigger", examples: ["Demo"], enter: actOnTrigger(focus) },
     { name: "open", examples, enter: open },
     { name: "open by keyboard", examples: ["Demo", "Swipe Handle"], enter: openByKeyboard },
     // The next example opens in the same window, so each of these ends with a state on a desktop.

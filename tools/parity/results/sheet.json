@@ -11,10 +11,10 @@
   },
   "modes": {
     "stock": {
-      "states": 46,
+      "states": 82,
       "matchingStates": 0,
-      "checks": 14426,
-      "matchingChecks": 8896,
+      "checks": 18026,
+      "matchingChecks": 10912,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -48,10 +48,10 @@
       ]
     },
     "config": {
-      "states": 46,
+      "states": 82,
       "matchingStates": 0,
-      "checks": 14426,
-      "matchingChecks": 12422,
+      "checks": 18026,
+      "matchingChecks": 15374,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -74,10 +74,10 @@
       ]
     },
     "skin": {
-      "states": 46,
-      "matchingStates": 44,
-      "checks": 14426,
-      "matchingChecks": 14406,
+      "states": 82,
+      "matchingStates": 80,
+      "checks": 18026,
+      "matchingChecks": 18006,
       "examplesAtParity": [
         "Demo",
         "Side",

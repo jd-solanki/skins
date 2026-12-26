@@ -84,19 +84,11 @@ const focus = async (element: Locator, page: Page) => {
   await element.focus();
 };
 
-const actOnTrigger =
-  (act: (element: Locator, page: Page) => Promise<unknown>) =>
-  async ({ page, example }: StateContext) => {
-    await act(example.getByRole("button"), page);
-  };
-
 export default defineParity({
   slug: "dialog",
   parts,
+  interactive: ["trigger"],
   states: [
-    { name: "hover trigger", examples: ["Demo"], enter: actOnTrigger(hover) },
-    { name: "press trigger", examples: ["Demo"], enter: actOnTrigger(press) },
-    { name: "focus trigger", examples: ["Demo"], enter: actOnTrigger(focus) },
     { name: "open", examples, enter: open },
     {
       name: "open by keyboard",
