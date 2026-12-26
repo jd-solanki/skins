@@ -1,0 +1,244 @@
+{
+  "slug": "resizable",
+  "examples": {
+    "compared": [
+      "Default",
+      "With Handle",
+      "Vertical",
+      "Nested",
+      "Disabled"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 54,
+      "matchingStates": 0,
+      "checks": 10484,
+      "matchingChecks": 7524,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 54,
+      "matchingStates": 0,
+      "checks": 11528,
+      "matchingChecks": 9207,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 54,
+      "matchingStates": 48,
+      "checks": 11528,
+      "matchingChecks": 11500,
+      "examplesAtParity": [
+        "Nested",
+        "Disabled"
+      ],
+      "differingProperties": [
+        "height",
+        "pixels",
+        "width",
+        "x",
+        "y"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "panel",
+      "property": "width",
+      "examples": [
+        "Default",
+        "With Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 250.5,
+        "skinned": 249.94
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "panel",
+      "property": "x",
+      "examples": [
+        "Default",
+        "With Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 292.5,
+        "skinned": 291.94
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "handle",
+      "property": "x",
+      "examples": [
+        "Default",
+        "With Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 291.5,
+        "skinned": 290.94
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "panel",
+      "property": "height",
+      "examples": [
+        "Vertical"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 89.25,
+        "skinned": 88.66
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "panel",
+      "property": "y",
+      "examples": [
+        "Vertical"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 131.25,
+        "skinned": 130.66
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "handle",
+      "property": "y",
+      "examples": [
+        "Vertical"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 130.25,
+        "skinned": 129.66
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "grip",
+      "property": "y",
+      "examples": [
+        "Vertical"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 128.75,
+        "skinned": 128.16
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "grip",
+      "property": "x",
+      "examples": [
+        "With Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 194.75,
+        "skinned": 194.19
+      },
+      "gap": "Under a pixel. Reka UI's script counts a drag as a share of the group with its border and handle, but moves the panels by that share of the space without them. So the handle falls behind the pointer by 1px in 100."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "With Handle"
+      ],
+      "states": [
+        "light dragged",
+        "dark dragged"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "The pixels of the gaps above."
+    }
+  ]
+}
