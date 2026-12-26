@@ -1,0 +1,187 @@
+{
+  "slug": "dropdown-menu",
+  "examples": {
+    "compared": [
+      "Default",
+      "Icons",
+      "Shortcuts",
+      "Destructive",
+      "Checkboxes",
+      "Checkboxes With Icons",
+      "Submenu",
+      "Long Text"
+    ],
+    "noCounterpart": {
+      "Radio Group": "Nuxt UI's menu has no radio item. Checkbox items with one checked stand in for it."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 112,
+      "matchingStates": 0,
+      "checks": 23354,
+      "matchingChecks": 13375,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "letterSpacing",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 112,
+      "matchingStates": 0,
+      "checks": 23354,
+      "matchingChecks": 18570,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 112,
+      "matchingStates": 88,
+      "checks": 23354,
+      "matchingChecks": 23346,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "In dark mode, an outline button that has its menu open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`."
+  ],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Shortcuts"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "light hover item 0",
+        "light hover item 1",
+        "light hover item 2",
+        "dark open by pointer",
+        "dark open by keyboard",
+        "dark hover item 0",
+        "dark hover item 1",
+        "dark hover item 2"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 4
+      },
+      "gap": "A few pixels on the edge of the last letter of \"⇧⌘P\". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Checkboxes With Icons"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "light hover item 0",
+        "light hover item 1",
+        "dark open by pointer",
+        "dark open by keyboard",
+        "dark hover item 0",
+        "dark hover item 1"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "One pixel on the edge of the bell icon. Nuxt UI draws an icon as a CSS mask and shadcn/ui as an SVG, which the browser smooths differently."
+    },
+    {
+      "part": "trigger",
+      "property": "background",
+      "examples": [
+        "Default",
+        "Long Text",
+        "Destructive",
+        "Checkboxes",
+        "Icons",
+        "Submenu",
+        "Shortcuts",
+        "Checkboxes With Icons"
+      ],
+      "states": [
+        "dark open by pointer"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 11 11 11]",
+        "skinned": "[255 255 255 / 0 0 0]"
+      },
+      "gap": "In dark mode, shadcn/ui's trigger keeps its hover background while the menu it opened is under the pointer's reach. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Default",
+        "Long Text",
+        "Destructive",
+        "Checkboxes",
+        "Icons",
+        "Submenu"
+      ],
+      "states": [
+        "dark open by pointer"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1331
+      },
+      "gap": "The pixels of the gaps above."
+    }
+  ]
+}
