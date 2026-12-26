@@ -48,7 +48,7 @@ export const textarea = {
         base: [control, "ps-2.5 py-2"],
         leading: [
           addon,
-          "order-first w-full justify-start px-2.5 pt-2 has-[>[data-slot^=leading]]:w-auto has-[>[data-slot^=leading]]:py-1.5 has-[>[data-slot^=leading]]:ps-2 has-[>[data-slot^=leading]]:pe-0",
+          "order-first w-full justify-start px-2.5 pt-2 [&.border-b]:pb-2 has-[>[data-slot^=leading]]:w-auto has-[>[data-slot^=leading]]:py-1.5 has-[>[data-slot^=leading]]:ps-2 has-[>[data-slot^=leading]]:pe-0",
         ],
       },
     },
@@ -61,7 +61,7 @@ export const textarea = {
         base: [control, "pe-2.5 py-2"],
         trailing: [
           addon,
-          "order-last w-full justify-start px-2.5 pb-2 has-[>[data-slot^=trailing]]:w-auto has-[>[data-slot^=trailing]]:py-1.5 has-[>[data-slot^=trailing]]:ps-0 has-[>[data-slot^=trailing]]:pe-2",
+          "order-last w-full justify-start px-2.5 pb-2 [&.border-t]:pt-2 has-[>[data-slot^=trailing]]:w-auto has-[>[data-slot^=trailing]]:py-1.5 has-[>[data-slot^=trailing]]:ps-0 has-[>[data-slot^=trailing]]:pe-2",
         ],
       },
     },

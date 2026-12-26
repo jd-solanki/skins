@@ -15,4 +15,15 @@ export const control =
 // h-6 and size-6 are the skin's xs button, which looks different inside a group. A ghost or
 // outline button has no text colour of its own in shadcn/ui, so it takes the one of the slot.
 export const addon =
-  "relative inset-auto h-auto shrink-0 cursor-text items-center justify-center gap-2 py-1.5 text-sm font-medium text-muted-foreground select-none group-has-[>[data-slot=base]:disabled]/input-group:opacity-50 **:[kbd]:rounded-2xl **:[kbd]:bg-muted-foreground/10 **:[kbd]:px-1.5 [&>button.h-6]:rounded-xl [&>button.h-6]:px-1.5 [&>button.h-6]:text-sm [&>button.h-6_.iconify]:size-3.5 [&>button.size-6]:rounded-xl [&>button.size-6_.iconify]:size-4 [&>button[class*='hover:bg-muted']:not(:hover)]:text-inherit [&>.iconify:not([class*='size-'])]:size-4";
+  "relative inset-auto h-auto shrink-0 cursor-text items-center justify-center gap-2 py-1.5 text-sm font-medium text-muted-foreground select-none group-has-[>[data-slot=base]:disabled]/input-group:opacity-50 **:[kbd]:rounded-2xl **:[kbd]:bg-muted-foreground/10 **:[kbd]:px-1.5 [&>button.h-6]:rounded-xl [&>button.h-6]:px-1.5 [&>button.h-6]:text-sm [&>button.h-6_[data-slot$=Icon]]:size-3.5 [&>button.h-8]:gap-2 [&>button.h-8]:px-3 [&>button.size-6]:rounded-xl [&>button.size-6_.iconify]:size-4 [&>button[class*='hover:bg-muted']:not(:hover,[aria-expanded=true])]:text-inherit [&>.iconify:not([class*='size-'])]:size-4";
+
+/**
+ * A field that may grow in height (`h-auto`) stacks its slots above and below the control. Nuxt UI
+ * has no prop for that, and shadcn/ui's docs put the same class on such an Input Group.
+ */
+export const rows = {
+  root: "[&.h-auto]:flex-col",
+  control: "group-[.h-auto]/input-group:my-0",
+  addon:
+    "group-[.h-auto]/input-group:my-0 group-[.h-auto]/input-group:w-full group-[.h-auto]/input-group:justify-start group-[.h-auto]/input-group:px-2.5",
+};
