@@ -144,3 +144,19 @@
     scrollbar-gutter: stable;
   }
 }
+
+/* Sheet. Nuxt UI's keyframes slide a slideover in from off the screen. shadcn/ui's fades in and
+ * moves a short way, which the app config sets per side as `--sheet-offset`. */
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    translate: var(--sheet-offset, 0);
+  }
+}
+
+@keyframes sheet-out {
+  to {
+    opacity: 0;
+    translate: var(--sheet-offset, 0);
+  }
+}

@@ -17,6 +17,8 @@ export const avatar = {
         fallback: "bg-muted text-muted-foreground",
         icon: "text-muted-foreground",
       },
+      // The tint of shadcn/ui's destructive media and button.
+      error: { root: "dark:bg-error/20" },
     },
     size: {
       xs: {
