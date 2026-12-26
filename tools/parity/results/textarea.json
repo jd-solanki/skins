@@ -1,0 +1,84 @@
+{
+  "slug": "textarea",
+  "examples": {
+    "compared": [
+      "Default",
+      "With Value",
+      "Long Value",
+      "Width",
+      "Disabled",
+      "Invalid"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 62,
+      "matchingStates": 0,
+      "checks": 2438,
+      "matchingChecks": 1170,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "height",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "width",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 62,
+      "matchingStates": 0,
+      "checks": 2438,
+      "matchingChecks": 1600,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow"
+      ]
+    },
+    "skin": {
+      "states": 62,
+      "matchingStates": 62,
+      "checks": 2438,
+      "matchingChecks": 2438,
+      "examplesAtParity": [
+        "Default",
+        "With Value",
+        "Long Value",
+        "Width",
+        "Disabled",
+        "Invalid"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
