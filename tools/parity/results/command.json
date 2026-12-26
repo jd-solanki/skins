@@ -2,19 +2,21 @@
   "slug": "command",
   "examples": {
     "compared": [
-      "Default",
-      "Checked",
+      "Demo",
+      "Basic",
+      "Shortcuts",
+      "Groups",
       "Scrollable",
-      "Dialog"
+      "Checked"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 76,
+      "states": 118,
       "matchingStates": 0,
-      "checks": 28822,
-      "matchingChecks": 16576,
+      "checks": 40664,
+      "matchingChecks": 22700,
       "examplesAtParity": [],
       "differingProperties": [
         "backdropFilter",
@@ -50,10 +52,10 @@
       ]
     },
     "config": {
-      "states": 76,
+      "states": 118,
       "matchingStates": 0,
-      "checks": 28822,
-      "matchingChecks": 23849,
+      "checks": 40664,
+      "matchingChecks": 35141,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -77,12 +79,14 @@
       ]
     },
     "skin": {
-      "states": 76,
-      "matchingStates": 70,
-      "checks": 28822,
-      "matchingChecks": 28816,
+      "states": 118,
+      "matchingStates": 108,
+      "checks": 40664,
+      "matchingChecks": 40660,
       "examplesAtParity": [
-        "Dialog"
+        "Basic",
+        "Shortcuts",
+        "Groups"
       ],
       "differingProperties": [
         "background",
@@ -96,8 +100,7 @@
       "part": "item",
       "property": "background",
       "examples": [
-        "Default",
-        "Scrollable",
+        "Demo",
         "Checked"
       ],
       "states": [
@@ -114,8 +117,7 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Default",
-        "Scrollable",
+        "Demo",
         "Checked"
       ],
       "states": [
@@ -124,9 +126,29 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 11029
+        "skinned": 11013
       },
       "gap": "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open",
+        "light hover second item",
+        "light press second item",
+        "dark open",
+        "dark hover second item",
+        "dark press second item"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 6
+      },
+      "gap": "Six pixels on the edge of the \"H\" of \"⌘H\". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string."
     }
   ]
 }

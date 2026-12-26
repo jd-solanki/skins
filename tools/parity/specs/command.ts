@@ -1,14 +1,17 @@
 import { defineParity, type StateContext } from "../src/spec.ts";
 
-const inlineExamples = ["Default", "Checked", "Scrollable"];
-const examples = [...inlineExamples, "Dialog"];
+const inlineExamples = ["Demo", "Checked"];
+const dialogExamples = ["Basic", "Shortcuts", "Groups", "Scrollable"];
+const examples = [...inlineExamples, ...dialogExamples];
 
 /** What to type in each example, and an item it filters out. */
 const searches: Record<string, [text: string, hidden: string]> = {
-  Default: ["cale", "Billing"],
+  Demo: ["cale", "Billing"],
   Checked: ["ger", "French"],
-  Scrollable: ["views", "Files command 1"],
-  Dialog: ["cal", "Billing"],
+  Basic: ["cal", "Search Emoji"],
+  Shortcuts: ["bil", "Profile"],
+  Groups: ["cal", "Billing"],
+  Scrollable: ["folder", "Inbox"],
 };
 
 async function show({ page, example }: StateContext) {
@@ -26,8 +29,8 @@ async function search(context: StateContext, text: string) {
 export default defineParity({
   slug: "command",
   // Nuxt UI draws the line between two groups as the border of a group, so the separator has no
-  // part. The screenshots compare it. Nuxt UI always draws that line and shadcn/ui only where the
-  // app adds one, so the reference page adds one between all groups.
+  // part. The screenshots compare it. Nuxt UI always draws that line, shadcn/ui only where the app
+  // adds one, as every docs example does.
   parts: {
     trigger: { reference: 'button[data-slot="button"]', skinned: 'button[data-slot="base"]' },
     overlay: { reference: '[data-slot="dialog-overlay"]', skinned: '[data-slot="overlay"]' },
@@ -58,7 +61,7 @@ export default defineParity({
   },
   interactive: ["trigger", "input"],
   states: [
-    { name: "open", examples: ["Dialog"], enter: show },
+    { name: "open", examples: dialogExamples, enter: show },
     {
       name: "hover second item",
       examples,
@@ -78,7 +81,7 @@ export default defineParity({
     },
     {
       name: "hover disabled item",
-      examples: ["Default"],
+      examples: ["Demo"],
       enter: async ({ page }) => {
         // Forced, because a disabled item lets the pointer through.
         await page.getByRole("option", { name: "Calculator" }).hover({ force: true });
@@ -119,6 +122,13 @@ export default defineParity({
       properties: ["background", "pixels"],
       reason:
         "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was.",
+    },
+    {
+      examples: ["Scrollable"],
+      parts: ["screenshot"],
+      properties: ["pixels"],
+      reason:
+        'Six pixels on the edge of the "H" of "⌘H". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string.',
     },
   ],
 });

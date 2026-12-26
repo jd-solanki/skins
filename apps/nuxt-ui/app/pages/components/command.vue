@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { CommandPaletteGroup } from "@nuxt/ui";
 
-const open = ref(false);
+import CommandDialog from "~/examples/command/CommandDialog.vue";
 
 const settings: CommandPaletteGroup = {
   id: "settings",
@@ -13,7 +13,7 @@ const settings: CommandPaletteGroup = {
   ],
 };
 
-const defaultGroups: CommandPaletteGroup[] = [
+const demoGroups: CommandPaletteGroup[] = [
   {
     id: "suggestions",
     label: "Suggestions",
@@ -26,37 +26,111 @@ const defaultGroups: CommandPaletteGroup[] = [
   settings,
 ];
 
-const languages: CommandPaletteGroup[] = [
-  { id: "languages", items: [{ label: "English" }, { label: "French" }, { label: "German" }] },
-];
-
-const scrollableGroups: CommandPaletteGroup[] = ["Files", "Views", "Tools"].map((label) => ({
-  id: label,
-  label,
-  items: Array.from({ length: 6 }, (_, index) => ({ label: `${label} command ${index + 1}` })),
-}));
-
-const dialogGroups: CommandPaletteGroup[] = [
+const basicGroups: CommandPaletteGroup[] = [
   {
     id: "suggestions",
     label: "Suggestions",
     items: [{ label: "Calendar" }, { label: "Search Emoji" }, { label: "Calculator" }],
   },
+];
+
+const iconGroups: CommandPaletteGroup[] = [
+  {
+    id: "suggestions",
+    label: "Suggestions",
+    items: [
+      { label: "Calendar", icon: "i-lucide-calendar" },
+      { label: "Search Emoji", icon: "i-lucide-face-slightly-smiling" },
+      { label: "Calculator", icon: "i-lucide-calculator" },
+    ],
+  },
   settings,
+];
+
+const scrollableGroups: CommandPaletteGroup[] = [
+  {
+    id: "navigation",
+    label: "Navigation",
+    items: [
+      { label: "Home", icon: "i-lucide-house", kbds: ["command", "h"] },
+      { label: "Inbox", icon: "i-lucide-inbox", kbds: ["command", "i"] },
+      { label: "Documents", icon: "i-lucide-file-text", kbds: ["command", "d"] },
+      { label: "Folders", icon: "i-lucide-folder", kbds: ["command", "f"] },
+    ],
+  },
+  {
+    id: "actions",
+    label: "Actions",
+    items: [
+      { label: "New File", icon: "i-lucide-plus", kbds: ["command", "n"] },
+      { label: "New Folder", icon: "i-lucide-folder-plus", kbds: ["shift", "command", "n"] },
+      { label: "Copy", icon: "i-lucide-copy", kbds: ["command", "c"] },
+      { label: "Cut", icon: "i-lucide-scissors", kbds: ["command", "x"] },
+      { label: "Paste", icon: "i-lucide-clipboard-paste", kbds: ["command", "v"] },
+      { label: "Delete", icon: "i-lucide-trash", kbds: ["backspace"] },
+    ],
+  },
+  {
+    id: "view",
+    label: "View",
+    items: [
+      { label: "Grid View", icon: "i-lucide-layout-grid" },
+      { label: "List View", icon: "i-lucide-list" },
+      { label: "Zoom In", icon: "i-lucide-zoom-in", kbds: ["command", "+"] },
+      { label: "Zoom Out", icon: "i-lucide-zoom-out", kbds: ["command", "-"] },
+    ],
+  },
+  {
+    id: "account",
+    label: "Account",
+    items: [
+      { label: "Profile", icon: "i-lucide-user", kbds: ["command", "p"] },
+      { label: "Billing", icon: "i-lucide-credit-card", kbds: ["command", "b"] },
+      { label: "Settings", icon: "i-lucide-settings", kbds: ["command", "s"] },
+      { label: "Notifications", icon: "i-lucide-bell" },
+      { label: "Help & Support", icon: "i-lucide-circle-question-mark" },
+    ],
+  },
+  {
+    id: "tools",
+    label: "Tools",
+    items: [
+      { label: "Calculator", icon: "i-lucide-calculator" },
+      { label: "Calendar", icon: "i-lucide-calendar" },
+      { label: "Image Editor", icon: "i-lucide-image" },
+      { label: "Code Editor", icon: "i-lucide-code" },
+    ],
+  },
+];
+
+const languages: CommandPaletteGroup[] = [
+  { id: "languages", items: [{ label: "English" }, { label: "French" }, { label: "German" }] },
 ];
 </script>
 
 <template>
   <ComponentPage slug="command">
-    <Example name="Default">
+    <Example name="Demo" docs="command-demo">
       <UCommandPalette
-        :groups="defaultGroups"
+        :groups="demoGroups"
         :autofocus="false"
         placeholder="Type a command or search..."
-        class="max-w-sm border"
+        class="max-w-sm rounded-lg border"
       >
         <template #empty>No results found.</template>
       </UCommandPalette>
+    </Example>
+    <Example name="Basic" docs="command-basic">
+      <CommandDialog :groups="basicGroups" />
+    </Example>
+    <Example name="Shortcuts" docs="command-shortcuts">
+      <CommandDialog :groups="[settings]" />
+    </Example>
+    <Example name="Groups" docs="command-groups">
+      <CommandDialog :groups="iconGroups" />
+    </Example>
+    <Example name="Scrollable" docs="command-scrollable">
+      <CommandDialog :groups="scrollableGroups" />
     </Example>
     <Example name="Checked">
       <UCommandPalette
@@ -68,26 +142,6 @@ const dialogGroups: CommandPaletteGroup[] = [
       >
         <template #empty>No results found.</template>
       </UCommandPalette>
-    </Example>
-    <Example name="Scrollable">
-      <UCommandPalette
-        :groups="scrollableGroups"
-        :autofocus="false"
-        placeholder="Type a command or search..."
-        class="max-w-sm border"
-      >
-        <template #empty>No results found.</template>
-      </UCommandPalette>
-    </Example>
-    <Example name="Dialog">
-      <UButton color="neutral" variant="outline" label="Open Menu" @click="open = true" />
-      <UModal v-model:open="open">
-        <template #content>
-          <UCommandPalette :groups="dialogGroups" placeholder="Type a command or search...">
-            <template #empty>No results found.</template>
-          </UCommandPalette>
-        </template>
-      </UModal>
     </Example>
   </ComponentPage>
 </template>
