@@ -2,21 +2,21 @@
   "slug": "toast",
   "examples": {
     "compared": [
-      "Default",
-      "Title Only",
-      "Description Only",
-      "Long Text",
+      "Demo",
       "Types",
+      "Promise",
+      "Title Only",
+      "Long Text",
       "Several"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 52,
+      "states": 54,
       "matchingStates": 0,
-      "checks": 8280,
-      "matchingChecks": 4421,
+      "checks": 8534,
+      "matchingChecks": 4572,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -46,10 +46,10 @@
       ]
     },
     "config": {
-      "states": 52,
+      "states": 54,
       "matchingStates": 0,
-      "checks": 8280,
-      "matchingChecks": 6657,
+      "checks": 8534,
+      "matchingChecks": 6893,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -72,16 +72,16 @@
       ]
     },
     "skin": {
-      "states": 52,
-      "matchingStates": 52,
-      "checks": 8280,
-      "matchingChecks": 8280,
+      "states": 54,
+      "matchingStates": 54,
+      "checks": 8534,
+      "matchingChecks": 8534,
       "examplesAtParity": [
-        "Default",
-        "Title Only",
-        "Description Only",
-        "Long Text",
+        "Demo",
         "Types",
+        "Promise",
+        "Title Only",
+        "Long Text",
         "Several"
       ],
       "differingProperties": []

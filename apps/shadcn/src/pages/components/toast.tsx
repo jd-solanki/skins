@@ -1,25 +1,35 @@
 import { ComponentPage, Example } from "@/components/example";
 import { Button } from "@/components/ui/button";
-import { toast, Toaster } from "@/components/ui/toast";
-
-/** Keeps a toast open, so it can be measured. */
-const timeout = 0;
-
-const types = [
-  { type: "success", description: "Event has been created." },
-  { type: "info", description: "Arrive 10 minutes before the event." },
-  { type: "warning", description: "The event cannot start before 8:00 AM." },
-  { type: "error", description: "The event could not be created." },
-];
+import { Toaster, toast } from "@/components/ui/toast";
 
 function showUndo() {
   const id = toast.add({
-    timeout,
     title: "Event created",
     description: "Sunday, December 3 at 9:00 AM",
-    actionProps: { children: "Undo", onClick: () => toast.close(id) },
+    actionProps: {
+      children: "Undo",
+      onClick() {
+        toast.close(id);
+      },
+    },
   });
 }
+
+function showPromise() {
+  void toast.promise(
+    new Promise<{ name: string }>((resolve) => {
+      window.setTimeout(() => resolve({ name: "Event" }), 2000);
+    }),
+    {
+      loading: "Creating event…",
+      success: (data) => `${data.name} created.`,
+      error: "Could not create event.",
+    },
+  );
+}
+
+/** Keeps a toast open, so it can be measured. */
+const timeout = 0;
 
 let shown = 0;
 /** Toasts of three heights, because a pile gives them all the height of the newest. */
@@ -32,23 +42,75 @@ function showNext() {
 export default function ToastPage() {
   return (
     <ComponentPage slug="toast">
-      <Example name="Default">
+      <Example name="Demo" docs="toast-demo">
         <Button variant="outline" onClick={showUndo}>
           Show Toast
+        </Button>
+      </Example>
+      <Example name="Types" docs="toast-types">
+        <div className="flex flex-wrap gap-2">
+          <Button
+            variant="outline"
+            onClick={() => toast.add({ description: "Event has been created." })}
+          >
+            Default
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() =>
+              toast.add({
+                type: "success",
+                description: "Event has been created.",
+              })
+            }
+          >
+            Success
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() =>
+              toast.add({
+                type: "info",
+                description: "Arrive 10 minutes before the event.",
+              })
+            }
+          >
+            Info
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() =>
+              toast.add({
+                type: "warning",
+                description: "The event cannot start before 8:00 AM.",
+              })
+            }
+          >
+            Warning
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() =>
+              toast.add({
+                type: "error",
+                description: "The event could not be created.",
+                priority: "high",
+              })
+            }
+          >
+            Error
+          </Button>
+        </div>
+      </Example>
+      <Example name="Promise" docs="toast-promise">
+        <Button variant="outline" onClick={showPromise}>
+          Create Event
         </Button>
       </Example>
       <Example name="Title Only">
         <Button
           variant="outline"
           onClick={() => toast.add({ timeout, title: "Event has been created." })}
-        >
-          Show Toast
-        </Button>
-      </Example>
-      <Example name="Description Only">
-        <Button
-          variant="outline"
-          onClick={() => toast.add({ timeout, description: "Event has been created." })}
         >
           Show Toast
         </Button>
@@ -68,31 +130,6 @@ export default function ToastPage() {
         >
           Show Toast
         </Button>
-      </Example>
-      <Example name="Types">
-        <div className="flex flex-wrap gap-2">
-          {types.map(({ type, description }) => (
-            <Button
-              key={type}
-              variant="outline"
-              onClick={() => toast.add({ timeout, type, description })}
-            >
-              {type}
-            </Button>
-          ))}
-          <Button
-            variant="outline"
-            onClick={() =>
-              toast.promise(new Promise(() => {}), {
-                loading: "Creating event…",
-                success: "Event created.",
-                error: "Could not create event.",
-              })
-            }
-          >
-            loading
-          </Button>
-        </div>
       </Example>
       <Example name="Several">
         <Button variant="outline" onClick={showNext}>
