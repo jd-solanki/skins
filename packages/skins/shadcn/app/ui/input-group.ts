@@ -14,5 +14,6 @@ export const control =
 
 // h-6 and size-6 are the skin's xs button, which looks different inside a group. A ghost or
 // outline button has no text colour of its own in shadcn/ui, so it takes the one of the slot.
+// `:where` lets a colour the app sets on the button win.
 export const addon =
-  "relative inset-auto h-auto shrink-0 cursor-text items-center justify-center gap-2 py-1.5 text-sm font-medium text-muted-foreground select-none group-has-[>[data-slot=base]:disabled]/input-group:opacity-50 **:[kbd]:rounded-2xl **:[kbd]:bg-muted-foreground/10 **:[kbd]:px-1.5 [&>button.h-6]:rounded-xl [&>button.h-6]:px-1.5 [&>button.h-6]:text-sm [&>button.h-6_.iconify]:size-3.5 [&>button.size-6]:rounded-xl [&>button.size-6_.iconify]:size-4 [&>button[class*='hover:bg-muted']:not(:hover)]:text-inherit [&>.iconify:not([class*='size-'])]:size-4";
+  "relative inset-auto h-auto shrink-0 cursor-text items-center justify-center gap-2 py-1.5 text-sm font-medium text-muted-foreground select-none group-has-[>[data-slot=base]:disabled]/input-group:opacity-50 **:[kbd]:rounded-2xl **:[kbd]:bg-muted-foreground/10 **:[kbd]:px-1.5 [&>button.h-6]:rounded-xl [&>button.h-6]:px-1.5 [&>button.h-6]:text-sm [&>button.h-6_.iconify]:size-3.5 [&>button.size-6]:rounded-xl [&>button.size-6_.iconify]:size-4 [&>:where(button[class*='hover:bg-muted']:not(:hover))]:text-inherit [&>.iconify:not([class*='size-'])]:size-4";

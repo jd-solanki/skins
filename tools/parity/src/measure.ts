@@ -221,13 +221,14 @@ function isHydrated() {
   return !isNuxtPage || nuxt?.().isHydrating === false;
 }
 
+/** A popup can show the first character of a font file that has not loaded yet. */
 function settle(page: Page) {
-  return page.evaluate(
-    () =>
-      new Promise<void>((resolve) =>
-        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
-      ),
-  );
+  return page.evaluate(async () => {
+    const nextFrame = () => new Promise((resolve) => requestAnimationFrame(resolve));
+    await nextFrame();
+    await document.fonts.ready;
+    await nextFrame();
+  });
 }
 
 export async function compareCaptures(

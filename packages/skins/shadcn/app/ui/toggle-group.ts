@@ -3,7 +3,8 @@ import { pressedKeepsItsLook, toggleBase } from "./toggle";
 
 export const toggleGroup = {
   slots: {
-    root: "w-fit",
+    // A vertical field stretches its control, as in shadcn/ui.
+    root: "w-fit [[data-orientation=vertical]>div>&]:w-full",
     item: `${toggleBase} focus:z-10 focus-visible:z-10`,
   },
   variants: {

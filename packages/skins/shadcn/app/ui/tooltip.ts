@@ -5,7 +5,8 @@ import type { SkinConfig } from "../../types";
 const propDefaults = {
   defaultVariants: {
     arrow: true,
-    content: { side: "top" },
+    // Base UI's distance to the window's edge.
+    content: { side: "top", collisionPadding: 5 },
   },
 };
 

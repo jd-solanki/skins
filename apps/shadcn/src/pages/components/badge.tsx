@@ -1,4 +1,4 @@
-import { ArrowUpRightIcon, BadgeCheckIcon, BookmarkIcon } from "lucide-react";
+import { ArrowUpRightIcon, BadgeCheck, BookmarkIcon } from "lucide-react";
 
 import { ComponentPage, Example } from "@/components/example";
 import { Badge } from "@/components/ui/badge";
@@ -7,57 +7,70 @@ import { Spinner } from "@/components/ui/spinner";
 export default function BadgePage() {
   return (
     <ComponentPage slug="badge">
-      <Example name="Default">
-        <Badge>Badge</Badge>
+      <Example name="Demo" docs="badge-demo">
+        <div className="flex w-full flex-wrap justify-center gap-2">
+          <Badge>Badge</Badge>
+          <Badge variant="secondary">Secondary</Badge>
+          <Badge variant="destructive">Destructive</Badge>
+          <Badge variant="outline">Outline</Badge>
+        </div>
       </Example>
-      <Example name="Secondary">
-        <Badge variant="secondary">Secondary</Badge>
+      <Example name="Variants" docs="badge-variants">
+        <div className="flex flex-wrap gap-2">
+          <Badge>Default</Badge>
+          <Badge variant="secondary">Secondary</Badge>
+          <Badge variant="destructive">Destructive</Badge>
+          <Badge variant="outline">Outline</Badge>
+          <Badge variant="ghost">Ghost</Badge>
+        </div>
       </Example>
-      <Example name="Destructive">
-        <Badge variant="destructive">Destructive</Badge>
-      </Example>
-      <Example name="Outline">
-        <Badge variant="outline">Outline</Badge>
-      </Example>
-      <Example name="Ghost">
-        <Badge variant="ghost">Ghost</Badge>
-      </Example>
-      <Example name="Link">
-        <Badge variant="link">Link</Badge>
-      </Example>
-      <Example name="With Icon">
-        <div className="flex flex-wrap items-start gap-2">
+      <Example name="With Icon" docs="badge-icon">
+        <div className="flex flex-wrap gap-2">
           <Badge variant="secondary">
-            <BadgeCheckIcon data-icon="inline-start" /> Verified
+            <BadgeCheck data-icon="inline-start" />
+            Verified
           </Badge>
           <Badge variant="outline">
-            Bookmark <BookmarkIcon data-icon="inline-end" />
+            Bookmark
+            <BookmarkIcon data-icon="inline-end" />
           </Badge>
         </div>
       </Example>
-      <Example name="Spinner">
-        <div className="flex flex-wrap items-start gap-2">
+      <Example name="With Spinner" docs="badge-spinner">
+        <div className="flex flex-wrap gap-2">
           <Badge variant="destructive">
-            <Spinner data-icon="inline-start" /> Deleting
+            <Spinner data-icon="inline-start" />
+            Deleting
           </Badge>
           <Badge variant="secondary">
-            Generating <Spinner data-icon="inline-end" />
+            Generating
+            <Spinner data-icon="inline-end" />
           </Badge>
         </div>
       </Example>
-      <Example name="Invalid">
-        <div className="flex flex-wrap items-start gap-2">
-          <Badge aria-invalid>Default</Badge>
-          <Badge variant="outline" aria-invalid>
-            Outline
+      <Example name="Link" docs="badge-link">
+        <Badge render={<a href="#link" />}>
+          Open Link <ArrowUpRightIcon data-icon="inline-end" />
+        </Badge>
+      </Example>
+      <Example name="Custom Colors" docs="badge-colors">
+        <div className="flex flex-wrap gap-2">
+          <Badge className="bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+            Blue
           </Badge>
+          <Badge className="bg-green-50 text-green-700 dark:bg-green-950 dark:text-green-300">
+            Green
+          </Badge>
+          <Badge className="bg-sky-50 text-sky-700 dark:bg-sky-950 dark:text-sky-300">Sky</Badge>
+          <Badge className="bg-purple-50 text-purple-700 dark:bg-purple-950 dark:text-purple-300">
+            Purple
+          </Badge>
+          <Badge className="bg-red-50 text-red-700 dark:bg-red-950 dark:text-red-300">Red</Badge>
         </div>
       </Example>
-      <Example name="As Link">
+
+      <Example name="Variants As Links">
         <div className="flex flex-wrap items-start gap-2">
-          <Badge render={<a href="#default" />}>
-            Default <ArrowUpRightIcon data-icon="inline-end" />
-          </Badge>
           <Badge variant="secondary" render={<a href="#secondary" />}>
             Secondary
           </Badge>
@@ -72,6 +85,14 @@ export default function BadgePage() {
           </Badge>
           <Badge variant="link" render={<a href="#link" />}>
             Link
+          </Badge>
+        </div>
+      </Example>
+      <Example name="Invalid">
+        <div className="flex flex-wrap items-start gap-2">
+          <Badge aria-invalid>Default</Badge>
+          <Badge variant="outline" aria-invalid>
+            Outline
           </Badge>
         </div>
       </Example>

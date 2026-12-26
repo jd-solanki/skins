@@ -2,11 +2,11 @@
   "slug": "kbd",
   "examples": {
     "compared": [
-      "Default",
-      "Symbols",
+      "Demo",
       "Group",
-      "In Button",
-      "In Tooltip"
+      "Button",
+      "Tooltip",
+      "Input Group"
     ],
     "noCounterpart": {
       "Size": "shadcn/ui's Kbd has one size, Nuxt UI's md.",
@@ -15,10 +15,10 @@
   },
   "modes": {
     "stock": {
-      "states": 14,
+      "states": 18,
       "matchingStates": 0,
-      "checks": 970,
-      "matchingChecks": 488,
+      "checks": 1796,
+      "matchingChecks": 935,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -47,10 +47,10 @@
       ]
     },
     "config": {
-      "states": 14,
+      "states": 18,
       "matchingStates": 0,
-      "checks": 970,
-      "matchingChecks": 736,
+      "checks": 1796,
+      "matchingChecks": 1414,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -65,6 +65,7 @@
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
+        "shadow",
         "textWidth",
         "textX",
         "width",
@@ -72,16 +73,16 @@
       ]
     },
     "skin": {
-      "states": 14,
-      "matchingStates": 14,
-      "checks": 970,
-      "matchingChecks": 970,
+      "states": 18,
+      "matchingStates": 18,
+      "checks": 1796,
+      "matchingChecks": 1796,
       "examplesAtParity": [
-        "Default",
-        "Symbols",
+        "Demo",
         "Group",
-        "In Button",
-        "In Tooltip"
+        "Button",
+        "Tooltip",
+        "Input Group"
       ],
       "differingProperties": []
     }

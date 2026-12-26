@@ -20,7 +20,8 @@ export const select = {
     itemLeadingIcon:
       "self-start text-current group-data-highlighted:not-group-data-disabled:text-accent-foreground",
     itemWrapper: "shrink-0",
-    itemLabel: "overflow-visible text-clip",
+    itemLabel:
+      "flex gap-2 overflow-visible text-clip group-data-highlighted:not-group-data-disabled:**:text-accent-foreground",
     itemTrailing: "pointer-events-none absolute right-2 flex size-4 justify-center",
   },
   variants: {

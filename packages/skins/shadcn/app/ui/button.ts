@@ -6,23 +6,24 @@ export const button = {
   },
   variants: {
     size: {
+      // shadcn/ui trims the padding next to a Kbd marked as an icon. Nuxt UI has only the slot.
       xs: {
-        base: "h-6 gap-1 px-2.5 py-0 text-xs [&>.iconify:not([class*='size-'])]:size-3",
+        base: "h-6 gap-1 px-2.5 py-0 text-xs has-[>kbd:last-child]:pe-2 [&>.iconify:not([class*='size-'])]:size-3",
         leadingIcon: "size-3",
         trailingIcon: "size-3",
       },
       sm: {
-        base: "h-7 gap-1 px-3 py-0 text-sm",
+        base: "h-7 gap-1 px-3 py-0 text-sm has-[>kbd:last-child]:pe-2",
         leadingIcon: "size-4",
         trailingIcon: "size-4",
       },
       md: {
-        base: "h-8 gap-1.5 px-3 py-0 text-sm",
+        base: "h-8 gap-1.5 px-3 py-0 text-sm has-[>kbd:last-child]:pe-2.5",
         leadingIcon: "size-4",
         trailingIcon: "size-4",
       },
       lg: {
-        base: "h-9 gap-1.5 px-4 py-0 text-sm",
+        base: "h-9 gap-1.5 px-4 py-0 text-sm has-[>kbd:last-child]:pe-3",
         leadingIcon: "size-4",
         trailingIcon: "size-4",
       },
