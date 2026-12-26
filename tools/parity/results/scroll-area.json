@@ -1,0 +1,160 @@
+{
+  "slug": "scroll-area",
+  "examples": {
+    "compared": [
+      "Default",
+      "Horizontal",
+      "Nothing To Scroll"
+    ],
+    "noCounterpart": {
+      "Both Directions": "Nuxt UI's ScrollArea scrolls along its `orientation` only."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 7236,
+      "matchingChecks": 6380,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textWidth"
+      ]
+    },
+    "config": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 7236,
+      "matchingChecks": 6606,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textWidth"
+      ]
+    },
+    "skin": {
+      "states": 14,
+      "matchingStates": 2,
+      "checks": 7236,
+      "matchingChecks": 7208,
+      "examplesAtParity": [
+        "Nothing To Scroll"
+      ],
+      "differingProperties": [
+        "count",
+        "outline",
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "scrollbar",
+      "property": "count",
+      "examples": [
+        "Horizontal",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "light scrolled",
+        "light focus",
+        "dark rest",
+        "dark scrolled",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top."
+    },
+    {
+      "part": "thumb",
+      "property": "count",
+      "examples": [
+        "Horizontal",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "light scrolled",
+        "light focus",
+        "dark rest",
+        "dark scrolled",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Nuxt UI's ScrollArea has no scrollbar of its own: it scrolls with the browser's. The app config gives that one shadcn/ui's thumb in Chrome and Safari, but the tool cannot see it, because its headless browser hides native scrollbars. It also takes 10px of room next to the content, where shadcn/ui's lies on top."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Horizontal",
+        "Default"
+      ],
+      "states": [
+        "light rest",
+        "light scrolled",
+        "light focus",
+        "dark rest",
+        "dark scrolled",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1902
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "root",
+      "property": "outline",
+      "examples": [
+        "Horizontal",
+        "Default"
+      ],
+      "states": [
+        "light focus",
+        "dark focus"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "3px solid -1px [208 208 208 / 81 81 81]"
+      },
+      "gap": "The same ring in the same place on another element: shadcn/ui draws it around the element that scrolls inside the root. In Nuxt UI the root itself scrolls."
+    }
+  ]
+}
