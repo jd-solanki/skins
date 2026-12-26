@@ -2,10 +2,11 @@ import type { SkinConfig } from "../../types";
 
 export const chatAttachment = {
   slots: {
-    root: "text-card-foreground transition-colors outline-none focus-within:ring-1 focus-within:ring-ring/30",
+    // A card without a name shows the preview alone, and is narrower.
+    root: "text-start text-card-foreground transition-colors outline-none focus-within:ring-1 focus-within:ring-ring/30 data-[orientation=vertical]:has-[[data-slot=name]:empty]:w-24",
     leading: "bg-muted text-foreground",
     leadingIcon: "only:static",
-    wrapper: "leading-tight",
+    wrapper: "leading-tight has-[>[data-slot=name]:empty:last-child]:hidden",
     name: "max-w-full min-w-0 text-foreground",
     description: "mt-0.5 max-w-full min-w-0 text-muted-foreground",
   },
