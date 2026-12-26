@@ -16,6 +16,8 @@ export default defineNuxtConfig({
     buildDir: `node_modules/.cache/parity/${measuredMode}`,
     nitro: { output: { dir: `.output/${measuredMode}` } },
   }),
+  // Found up front, so the first visit to the date picker page does not reload it.
+  vite: { optimizeDeps: { include: ["chrono-node", "date-fns"] } },
   compatibilityDate: "2026-12-26",
   telemetry: false,
 });
