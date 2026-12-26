@@ -15,6 +15,7 @@ import { chatMessages } from "./ui/chat-messages";
 import { chatReasoning } from "./ui/chat-reasoning";
 import { chatTool } from "./ui/chat-tool";
 import { checkbox } from "./ui/checkbox";
+import { checkboxGroup } from "./ui/checkbox-group";
 import { collapsible } from "./ui/collapsible";
 import { commandPalette } from "./ui/command-palette";
 import { contextMenu } from "./ui/context-menu";
@@ -76,6 +77,7 @@ export default defineAppConfig({
     chatReasoning,
     chatTool,
     checkbox,
+    checkboxGroup,
     collapsible,
     commandPalette,
     contextMenu,
