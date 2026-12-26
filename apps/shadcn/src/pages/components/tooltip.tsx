@@ -2,6 +2,7 @@ import { SaveIcon } from "lucide-react";
 
 import { ComponentPage, Example } from "@/components/example";
 import { Button } from "@/components/ui/button";
+import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 
 const sides = ["left", "top", "bottom", "right"] as const;
@@ -9,7 +10,7 @@ const sides = ["left", "top", "bottom", "right"] as const;
 export default function TooltipPage() {
   return (
     <ComponentPage slug="tooltip">
-      <Example name="Default">
+      <Example name="Demo" docs="tooltip-demo">
         <div className="flex justify-center p-10">
           <Tooltip>
             <TooltipTrigger render={<Button variant="outline" />}>Hover</TooltipTrigger>
@@ -19,7 +20,7 @@ export default function TooltipPage() {
           </Tooltip>
         </div>
       </Example>
-      <Example name="Sides">
+      <Example name="Side" docs="tooltip-sides">
         <div className="flex flex-wrap justify-center gap-2 p-10">
           {sides.map((side) => (
             <Tooltip key={side}>
@@ -33,16 +34,28 @@ export default function TooltipPage() {
           ))}
         </div>
       </Example>
-      <Example name="Icon Button">
+      <Example name="With Keyboard Shortcut" docs="tooltip-keyboard">
         <div className="flex justify-center p-10">
           <Tooltip>
-            <TooltipTrigger
-              render={<Button variant="outline" size="icon-sm" aria-label="Save changes" />}
-            >
+            <TooltipTrigger render={<Button variant="outline" size="icon-sm" />}>
               <SaveIcon />
             </TooltipTrigger>
             <TooltipContent>
-              <p>Save changes</p>
+              Save Changes <Kbd>S</Kbd>
+            </TooltipContent>
+          </Tooltip>
+        </div>
+      </Example>
+      <Example name="Disabled Button" docs="tooltip-disabled">
+        <div className="flex justify-center p-10">
+          <Tooltip>
+            <TooltipTrigger render={<span className="inline-block w-fit" />}>
+              <Button variant="outline" disabled>
+                Disabled
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent>
+              <p>This feature is currently unavailable</p>
             </TooltipContent>
           </Tooltip>
         </div>
@@ -56,20 +69,6 @@ export default function TooltipPage() {
                 Members of this workspace can see the library, but only owners can add new items to
                 it.
               </p>
-            </TooltipContent>
-          </Tooltip>
-        </div>
-      </Example>
-      <Example name="Disabled Button">
-        <div className="flex justify-center p-10">
-          <Tooltip>
-            <TooltipTrigger render={<span className="inline-block w-fit" />}>
-              <Button variant="outline" disabled>
-                Disabled
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>This feature is currently unavailable</p>
             </TooltipContent>
           </Tooltip>
         </div>
