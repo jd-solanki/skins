@@ -3,6 +3,7 @@ import type { SkinConfig } from "../../types";
 export const separator = {
   slots: {
     root: "shrink-0",
+    label: "font-normal text-muted-foreground",
   },
   variants: {
     orientation: {
