@@ -49,12 +49,13 @@ function readLooks(selectors: Record<string, string>): Record<string, ElementLoo
 
   const round = (value: number) => Math.round(value * 100) / 100;
 
-  // Clipped to one pixel, by itself or by an ancestor. The text inside still has its full size.
+  // Clipped to one pixel or to nothing, by itself or by an ancestor. The text inside still has its full size.
   const isScreenReaderOnly = (element: Element | null): boolean => {
     if (!element) return false;
     const rect = element.getBoundingClientRect();
+    const { overflow, clipPath } = getComputedStyle(element);
     const isClipped =
-      rect.width <= 1 && rect.height <= 1 && getComputedStyle(element).overflow === "hidden";
+      clipPath === "inset(50%)" || (rect.width <= 1 && rect.height <= 1 && overflow === "hidden");
     return isClipped || isScreenReaderOnly(element.parentElement);
   };
 

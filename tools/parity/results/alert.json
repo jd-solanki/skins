@@ -2,22 +2,24 @@
   "slug": "alert",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
+      "Basic",
       "Destructive",
-      "Without Icon",
+      "Action",
+      "Custom Colors",
       "Title Only",
       "Description Only",
       "With Link",
-      "Action"
+      "Action With Icon"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 44,
+      "states": 48,
       "matchingStates": 0,
-      "checks": 10424,
-      "matchingChecks": 6301,
+      "checks": 9234,
+      "matchingChecks": 5609,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -49,10 +51,10 @@
       ]
     },
     "config": {
-      "states": 44,
+      "states": 48,
       "matchingStates": 0,
-      "checks": 10424,
-      "matchingChecks": 8825,
+      "checks": 9234,
+      "matchingChecks": 7796,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -76,58 +78,24 @@
       ]
     },
     "skin": {
-      "states": 44,
-      "matchingStates": 22,
-      "checks": 10424,
-      "matchingChecks": 10424,
+      "states": 48,
+      "matchingStates": 48,
+      "checks": 9234,
+      "matchingChecks": 9234,
       "examplesAtParity": [
-        "Default",
-        "Without Icon",
+        "Demo",
+        "Basic",
+        "Destructive",
+        "Action",
+        "Custom Colors",
         "Title Only",
         "Description Only",
-        "Action"
+        "With Link",
+        "Action With Icon"
       ],
-      "differingProperties": [
-        "pixels"
-      ]
+      "differingProperties": []
     }
   },
   "beyondAppConfig": [],
-  "remaining": [
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Destructive",
-        "With Link"
-      ],
-      "states": [
-        "light rest",
-        "light hover link 0",
-        "light press link 0",
-        "light focus link 0",
-        "light hover link 1",
-        "light press link 1",
-        "light focus link 1",
-        "light hover link 2",
-        "light press link 2",
-        "light focus link 2",
-        "dark rest",
-        "dark hover link 0",
-        "dark press link 0",
-        "dark focus link 0",
-        "dark hover link 1",
-        "dark press link 1",
-        "dark focus link 1",
-        "dark hover link 2",
-        "dark press link 2",
-        "dark focus link 2"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 2
-      },
-      "gap": "Two pixels of the circle-alert icon are shaded differently: Nuxt UI draws an icon as a mask, shadcn/ui as an SVG. The app config cannot change the icon's drawing."
-    }
-  ]
+  "remaining": []
 }

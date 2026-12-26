@@ -18,13 +18,4 @@ export default defineParity({
     },
   },
   interactive: ["link", "button"],
-  gaps: [
-    {
-      examples: ["Destructive", "With Link"],
-      parts: ["screenshot"],
-      properties: ["pixels"],
-      reason:
-        "Two pixels of the circle-alert icon are shaded differently: Nuxt UI draws an icon as a mask, shadcn/ui as an SVG. The app config cannot change the icon's drawing.",
-    },
-  ],
 });

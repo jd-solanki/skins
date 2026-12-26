@@ -16,6 +16,8 @@ export const avatarGroup = {
       md: { base: "-me-2 ring-2" },
       lg: { base: "-me-2 ring-2" },
       xl: { base: "-me-2 ring-2" },
+      "2xl": { base: "-me-2 ring-2" },
+      "3xl": { base: "-me-2 ring-2" },
     },
   },
 } satisfies SkinConfig["avatarGroup"];

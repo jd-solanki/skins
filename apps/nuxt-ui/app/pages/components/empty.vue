@@ -1,29 +1,36 @@
 <template>
   <ComponentPage slug="empty">
-    <Example name="Default">
+    <Example name="Demo" docs="empty-demo">
       <UEmpty
-        icon="i-lucide-folder-code"
+        icon="i-tabler-folder-code"
         title="No Projects Yet"
         description="You haven't created any projects yet. Get started by creating your first project."
         :actions="[
           { label: 'Create Project' },
           { label: 'Import Project', color: 'neutral', variant: 'outline' },
         ]"
-      />
+      >
+        <template #footer>
+          <UButton variant="link" to="#" class="text-muted-foreground" size="sm">
+            Learn More <UIcon name="i-lucide-arrow-up-right" />
+          </UButton>
+        </template>
+      </UEmpty>
     </Example>
-    <Example name="Outline">
+    <Example name="Outline" docs="empty-outline">
       <UEmpty
         variant="outline"
-        icon="i-lucide-cloud"
+        icon="i-tabler-cloud"
         title="Cloud Storage Empty"
         description="Upload files to your cloud storage to access them anywhere."
         :actions="[{ label: 'Upload Files', color: 'neutral', variant: 'outline', size: 'sm' }]"
       />
     </Example>
-    <Example name="Background">
+    <Example name="Background" docs="empty-background">
       <UEmpty
+        class="h-full"
         variant="soft"
-        icon="i-lucide-bell"
+        icon="i-tabler-bell"
         title="No Notifications"
         description="You're all caught up. New notifications will appear here."
         :actions="[
@@ -34,15 +41,52 @@
             variant: 'outline',
           },
         ]"
+        :ui="{ description: 'max-w-xs text-pretty' }"
       />
     </Example>
-    <Example name="Avatar">
+    <Example name="Avatar" docs="empty-avatar">
       <UEmpty
-        :avatar="{ alt: 'Lea Ross' }"
+        :avatar="{
+          src: 'https://github.com/shadcn.png',
+          text: 'LR',
+          ui: { image: 'grayscale' },
+        }"
         title="User Offline"
         description="This user is currently offline. You can leave a message to notify them or try again later."
         :actions="[{ label: 'Leave Message', size: 'sm' }]"
       />
+    </Example>
+    <Example name="Avatar Group" docs="empty-avatar-group">
+      <UEmpty
+        title="No Team Members"
+        description="Invite your team to collaborate on this project."
+      >
+        <template #leading>
+          <UAvatarGroup size="3xl" class="*:grayscale">
+            <UAvatar src="https://github.com/shadcn.png" alt="@shadcn" text="CN" />
+            <UAvatar src="https://github.com/maxleiter.png" alt="@maxleiter" text="LR" />
+            <UAvatar src="https://github.com/evilrabbit.png" alt="@evilrabbit" text="ER" />
+          </UAvatarGroup>
+        </template>
+        <template #actions>
+          <UButton size="sm"><UIcon name="i-lucide-plus" /> Invite Members</UButton>
+        </template>
+      </UEmpty>
+    </Example>
+    <Example name="InputGroup" docs="empty-input-group">
+      <UEmpty
+        title="404 - Not Found"
+        description="The page you're looking for doesn't exist. Try searching for what you need below."
+      >
+        <template #body>
+          <UInput class="sm:w-3/4" icon="i-lucide-search" placeholder="Try searching for pages...">
+            <template #trailing><UKbd value="/" /></template>
+          </UInput>
+        </template>
+        <template #footer>
+          <p>Need help? <a href="#">Contact support</a></p>
+        </template>
+      </UEmpty>
     </Example>
     <Example name="Loading">
       <UEmpty
@@ -57,9 +101,6 @@
           The page does not exist. Need help? <a href="#support">Contact support</a>
         </template>
       </UEmpty>
-    </Example>
-    <Example name="Text Only">
-      <UEmpty title="No results" description="Try another search." />
     </Example>
   </ComponentPage>
 </template>
