@@ -1,0 +1,94 @@
+{
+  "slug": "context-menu",
+  "examples": {
+    "compared": [
+      "Default",
+      "Icons",
+      "Shortcuts",
+      "Checkboxes",
+      "Submenu"
+    ],
+    "noCounterpart": {
+      "Radio Group": "Nuxt UI's menu has no radio item. Checkbox items with one checked stand in for it.",
+      "Side": "Nuxt UI's context menu has no side option: it opens to the right of the pointer, or to the left when there is no room."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 90,
+      "matchingStates": 0,
+      "checks": 13716,
+      "matchingChecks": 8175,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "letterSpacing",
+        "lineHeight",
+        "opacity",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 90,
+      "matchingStates": 0,
+      "checks": 13716,
+      "matchingChecks": 10415,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 90,
+      "matchingStates": 90,
+      "checks": 13716,
+      "matchingChecks": 13716,
+      "examplesAtParity": [
+        "Default",
+        "Icons",
+        "Shortcuts",
+        "Checkboxes",
+        "Submenu"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
