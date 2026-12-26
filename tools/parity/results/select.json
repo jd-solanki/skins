@@ -1,0 +1,411 @@
+{
+  "slug": "select",
+  "examples": {
+    "compared": [
+      "Default",
+      "With Value",
+      "Size",
+      "Groups",
+      "With Icon",
+      "Below Trigger",
+      "Scrollable",
+      "Long Text",
+      "Disabled",
+      "Invalid"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 126,
+      "matchingStates": 0,
+      "checks": 27686,
+      "matchingChecks": 17427,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 126,
+      "matchingStates": 0,
+      "checks": 27686,
+      "matchingChecks": 22340,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "height",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "skin": {
+      "states": 126,
+      "matchingStates": 118,
+      "checks": 27686,
+      "matchingChecks": 27468,
+      "examplesAtParity": [
+        "Default",
+        "With Value",
+        "Size",
+        "Groups",
+        "Below Trigger",
+        "Long Text",
+        "Disabled",
+        "Invalid"
+      ],
+      "differingProperties": [
+        "height",
+        "pixels",
+        "textX",
+        "textY",
+        "x",
+        "y"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "The scroll arrows of a long menu, drawn as pseudo-elements by the scroll-arrows utility, because Nuxt UI renders none. They show only in browsers with scroll-state container queries, and hovering them does not scroll."
+  ],
+  "remaining": [
+    {
+      "part": "content",
+      "property": "height",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light press trigger 0",
+        "light open",
+        "light open, scrolled to the end",
+        "dark press trigger 0",
+        "dark open",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": 687,
+        "skinned": 722
+      },
+      "gap": "Base UI caps a menu over the trigger at the space below the trigger, which its script measures. Reka UI lets the menu run to the window's edge and gives CSS no such measurement in this position."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Scrollable",
+        "With Icon"
+      ],
+      "states": [
+        "light press trigger 0",
+        "light open",
+        "light open, scrolled to the end",
+        "light reopened on the second item",
+        "dark reopened on the second item",
+        "dark press trigger 0",
+        "dark open",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 3740
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "content",
+      "property": "y",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": 36,
+        "skinned": 10
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": -550,
+        "skinned": -519
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "item",
+      "property": "y",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": -557,
+        "skinned": -526
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "item",
+      "property": "textY",
+      "examples": [
+        "Scrollable"
+      ],
+      "states": [
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end"
+      ],
+      "sample": {
+        "reference": -550,
+        "skinned": -519
+      },
+      "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
+    },
+    {
+      "part": "content",
+      "property": "x",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 40,
+        "skinned": 41
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "content",
+      "property": "y",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 76,
+        "skinned": 10
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "content",
+      "property": "textX",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 76,
+        "skinned": 77
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 87,
+        "skinned": 21
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "item",
+      "property": "x",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 44,
+        "skinned": 45
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "item",
+      "property": "y",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 80,
+        "skinned": 14
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "item",
+      "property": "textX",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 76,
+        "skinned": 77
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "item",
+      "property": "textY",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 87,
+        "skinned": 21
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "itemIcon",
+      "property": "x",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 52,
+        "skinned": 53
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "itemIcon",
+      "property": "y",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 86,
+        "skinned": 20
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "check",
+      "property": "x",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 204,
+        "skinned": 205
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    },
+    {
+      "part": "check",
+      "property": "y",
+      "examples": [
+        "With Icon"
+      ],
+      "states": [
+        "light reopened on the second item",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 120,
+        "skinned": 54
+      },
+      "gap": "When less than 100px of a menu fits over a trigger near the window's edge, Base UI's script moves the menu below the trigger. Reka UI's script always keeps it over the trigger, and a skin cannot tell when to switch."
+    }
+  ]
+}
