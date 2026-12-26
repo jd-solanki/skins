@@ -2,30 +2,30 @@
   "slug": "table",
   "examples": {
     "compared": [
-      "Default",
-      "Caption",
+      "Demo",
       "Footer",
-      "Selected",
       "Actions",
+      "Selected",
       "Empty",
       "Scrollable"
     ],
     "noCounterpart": {
-      "Footer Spanning Columns": "Nuxt UI's Table sets a column span on body cells only.",
       "Sticky Header": "shadcn/ui's Table has no sticky header.",
       "Loading": "shadcn/ui's Table has no loading state."
     }
   },
   "modes": {
     "stock": {
-      "states": 154,
+      "states": 66,
       "matchingStates": 0,
-      "checks": 106496,
-      "matchingChecks": 75660,
+      "checks": 52100,
+      "matchingChecks": 36522,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
         "border-bottom",
+        "border-left",
+        "border-right",
         "border-top",
         "color",
         "fontFamily",
@@ -40,6 +40,7 @@
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
+        "shadow",
         "textDecoration",
         "textHeight",
         "textWidth",
@@ -51,19 +52,22 @@
       ]
     },
     "config": {
-      "states": 154,
+      "states": 66,
       "matchingStates": 0,
-      "checks": 106496,
-      "matchingChecks": 93952,
+      "checks": 52100,
+      "matchingChecks": 45866,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
         "border-bottom",
+        "border-left",
+        "border-right",
         "border-top",
         "color",
         "fontFamily",
         "outline",
         "pixels",
+        "shadow",
         "textWidth",
         "textX",
         "width",
@@ -71,22 +75,69 @@
       ]
     },
     "skin": {
-      "states": 154,
-      "matchingStates": 154,
-      "checks": 106496,
-      "matchingChecks": 106496,
+      "states": 66,
+      "matchingStates": 42,
+      "checks": 52100,
+      "matchingChecks": 52082,
       "examplesAtParity": [
-        "Default",
-        "Caption",
-        "Footer",
         "Selected",
-        "Actions",
         "Empty",
         "Scrollable"
       ],
-      "differingProperties": []
+      "differingProperties": [
+        "pixels",
+        "width"
+      ]
     }
   },
   "beyondAppConfig": [],
-  "remaining": []
+  "remaining": [
+    {
+      "part": "footerLabel",
+      "property": "width",
+      "examples": [
+        "Demo",
+        "Footer"
+      ],
+      "states": [
+        "light rest",
+        "light hover container 0",
+        "light press container 0",
+        "light row hover",
+        "light header hover",
+        "light footer hover",
+        "dark rest",
+        "dark hover container 0",
+        "dark press container 0",
+        "dark row hover",
+        "dark header hover",
+        "dark footer hover"
+      ],
+      "sample": {
+        "reference": 669.67,
+        "skinned": 100
+      },
+      "gap": "Not visible. The docs stretch the footer's first cell over three columns. Nuxt UI's Table sets a column span on body cells only, so its footer has an empty cell for each column."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Actions"
+      ],
+      "states": [
+        "light press action 0",
+        "light press action 1",
+        "light press action 2",
+        "dark press action 0",
+        "dark press action 1",
+        "dark press action 2"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2642
+      },
+      "gap": "shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when."
+    }
+  ]
 }
