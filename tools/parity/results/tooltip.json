@@ -1,0 +1,89 @@
+{
+  "slug": "tooltip",
+  "examples": {
+    "compared": [
+      "Default",
+      "Sides",
+      "Icon Button",
+      "Long Text",
+      "Disabled Button"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 40,
+      "matchingStates": 0,
+      "checks": 4560,
+      "matchingChecks": 2556,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "count",
+        "fontFamily",
+        "height",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 40,
+      "matchingStates": 0,
+      "checks": 5100,
+      "matchingChecks": 4250,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 40,
+      "matchingStates": 40,
+      "checks": 5100,
+      "matchingChecks": 5100,
+      "examplesAtParity": [
+        "Default",
+        "Sides",
+        "Icon Button",
+        "Long Text",
+        "Disabled Button"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
