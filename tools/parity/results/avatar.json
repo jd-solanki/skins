@@ -1,0 +1,289 @@
+{
+  "slug": "avatar",
+  "examples": {
+    "compared": [
+      "Image",
+      "Fallback",
+      "Size",
+      "Badge",
+      "Badge with Icon",
+      "Group",
+      "Group with Badge",
+      "Group Count",
+      "Group Count with Icon"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 18,
+      "matchingStates": 0,
+      "checks": 5592,
+      "matchingChecks": 3737,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "count",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 18,
+      "matchingStates": 1,
+      "checks": 5616,
+      "matchingChecks": 5251,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "lineHeight",
+        "pixels",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY"
+      ]
+    },
+    "skin": {
+      "states": 18,
+      "matchingStates": 14,
+      "checks": 5616,
+      "matchingChecks": 5592,
+      "examplesAtParity": [
+        "Image",
+        "Fallback",
+        "Size",
+        "Badge",
+        "Badge with Icon",
+        "Group",
+        "Group with Badge"
+      ],
+      "differingProperties": [
+        "fontSize",
+        "lineHeight",
+        "pixels",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group Count with Icon"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2
+      },
+      "gap": "Two pixels of the plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
+    },
+    {
+      "part": "group",
+      "property": "textY",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 43,
+        "skinned": 44
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "group",
+      "property": "textWidth",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 48.22,
+        "skinned": 46.97
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "group",
+      "property": "textHeight",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 17,
+        "skinned": 15
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "shadow",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 2px [255 255 255 / 255 255 255]",
+        "skinned": "none"
+      },
+      "gap": "Not visible by itself: Nuxt UI's count is an avatar with a fallback inside, so the ring is on the avatar around the measured text."
+    },
+    {
+      "part": "count",
+      "property": "textX",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 75.33,
+        "skinned": 76.56
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "textY",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 43,
+        "skinned": 44
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "textWidth",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 17.34,
+        "skinned": 14.86
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "textHeight",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 17,
+        "skinned": 15
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "fontSize",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "14px",
+        "skinned": "12px"
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "count",
+      "property": "lineHeight",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": "20px",
+        "skinned": "16px"
+      },
+      "gap": "AvatarGroup renders its count as an avatar with fallback text and nothing to tell the two apart. The smallest avatar has smaller text, so its count has too; shadcn/ui keeps the count at one text size."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group Count"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 242
+      },
+      "gap": "For the same reason the count gets the avatar's faint border, which shadcn/ui's count does not have. A selector for the count would also take the border off a real avatar in the last place."
+    }
+  ]
+}
