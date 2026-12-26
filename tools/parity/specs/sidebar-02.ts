@@ -8,7 +8,7 @@ import {
   versionSwitcherGaps,
   versionSwitcherParts,
   versionSwitcherStates,
-} from "../src/sidebar-block.ts";
+} from "../src/plain-sidebar-block.ts";
 import { defineParity } from "../src/spec.ts";
 
 const parts = {

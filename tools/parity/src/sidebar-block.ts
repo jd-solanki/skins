@@ -1,80 +1,152 @@
-import type { CustomState, Gap, PartSelectors, PixelsOnly, StateContext } from "./spec.ts";
+import sidebar from "../specs/sidebar.ts";
+import type { AppName, CustomState, Gap, PixelsOnly, StateContext } from "./spec.ts";
 
-/** What the blocks with one sidebar beside a page share. A block adds the parts only it has. */
-export const sidebarBlockParts = {
-  container: { reference: '[data-slot="sidebar-container"]', skinned: '[data-slot="container"]' },
-  panel: { reference: '[data-slot="sidebar-inner"]', skinned: '[data-slot="inner"]' },
-  header: { reference: '[data-slot="sidebar-header"]', skinned: '[data-slot="header"]' },
-  body: { reference: '[data-slot="sidebar-content"]', skinned: '[data-slot="body"]' },
-  // By `data-sidebar`, because a menu around the button replaces its `data-slot`.
+const { panel, footer, label, chevron, subMenu, subButton, menu, menuItem, tooltip, rail } =
+  sidebar.parts;
+
+/** What the pages of the sidebar blocks have in common. A spec picks the parts its block has. */
+export const parts = {
+  container: {
+    reference: '[data-slot="sidebar-container"]',
+    skinned: 'aside > [data-slot="container"]',
+  },
+  panel,
+  header: {
+    reference: '[data-slot="sidebar-header"]',
+    skinned: '[data-slot="inner"] > [data-slot="header"]',
+  },
+  body: {
+    reference: '[data-slot="sidebar-content"]',
+    skinned: '[data-slot="inner"] > [data-slot="body"]',
+  },
+  footer,
+  label,
+  chevron,
+  // Nuxt UI's toggle, or the buttons a block puts in it.
+  action: {
+    reference: '[data-sidebar="menu-action"]',
+    skinned:
+      '[data-slot="linkTrailing"][aria-expanded]:not(:has(> [data-slot="base"])), [data-slot="linkTrailing"] > [data-slot="base"]',
+  },
+  subMenu,
+  subButton,
+  menu,
+  menuItem,
+  tooltip,
+  rail,
+  // Only inside the sidebar: the links of a breadcrumb have the same slot name.
   menuButton: {
     reference: '[data-sidebar="menu-button"]',
     skinned:
-      '[data-slot="link"]:not([data-slot="childList"] *, main *), [data-slot="header"] > [data-slot="base"]',
+      'aside [data-slot="link"]:not([data-slot="childList"] *), aside :is([data-slot="header"], [data-slot="footer"], li) > [data-slot="base"]',
   },
-  logo: { reference: ".bg-sidebar-primary", skinned: ".bg-sidebar-primary" },
-  inset: { reference: "main", skinned: "main" },
+  icon: {
+    reference: '[data-sidebar="content"] [data-sidebar="menu-button"] > svg:first-child',
+    skinned: '[data-slot="body"] [data-slot="linkLeadingIcon"]',
+  },
+  logo: {
+    reference: ".aspect-square.bg-sidebar-primary",
+    skinned: ".aspect-square.bg-sidebar-primary",
+  },
+  avatar: { reference: '[data-slot="avatar"]', skinned: 'span[data-slot="root"]:has(> img)' },
+  main: { reference: '[data-slot="sidebar-inset"]', skinned: "[data-example] main" },
   pageHeader: { reference: "main > header", skinned: "main > header" },
-  trigger: { reference: "main button", skinned: "main button" },
-  separator: { reference: 'main [data-slot="separator"]', skinned: 'main [data-slot="border"]' },
+  trigger: {
+    reference: '[data-slot="sidebar-trigger"]',
+    skinned: 'main [aria-label="Toggle Sidebar"]',
+  },
+  divider: {
+    reference: 'main > header [data-slot="separator"]',
+    skinned: 'main > header [data-slot="border"]',
+  },
   breadcrumbLink: {
-    reference: 'main [data-slot="breadcrumb-link"]',
-    skinned: 'main a[data-slot="link"]',
+    reference: '[data-slot="breadcrumb-link"]',
+    skinned: 'main ol a[data-slot="link"]',
   },
   breadcrumbPage: {
-    reference: 'main [data-slot="breadcrumb-page"]',
-    skinned: 'main li:last-child [data-slot="link"]',
+    reference: '[data-slot="breadcrumb-page"]',
+    skinned: 'main ol li:last-child [data-slot="link"]',
   },
   breadcrumbSeparator: {
-    reference: 'main [data-slot="breadcrumb-separator"] svg',
-    skinned: 'main [data-slot="separatorIcon"]',
+    reference: '[data-slot="breadcrumb-separator"] svg',
+    skinned: '[data-slot="separatorIcon"]',
   },
-  placeholder: { reference: "main .bg-muted\\/50", skinned: "main .bg-muted\\/50" },
-} satisfies Record<string, PartSelectors>;
-
-export const submenuParts = {
-  subMenu: { reference: '[data-slot="sidebar-menu-sub"]', skinned: '[data-slot="childList"]' },
-  subButton: {
-    reference: '[data-slot="sidebar-menu-sub-button"]',
-    skinned: '[data-slot="childList"] [data-slot="link"]',
+  placeholder: {
+    reference: "main > div [class*='bg-muted/50']",
+    skinned: "main > div [class*='bg-muted/50']",
   },
-} satisfies Record<string, PartSelectors>;
+} as const;
 
-export const searchParts = {
-  search: { reference: '[data-slot="sidebar-input"]', skinned: "#search" },
-  searchIcon: { reference: "form svg", skinned: "form .iconify" },
-} satisfies Record<string, PartSelectors>;
+/** For a spec with a breadcrumb whose first page hides on phones. */
+export const breadcrumbLinkBox: PixelsOnly = {
+  parts: ["breadcrumbLink"],
+  properties: ["y", "height"],
+  reason:
+    "The block shows the first item of its breadcrumb with `md:block`, which leaves shadcn/ui's link inline and its box 17px high. Nuxt UI's link is a flex box of 20px around the same text.",
+};
 
-const element = ({ app, page }: StateContext, part: PartSelectors, index: number) =>
-  page.locator(part[app]).nth(index);
+export const collapsedText: Gap = {
+  states: ["collapsed"],
+  parts: ["container", "panel", "body", "menuButton"],
+  properties: [
+    "textX",
+    "textY",
+    "textWidth",
+    "textHeight",
+    "color",
+    "fontFamily",
+    "fontSize",
+    "fontWeight",
+    "lineHeight",
+    "letterSpacing",
+    "textDecoration",
+  ],
+  reason:
+    "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.",
+};
 
-/** Hover, press and focus of one element, because a sidebar has too many to visit them all. */
-export function sweepOne(
-  block: string,
-  name: string,
-  part: PartSelectors,
+/** For the state in which the pointer is still on the button that opened a menu. */
+export const openedByPointer = (states: readonly string[], ...triggerParts: string[]): Gap => ({
+  states,
+  parts: [...triggerParts, "screenshot"],
+  properties: ["color", "background", "pixels"],
+  reason:
+    "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves.",
+});
+
+export type SidebarPart = keyof typeof parts;
+
+export function pickParts<Name extends SidebarPart>(...names: Name[]) {
+  return Object.fromEntries(names.map((name) => [name, parts[name]])) as Pick<typeof parts, Name>;
+}
+
+export const element = ({ app, page }: StateContext, part: SidebarPart, index = 0) =>
+  page.locator(parts[part][app]).nth(index);
+
+export const toggleSidebar = (context: StateContext) => element(context, "trigger").click();
+
+/** Hover and keyboard focus of one element. */
+export function hoverAndFocus(
+  example: string,
+  part: SidebarPart,
   index = 0,
+  prepare: (context: StateContext) => Promise<unknown> = async () => {},
 ): CustomState[] {
-  const examples = [block];
   return [
     {
-      name: `hover ${name} ${index}`,
-      examples,
-      enter: (context) => element(context, part, index).hover(),
-    },
-    {
-      name: `press ${name} ${index}`,
-      examples,
+      name: `hover ${part} ${index}`,
+      examples: [example],
       enter: async (context) => {
+        await prepare(context);
         await element(context, part, index).hover();
-        await context.page.mouse.down();
       },
     },
     {
-      name: `focus ${name} ${index}`,
-      examples,
+      name: `focus ${part} ${index}`,
+      examples: [example],
       enter: async (context) => {
-        // A key press first makes the browser treat the focus as keyboard focus.
+        await prepare(context);
+        // A key press makes the browser show keyboard focus.
         await context.page.keyboard.press("Shift");
         await element(context, part, index).focus();
       },
@@ -82,76 +154,29 @@ export function sweepOne(
   ];
 }
 
-export function clickOne(block: string, name: string, part: PartSelectors, index = 0): CustomState {
-  return {
-    name,
-    examples: [block],
-    enter: async (context) => {
-      await element(context, part, index).click();
-      // Away from what was clicked, so the state shows no hover.
-      await context.page.mouse.move(0, 799);
-    },
-  };
-}
-
-export const collapse = (block: string) => clickOne(block, "collapsed", sidebarBlockParts.trigger);
-
-const versionMenu = {
-  menu: { reference: '[role="menu"]', skinned: '[role="menu"]' },
-  version: { reference: '[role="menuitem"]', skinned: '[role="menuitem"]' },
-  versionCheck: { reference: '[role="menuitem"] svg', skinned: '[role="menuitem"] .iconify' },
-} satisfies Record<string, PartSelectors>;
-
-/** The version switcher of the first two blocks. */
-export const versionSwitcherParts = {
-  ...versionMenu,
-  chevrons: {
-    reference: '[data-slot="sidebar-header"] .lucide-chevrons-up-down',
-    skinned: '[data-slot="header"] [data-slot="trailingIcon"]',
-  },
-} satisfies Record<string, PartSelectors>;
-
-export function versionSwitcherStates(block: string): CustomState[] {
+/** Opens the menu of one element, then moves the pointer onto one of its items. `name` is one word, so a gap can point at it. */
+export function openMenu(
+  example: string,
+  name: string,
+  trigger: { part: SidebarPart } & Record<AppName, number>,
+  hoveredItem = 0,
+): CustomState[] {
   const open = async (context: StateContext) => {
-    await element(context, sidebarBlockParts.menuButton, 0).click();
-    await element(context, versionMenu.menu, 0).waitFor();
+    const target = element(context, trigger.part, trigger[context.app]);
+    // A menu action shows on hover.
+    await target.hover({ force: true });
+    await target.click();
+    await element(context, "menu").waitFor();
   };
-  const [hover, , focus] = sweepOne(block, "switcher", sidebarBlockParts.menuButton);
   return [
-    hover!,
-    focus!,
-    { name: "version menu", examples: [block], enter: open },
+    { name: `opened ${name}`, examples: [example], enter: open },
     {
-      name: "hovered version",
-      examples: [block],
+      name: `opened ${name} with-hovered-item`,
+      examples: [example],
       enter: async (context) => {
         await open(context);
-        await element(context, versionMenu.version, 1).hover();
+        await element(context, "menuItem", hoveredItem).hover();
       },
     },
   ];
 }
-
-export const breadcrumbLinkBox: PixelsOnly = {
-  parts: ["breadcrumbLink"],
-  properties: ["y", "height"],
-  reason:
-    "The link of the breadcrumb. The block shows its item with `md:block`, which leaves shadcn/ui's link inline, so its box is as tall as the letters (17px). Nuxt UI's link is a flex box, as tall as the line (20px). The text is at the same place, and only the focus outline shows the box.",
-};
-
-export const versionSwitcherGaps: readonly Gap[] = [
-  {
-    states: ["hovered"],
-    parts: ["menuButton", "chevrons", "screenshot"],
-    properties: ["background", "color", "pixels"],
-    reason:
-      "The button of the open version menu. The block highlights it with `data-open`, which Base UI never sets on the trigger of a menu, so shadcn/ui's is plain once the pointer leaves it. Nuxt UI's stays highlighted.",
-  },
-  {
-    states: ["light"],
-    parts: ["screenshot"],
-    properties: ["pixels"],
-    reason:
-      'A few pixels on the edge of the first "1" in "v1.0.1". React renders the "v" and the number as two texts, Vue as one, and the browser rounds where each one starts.',
-  },
-];

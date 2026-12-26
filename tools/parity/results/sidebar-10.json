@@ -1,0 +1,164 @@
+{
+  "slug": "sidebar-10",
+  "examples": {
+    "compared": [
+      "sidebar-10"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 34,
+      "matchingStates": 0,
+      "checks": 59384,
+      "matchingChecks": 35172,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 34,
+      "matchingStates": 0,
+      "checks": 59384,
+      "matchingChecks": 50161,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "width"
+      ]
+    },
+    "skin": {
+      "states": 34,
+      "matchingStates": 29,
+      "checks": 59384,
+      "matchingChecks": 59381,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "color",
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui sets the text size of a group around its menu, Nuxt UI on each link. The text itself is the same."
+  ],
+  "remaining": [
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "sidebar-10"
+      ],
+      "states": [
+        "light opened team-menu"
+      ],
+      "sample": {
+        "reference": "[23 23 23 / 23 23 23]",
+        "skinned": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-10"
+      ],
+      "states": [
+        "light opened team-menu"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 93
+      },
+      "gap": "The button under the pointer that opened its menu. Nuxt UI turns off pointer events on the page while a menu is open, so its button is not hovered, and shadcn/ui's is. Only the `modal` prop changes that, and it also changes how the menu behaves."
+    },
+    {
+      "part": "menuButton",
+      "property": "background",
+      "examples": [
+        "sidebar-10"
+      ],
+      "states": [
+        "light opened team-menu with-hovered-item",
+        "dark opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": "[255 255 255 / 0 0 0]",
+        "skinned": "[245 245 245 / 245 245 245]"
+      },
+      "gap": "The button of the open team menu. The skin keeps the background of an open ghost button. Most sidebar blocks of shadcn/ui ask for it with a class, but this one does not, and an app config cannot tell the two apart."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-10"
+      ],
+      "states": [
+        "light workspace open",
+        "dark workspace open"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 19
+      },
+      "gap": "The chevron of the open workspace. The block turns it with `data-open`, which Base UI never sets on the button of a Collapsible, so shadcn/ui's keeps pointing right. Nuxt UI's turns."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "sidebar-10"
+      ],
+      "states": [
+        "dark opened team-menu with-hovered-item"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 3239
+      },
+      "gap": "The button of the open team menu. The skin keeps the background of an open ghost button. Most sidebar blocks of shadcn/ui ask for it with a class, but this one does not, and an app config cannot tell the two apart."
+    }
+  ]
+}

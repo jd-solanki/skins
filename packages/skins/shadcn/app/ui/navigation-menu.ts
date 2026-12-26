@@ -50,9 +50,9 @@ export const navigationMenu = {
         // shadcn/ui trims the start for a first icon, and counts one that only follows the text.
         link: "h-8 rounded-xl px-3 py-2 font-normal focus-visible:ring-sidebar-ring has-[>.iconify:first-child]:ps-2.5 has-[>[data-slot=linkLabel]:first-child+[data-slot=linkTrailing]:not([aria-expanded])>[data-slot=linkTrailingIcon]:last-child]:ps-2.5 has-[>[data-slot=linkLeadingChip]:first-child]:ps-2.5 has-[>[data-slot=linkTrailing]:not([aria-expanded])>[data-slot=linkTrailingIcon]:last-child]:pe-2.5",
         // shadcn/ui's menu action: a button in the trailing slot, or the toggle Nuxt UI puts there
-        // when an item has both a link and children.
+        // when an item has both a link and children. Buttons inside that toggle light up on their own.
         linkTrailing:
-          "aria-[expanded]:-me-2 aria-[expanded]:size-5 aria-[expanded]:justify-center aria-[expanded]:rounded-xl aria-[expanded]:hover:bg-sidebar-accent aria-[expanded]:hover:text-sidebar-accent-foreground has-[>[data-slot=base]]:-me-2 [&>[data-slot=base]]:size-5 [&>[data-slot=base]]:rounded-xl [&>[data-slot=base]]:border-0 [&>[data-slot=base]]:p-0 [&>[data-slot=base]]:text-inherit [&>[data-slot=base]]:hover:bg-sidebar-accent [&>[data-slot=base]]:hover:text-sidebar-accent-foreground [&>[data-slot=base]]:focus-visible:ring-sidebar-ring [&>[data-slot=base]]:active:translate-y-0",
+          "aria-[expanded]:-me-2 aria-[expanded]:size-5 aria-[expanded]:justify-center aria-[expanded]:rounded-xl aria-[expanded]:not-has-[>[data-slot=base]]:hover:bg-sidebar-accent aria-[expanded]:not-has-[>[data-slot=base]]:hover:text-sidebar-accent-foreground has-[>[data-slot=base]]:-me-2 [&>[data-slot=base]]:size-5 [&>[data-slot=base]]:rounded-xl [&>[data-slot=base]]:border-0 [&>[data-slot=base]]:p-0 [&>[data-slot=base]]:text-inherit [&>[data-slot=base]]:hover:bg-sidebar-accent [&>[data-slot=base]]:hover:text-sidebar-accent-foreground [&>[data-slot=base]]:focus-visible:ring-sidebar-ring [&>[data-slot=base]]:active:translate-y-0",
         linkTrailingIcon: "size-4",
         // Only the default badge gives up its box. One with a colour of its own keeps it.
         linkTrailingBadge:

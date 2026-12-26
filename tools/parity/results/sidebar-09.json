@@ -1,0 +1,238 @@
+{
+  "slug": "sidebar-09",
+  "examples": {
+    "compared": [
+      "sidebar-09"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 24,
+      "matchingStates": 0,
+      "checks": 34082,
+      "matchingChecks": 24260,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "fontWeight",
+        "height",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 24,
+      "matchingStates": 0,
+      "checks": 34487,
+      "matchingChecks": 28997,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 24,
+      "matchingStates": 22,
+      "checks": 34918,
+      "matchingChecks": 34864,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "pixelsOnly": [
+    "The block shows the first item of its breadcrumb with `md:block`, which leaves shadcn/ui's link inline and its box 17px high. Nuxt UI's link is a flex box of 20px around the same text.",
+    "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.",
+    "The border between the two inner sidebars. Nuxt UI draws it on the element around the panel, shadcn/ui on the panel itself."
+  ],
+  "remaining": [
+    {
+      "part": "header",
+      "property": "width",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 292,
+        "skinned": 256
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "header",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 220,
+        "skinned": 184
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "body",
+      "property": "width",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 292,
+        "skinned": 256
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "switchLabel",
+      "property": "x",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 228.56,
+        "skinned": 192.56
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "switchLabel",
+      "property": "textX",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 228.56,
+        "skinned": 192.56
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "switch",
+      "property": "x",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 293,
+        "skinned": 257
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "search",
+      "property": "width",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 260,
+        "skinned": 224
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "mail",
+      "property": "width",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 292,
+        "skinned": 256
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    },
+    {
+      "part": "mail",
+      "property": "textWidth",
+      "examples": [
+        "sidebar-09"
+      ],
+      "states": [
+        "light collapsed",
+        "dark collapsed"
+      ],
+      "sample": {
+        "reference": 260,
+        "skinned": 241.67
+      },
+      "gap": "Nothing to see: the collapsed sidebar cuts off the one with the mails. Nuxt UI's Sidebar sets its default width again inside another sidebar, so it is squeezed a little further."
+    }
+  ]
+}

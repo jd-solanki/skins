@@ -7,8 +7,8 @@ export const separator = {
   },
   variants: {
     orientation: {
-      // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height.
-      // A height set by the app replaces `h-auto`, and with it this minimum.
+      // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height,
+      // unless the app sets one, which takes `h-auto` out.
       vertical: { root: "h-auto self-stretch [&.h-auto]:min-h-full", border: "grow" },
     },
   },
