@@ -65,16 +65,20 @@ function readLooks(selectors: Record<string, string>): Record<string, ElementLoo
     while (walker.nextNode()) {
       const node = walker.currentNode;
       if (!node.textContent?.trim() || isScreenReaderOnly(node.parentElement!)) continue;
-      const range = document.createRange();
-      range.selectNodeContents(node);
-      const rect = range.getBoundingClientRect();
-      if (rect.width <= 1 || rect.height <= 1) continue;
-      box = {
-        left: Math.min(box?.left ?? Infinity, rect.left),
-        top: Math.min(box?.top ?? Infinity, rect.top),
-        right: Math.max(box?.right ?? -Infinity, rect.right),
-        bottom: Math.max(box?.bottom ?? -Infinity, rect.bottom),
-      };
+      // Word by word: a space at the end of a line takes room that nobody sees.
+      for (const word of node.textContent.matchAll(/\S+/g)) {
+        const range = document.createRange();
+        range.setStart(node, word.index);
+        range.setEnd(node, word.index + word[0].length);
+        const rect = range.getBoundingClientRect();
+        if (rect.width === 0 || rect.height <= 1) continue;
+        box = {
+          left: Math.min(box?.left ?? Infinity, rect.left),
+          top: Math.min(box?.top ?? Infinity, rect.top),
+          right: Math.max(box?.right ?? -Infinity, rect.right),
+          bottom: Math.max(box?.bottom ?? -Infinity, rect.bottom),
+        };
+      }
     }
     return box;
   };

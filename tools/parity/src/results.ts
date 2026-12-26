@@ -91,6 +91,12 @@ export function groupDifferences(
   return [...groups.values()];
 }
 
+/** A gap that explains nothing any more would keep telling the reader about a difference. */
+export function findStaleGaps(spec: ParitySpec, differences: readonly Difference[]) {
+  const used = new Set(differences.map((difference) => findGap(spec.gaps ?? [], difference)));
+  return (spec.gaps ?? []).filter((gap) => !used.has(gap)).map(({ reason }) => reason);
+}
+
 const resultsFolder = new URL("../results/", import.meta.url);
 
 export async function writeResult(result: ComponentResult) {

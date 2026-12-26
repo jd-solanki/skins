@@ -150,13 +150,5 @@ export default defineParity({
       reason:
         "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place.",
     },
-    {
-      examples: ["Popover"],
-      states: ["open"],
-      parts: ["popup"],
-      properties: ["textWidth"],
-      reason:
-        "shadcn/ui's hidden label sits 1px left of the visible text. The Nuxt UI example names the textarea with `aria-label`, because a FormField keeps a gap below a label nobody sees.",
-    },
   ],
 });

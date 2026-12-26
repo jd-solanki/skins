@@ -8,6 +8,7 @@ import { captureApp, compareCaptures, findIdleParts, listExamples } from "./meas
 import { writeReport } from "./report.ts";
 import {
   type ComponentResult,
+  findStaleGaps,
   groupDifferences,
   type ModeResult,
   type RemainingDifference,
@@ -53,7 +54,7 @@ if (!options.quick) await writeReport();
 
 console.log(`\nScreenshots of every difference: ${screenshotFolder}`);
 if (unexplained > 0) {
-  console.error(`${unexplained} differences are neither closed nor recorded as a gap.`);
+  console.error(`${unexplained} differences without a gap, or gaps without a difference.`);
   process.exitCode = 1;
 }
 process.exit();
@@ -69,7 +70,7 @@ async function loadSpecs(slugs: readonly string[]): Promise<ParitySpec[]> {
   );
 }
 
-/** Returns how many differences no gap explains. */
+/** Returns how many differences no gap explains, and how many gaps explain nothing. */
 async function measureComponent(browser: Browser, spec: ParitySpec): Promise<number> {
   await rm(`${screenshotFolder}${spec.slug}`, { recursive: true, force: true });
   const examples = await listExamples(browser, reference.url, spec.slug);
@@ -113,7 +114,9 @@ async function measureComponent(browser: Browser, spec: ParitySpec): Promise<num
     });
   }
   printResult(spec, results, remaining);
-  return remaining.filter(({ gap }) => gap === undefined).length;
+  const staleGaps = findStaleGaps(spec, differences);
+  for (const reason of staleGaps) console.log(`  STALE gap, remove it: ${reason}`);
+  return remaining.filter(({ gap }) => gap === undefined).length + staleGaps.length;
 }
 
 function printResult(

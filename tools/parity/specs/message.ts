@@ -47,12 +47,6 @@ export default defineParity({
   },
   gaps: [
     {
-      parts: ["bubble"],
-      properties: ["textWidth"],
-      reason:
-        "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types.",
-    },
-    {
       examples: ["Demo"],
       parts: ["bubble"],
       properties: ["textY", "textHeight"],
