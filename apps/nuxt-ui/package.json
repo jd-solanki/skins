@@ -12,12 +12,15 @@
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.0",
+    "@iconify-json/tabler": "catalog:",
     "@internationalized/date": "catalog:",
     "@jd-solanki/skins": "workspace:*",
     "@nuxt/ui": "catalog:",
     "@skins/catalog": "workspace:*",
     "@tanstack/charts": "catalog:",
     "ai": "catalog:",
+    "chrono-node": "catalog:",
+    "date-fns": "catalog:",
     "nuxt": "catalog:",
     "tailwindcss": "catalog:"
   },
