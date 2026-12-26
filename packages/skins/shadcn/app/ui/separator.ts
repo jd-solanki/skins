@@ -7,15 +7,12 @@ export const separator = {
   },
   variants: {
     orientation: {
-      // In a form a label stands closer to the line: there it is shadcn/ui's FieldSeparator, and
-      // elsewhere its Marker.
-      horizontal: { container: "in-[form]:mx-2" },
       // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height.
       vertical: { root: "h-auto min-h-full self-stretch", border: "grow" },
     },
   },
   compoundVariants: [
-    // The label of shadcn/ui's FieldSeparator, the one separator there that has one.
+    // A centred label is shadcn/ui's FieldSeparator, closer to the line than its Marker.
     { orientation: "horizontal", position: "center", class: { container: "mx-2" } },
     // shadcn/ui fills the line. Nuxt UI's other colours, sizes and types need its border.
     {

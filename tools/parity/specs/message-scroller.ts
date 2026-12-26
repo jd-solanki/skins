@@ -132,13 +132,6 @@ export default defineParity({
         "shadcn/ui scrolls any item marked as an anchor to the top, and makes room below it. Nuxt UI does this for a sent user message only, not for a marker.",
     },
     {
-      parts: ["bubble"],
-      examples: ["Group Chat"],
-      properties: ["textWidth"],
-      reason:
-        "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types.",
-    },
-    {
       parts: ["screenshot"],
       examples: ["Loading Earlier Messages"],
       states: ["loaded"],
