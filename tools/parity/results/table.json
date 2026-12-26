@@ -1,0 +1,90 @@
+{
+  "slug": "table",
+  "examples": {
+    "compared": [
+      "Default",
+      "Caption",
+      "Footer",
+      "Selected",
+      "Actions",
+      "Empty",
+      "Scrollable"
+    ],
+    "noCounterpart": {
+      "Footer Spanning Columns": "Nuxt UI's Table sets a column span on body cells only.",
+      "Sticky Header": "shadcn/ui's Table has no sticky header.",
+      "Loading": "shadcn/ui's Table has no loading state."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 106496,
+      "matchingChecks": 75726,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 106496,
+      "matchingChecks": 93952,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 154,
+      "matchingStates": 154,
+      "checks": 106496,
+      "matchingChecks": 106496,
+      "examplesAtParity": [
+        "Default",
+        "Caption",
+        "Footer",
+        "Selected",
+        "Actions",
+        "Empty",
+        "Scrollable"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "separator",
+  "examples": {
+    "compared": [
+      "Default",
+      "Between Text",
+      "Vertical",
+      "Menu",
+      "List"
+    ],
+    "noCounterpart": {
+      "With Label": "shadcn/ui's Separator takes no content.",
+      "Dashed": "shadcn/ui's Separator has no line styles."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 10,
+      "matchingStates": 0,
+      "checks": 226,
+      "matchingChecks": 196,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-left",
+        "border-top",
+        "count",
+        "pixels",
+        "x"
+      ]
+    },
+    "config": {
+      "states": 10,
+      "matchingStates": 1,
+      "checks": 262,
+      "matchingChecks": 249,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "pixels",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 10,
+      "matchingStates": 10,
+      "checks": 262,
+      "matchingChecks": 262,
+      "examplesAtParity": [
+        "Default",
+        "Between Text",
+        "Vertical",
+        "Menu",
+        "List"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

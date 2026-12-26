@@ -141,6 +141,8 @@ async function sweepPart(
     // Released elsewhere, so the press never becomes a click.
     await page.mouse.move(0, 0);
     await page.mouse.up();
+    // Dragging away selects text, which would show in every later capture.
+    await page.evaluate(() => getSelection()?.removeAllRanges());
 
     // A key press first makes the browser treat the focus as keyboard focus.
     await page.keyboard.press("Shift");

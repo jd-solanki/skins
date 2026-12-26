@@ -1,3 +1,30 @@
 import type { SkinConfig } from "../../types";
 
-export const separator = {} satisfies SkinConfig["separator"];
+export const separator = {
+  slots: {
+    root: "shrink-0",
+  },
+  variants: {
+    orientation: {
+      // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height.
+      vertical: { root: "h-auto min-h-full self-stretch", border: "h-auto grow" },
+    },
+  },
+  compoundVariants: [
+    // shadcn/ui fills the line. Nuxt UI's other colours, sizes and types need its border.
+    {
+      color: "neutral",
+      type: "solid",
+      size: "xs",
+      orientation: "horizontal",
+      class: { border: "h-px border-t-0 bg-border" },
+    },
+    {
+      color: "neutral",
+      type: "solid",
+      size: "xs",
+      orientation: "vertical",
+      class: { border: "w-px border-s-0 bg-border" },
+    },
+  ],
+} satisfies SkinConfig["separator"];
