@@ -23,6 +23,15 @@ export default defineParity({
   // Not `interactive`: that sweep releases the press elsewhere, which drags a thumb away. It also
   // focuses the thumb itself, while Base UI focuses an input inside it.
   states: [0, 1, 2].flatMap(thumbStates),
+  gaps: [
+    {
+      states: ["focus"],
+      parts: ["thumb"],
+      properties: ["shadow"],
+      reason:
+        "On purpose: shadcn/ui's thumb has a focus ring in its classes, but Base UI focuses an input inside the thumb, so the ring never shows. The skin shows it, because without it keyboard users cannot see where they are.",
+    },
+  ],
 });
 
 function thumbStates(index: number): CustomState[] {

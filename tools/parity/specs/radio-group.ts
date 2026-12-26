@@ -36,12 +36,5 @@ export default defineParity({
       reason:
         "Base UI renders a disabled radio as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.",
     },
-    {
-      examples: ["Description", "Fieldset"],
-      states: ["hover", "focus"],
-      parts: ["screenshot"],
-      reason:
-        "The sweep presses one radio, releases elsewhere, then moves on to the next. A drag that starts on Base UI's span selects the text it passes; one that starts on Reka UI's button does not. No CSS lets a button start a selection.",
-    },
   ],
 });

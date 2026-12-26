@@ -1,8 +1,5 @@
 import type { SkinConfig } from "../../types";
 
-// shadcn/ui's `focus-visible:ring-4` never matches, as Base UI focuses an input inside the thumb: its
-// slider shows no keyboard focus. The skin leaves the class out to look the same. Add it back to
-// the thumb to give keyboard users a focus ring.
 export const slider = {
   slots: {
     /* Reka UI measures the range along the whole track, while the thumb travels half its width
@@ -14,7 +11,7 @@ export const slider = {
     range:
       "rounded-none select-none [&[style^='left:0%'],&[style^='left:_0%']]:-ml-(--thumb-inset) [&[style^='right:0%'],&[style^='right:_0%']]:-mr-(--thumb-inset) [&[style^='bottom:0%'],&[style^='bottom:_0%']]:-mb-(--thumb-inset) [&[style^='top:0%'],&[style^='top:_0%']]:-mt-(--thumb-inset)",
     thumb:
-      "block shrink-0 rounded-2xl bg-white shadow-md ring-1 transition-[color,box-shadow] duration-200 select-none not-dark:bg-clip-padding hover:ring-4 hover:ring-ring/30 focus-visible:outline-0",
+      "block shrink-0 rounded-2xl bg-white shadow-md ring-1 transition-[color,box-shadow] duration-200 select-none not-dark:bg-clip-padding hover:ring-4 hover:ring-ring/30 focus-visible:ring-4 focus-visible:ring-ring/30 focus-visible:outline-0",
   },
   variants: {
     color: {
