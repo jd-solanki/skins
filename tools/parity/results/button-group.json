@@ -1,0 +1,154 @@
+{
+  "slug": "button-group",
+  "examples": {
+    "compared": [
+      "Default",
+      "Size",
+      "Vertical",
+      "Separator",
+      "Nested",
+      "With Input",
+      "With Text",
+      "With Select"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 16170,
+      "matchingChecks": 9647,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "count",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 154,
+      "matchingStates": 0,
+      "checks": 17106,
+      "matchingChecks": 14279,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 154,
+      "matchingStates": 102,
+      "checks": 17106,
+      "matchingChecks": 17106,
+      "examplesAtParity": [
+        "Default",
+        "Separator",
+        "Nested",
+        "With Input",
+        "With Text",
+        "With Select"
+      ],
+      "differingProperties": [
+        "pixels"
+      ]
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Size",
+        "Vertical"
+      ],
+      "states": [
+        "light rest",
+        "light hover button 0",
+        "light press button 0",
+        "light focus button 0",
+        "light hover button 1",
+        "light press button 1",
+        "light focus button 1",
+        "light hover button 2",
+        "light press button 2",
+        "light focus button 2",
+        "light hover button 3",
+        "light press button 3",
+        "light focus button 3",
+        "light hover button 4",
+        "light press button 4",
+        "light focus button 4",
+        "light hover button 5",
+        "light press button 5",
+        "light focus button 5",
+        "dark rest",
+        "dark hover button 0",
+        "dark press button 0",
+        "dark focus button 0",
+        "dark hover button 1",
+        "dark press button 1",
+        "dark focus button 1",
+        "dark hover button 2",
+        "dark press button 2",
+        "dark focus button 2",
+        "dark hover button 3",
+        "dark press button 3",
+        "dark focus button 3",
+        "dark hover button 4",
+        "dark press button 4",
+        "dark focus button 4",
+        "dark hover button 5",
+        "dark press button 5",
+        "dark focus button 5"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 4
+      },
+      "gap": "Two or three pixels in the middle of each plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing."
+    }
+  ]
+}
