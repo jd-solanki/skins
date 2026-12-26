@@ -20,6 +20,11 @@ const parts = {
     reference: '[data-slot="dialog-content"] p:not([data-slot])',
     skinned: '[data-slot="body"] p',
   },
+  label: {
+    reference: '[data-slot="dialog-content"] label',
+    skinned: '[data-slot="body"] label',
+  },
+  input: { reference: '[data-slot="dialog-content"] input', skinned: '[data-slot="body"] input' },
   footer: { reference: '[data-slot="dialog-footer"]', skinned: '[data-slot="footer"]' },
   footerButton: {
     reference: '[data-slot="dialog-footer"] button',
@@ -33,18 +38,26 @@ const parts = {
 } satisfies Record<string, PartSelectors>;
 
 const examples = [
-  "Default",
-  "Small",
+  "Demo",
   "Custom Close Button",
   "No Close Button",
-  "Description With Link",
-  "Scrollable Content",
   "Sticky Footer",
+  "Scrollable Content",
+  "Description With Link",
 ];
+
+/** Both libraries move the focus to the first field a moment after the dialog shows. */
+async function waitForFocusedField(page: Page) {
+  await page.waitForFunction(() => {
+    const field = document.querySelector('[role="dialog"] input');
+    return field === null || field === document.activeElement;
+  });
+}
 
 async function open({ page, example }: StateContext) {
   await example.getByRole("button").click();
   await page.getByRole("dialog").waitFor();
+  await waitForFocusedField(page);
 }
 
 /** Opens the dialog, then acts on the first element of one part. */
@@ -58,6 +71,8 @@ function openThen(
   };
 }
 
+const hover = (element: Locator) => element.hover();
+
 const press = async (element: Locator, page: Page) => {
   await element.hover();
   await page.mouse.down();
@@ -69,11 +84,19 @@ const focus = async (element: Locator, page: Page) => {
   await element.focus();
 };
 
+const actOnTrigger =
+  (act: (element: Locator, page: Page) => Promise<unknown>) =>
+  async ({ page, example }: StateContext) => {
+    await act(example.getByRole("button"), page);
+  };
+
 export default defineParity({
   slug: "dialog",
   parts,
-  interactive: ["trigger"],
   states: [
+    { name: "hover trigger", examples: ["Demo"], enter: actOnTrigger(hover) },
+    { name: "press trigger", examples: ["Demo"], enter: actOnTrigger(press) },
+    { name: "focus trigger", examples: ["Demo"], enter: actOnTrigger(focus) },
     { name: "open", examples, enter: open },
     {
       name: "open by keyboard",
@@ -82,22 +105,23 @@ export default defineParity({
         await example.getByRole("button").focus();
         await page.keyboard.press("Enter");
         await page.getByRole("dialog").waitFor();
+        await waitForFocusedField(page);
       },
     },
-    { name: "hover close", examples: ["Default"], enter: openThen("close", (el) => el.hover()) },
-    { name: "press close", examples: ["Default"], enter: openThen("close", press) },
-    { name: "focus close", examples: ["Default"], enter: openThen("close", focus) },
+    { name: "hover close", examples: ["Demo"], enter: openThen("close", hover) },
+    { name: "press close", examples: ["Demo"], enter: openThen("close", press) },
+    { name: "focus close", examples: ["Demo"], enter: openThen("close", focus) },
     {
       name: "hover footer button",
-      examples: ["Default"],
-      enter: openThen("footerButton", (el) => el.hover()),
+      examples: ["Demo"],
+      enter: openThen("footerButton", hover),
     },
-    { name: "press footer button", examples: ["Default"], enter: openThen("footerButton", press) },
-    { name: "focus footer button", examples: ["Default"], enter: openThen("footerButton", focus) },
+    { name: "press footer button", examples: ["Demo"], enter: openThen("footerButton", press) },
+    { name: "focus footer button", examples: ["Demo"], enter: openThen("footerButton", focus) },
     {
       name: "hover link",
       examples: ["Description With Link"],
-      enter: openThen("descriptionLink", (el) => el.hover()),
+      enter: openThen("descriptionLink", hover),
     },
     {
       name: "focus link",

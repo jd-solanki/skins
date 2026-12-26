@@ -10,79 +10,67 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-
-const paragraphs = Array.from({ length: 10 }, (_, index) => index);
-
-function LongText() {
-  return (
-    <div className="-mx-4 max-h-[50vh] overflow-y-auto px-4">
-      {paragraphs.map((index) => (
-        <p key={index} className="mb-4 leading-normal">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt
-          ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-        </p>
-      ))}
-    </div>
-  );
-}
+import { Field, FieldGroup } from "@/components/ui/field";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 
 export default function DialogPage() {
   return (
     <ComponentPage slug="dialog">
-      <Example name="Default">
+      <Example name="Demo" docs="dialog-demo">
         <Dialog>
-          <DialogTrigger render={<Button variant="outline" />}>Open Dialog</DialogTrigger>
-          <DialogContent>
-            <DialogHeader>
-              <DialogTitle>Edit profile</DialogTitle>
-              <DialogDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </DialogDescription>
-            </DialogHeader>
-            <p>Your name and username are visible to everyone in the workspace.</p>
-            <DialogFooter>
-              <DialogClose render={<Button variant="outline" />}>Cancel</DialogClose>
-              <Button>Save changes</Button>
-            </DialogFooter>
-          </DialogContent>
+          <form>
+            <DialogTrigger render={<Button variant="outline" />}>Open Dialog</DialogTrigger>
+            <DialogContent className="sm:max-w-sm">
+              <DialogHeader>
+                <DialogTitle>Edit profile</DialogTitle>
+                <DialogDescription>
+                  Make changes to your profile here. Click save when you&apos;re done.
+                </DialogDescription>
+              </DialogHeader>
+              <FieldGroup>
+                <Field>
+                  <Label htmlFor="name-1">Name</Label>
+                  <Input id="name-1" name="name" defaultValue="Pedro Duarte" />
+                </Field>
+                <Field>
+                  <Label htmlFor="username-1">Username</Label>
+                  <Input id="username-1" name="username" defaultValue="@peduarte" />
+                </Field>
+              </FieldGroup>
+              <DialogFooter>
+                <DialogClose render={<Button variant="outline" />}>Cancel</DialogClose>
+                <Button type="submit">Save changes</Button>
+              </DialogFooter>
+            </DialogContent>
+          </form>
         </Dialog>
       </Example>
-      <Example name="Small">
-        <Dialog>
-          <DialogTrigger render={<Button variant="outline" />}>Open Small</DialogTrigger>
-          <DialogContent className="sm:max-w-sm">
-            <DialogHeader>
-              <DialogTitle>Edit profile</DialogTitle>
-              <DialogDescription>
-                Make changes to your profile here. Click save when you&apos;re done.
-              </DialogDescription>
-            </DialogHeader>
-            <DialogFooter>
-              <DialogClose render={<Button variant="outline" />}>Cancel</DialogClose>
-              <Button>Save changes</Button>
-            </DialogFooter>
-          </DialogContent>
-        </Dialog>
-      </Example>
-      <Example name="Custom Close Button">
+      <Example name="Custom Close Button" docs="dialog-close-button">
         <Dialog>
           <DialogTrigger render={<Button variant="outline" />}>Share</DialogTrigger>
-          <DialogContent>
+          <DialogContent className="sm:max-w-md">
             <DialogHeader>
               <DialogTitle>Share link</DialogTitle>
               <DialogDescription>
                 Anyone who has this link will be able to view this.
               </DialogDescription>
             </DialogHeader>
-            <p>https://ui.shadcn.com/docs/installation</p>
+            <div className="flex items-center gap-2">
+              <div className="grid flex-1 gap-2">
+                <Label htmlFor="link" className="sr-only">
+                  Link
+                </Label>
+                <Input id="link" defaultValue="https://ui.shadcn.com/docs/installation" readOnly />
+              </div>
+            </div>
             <DialogFooter className="sm:justify-start">
-              <DialogClose render={<Button />}>Close</DialogClose>
+              <DialogClose render={<Button type="button" />}>Close</DialogClose>
             </DialogFooter>
           </DialogContent>
         </Dialog>
       </Example>
-      <Example name="No Close Button">
+      <Example name="No Close Button" docs="dialog-no-close-button">
         <Dialog>
           <DialogTrigger render={<Button variant="outline" />}>No Close Button</DialogTrigger>
           <DialogContent showCloseButton={false}>
@@ -92,6 +80,57 @@ export default function DialogPage() {
                 This dialog doesn&apos;t have a close button in the top-right corner.
               </DialogDescription>
             </DialogHeader>
+          </DialogContent>
+        </Dialog>
+      </Example>
+      <Example name="Sticky Footer" docs="dialog-sticky-footer">
+        <Dialog>
+          <DialogTrigger render={<Button variant="outline" />}>Sticky Footer</DialogTrigger>
+          <DialogContent>
+            <DialogHeader>
+              <DialogTitle>Sticky Footer</DialogTitle>
+              <DialogDescription>
+                This dialog has a sticky footer that stays visible while the content scrolls.
+              </DialogDescription>
+            </DialogHeader>
+            <div className="-mx-4 no-scrollbar max-h-[50vh] overflow-y-auto px-4">
+              {Array.from({ length: 10 }).map((_, index) => (
+                <p key={index} className="mb-4 leading-normal">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.
+                </p>
+              ))}
+            </div>
+            <DialogFooter>
+              <DialogClose render={<Button variant="outline" />}>Close</DialogClose>
+            </DialogFooter>
+          </DialogContent>
+        </Dialog>
+      </Example>
+      <Example name="Scrollable Content" docs="dialog-scrollable-content">
+        <Dialog>
+          <DialogTrigger render={<Button variant="outline" />}>Scrollable Content</DialogTrigger>
+          <DialogContent>
+            <DialogHeader>
+              <DialogTitle>Scrollable Content</DialogTitle>
+              <DialogDescription>This is a dialog with scrollable content.</DialogDescription>
+            </DialogHeader>
+            <div className="-mx-4 no-scrollbar max-h-[50vh] overflow-y-auto px-4">
+              {Array.from({ length: 10 }).map((_, index) => (
+                <p key={index} className="mb-4 leading-normal">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.
+                </p>
+              ))}
+            </div>
           </DialogContent>
         </Dialog>
       </Example>
@@ -105,35 +144,6 @@ export default function DialogPage() {
                 Read the <a href="#terms">terms of service</a> before you continue.
               </DialogDescription>
             </DialogHeader>
-          </DialogContent>
-        </Dialog>
-      </Example>
-      <Example name="Scrollable Content">
-        <Dialog>
-          <DialogTrigger render={<Button variant="outline" />}>Scrollable Content</DialogTrigger>
-          <DialogContent>
-            <DialogHeader>
-              <DialogTitle>Scrollable Content</DialogTitle>
-              <DialogDescription>This is a dialog with scrollable content.</DialogDescription>
-            </DialogHeader>
-            <LongText />
-          </DialogContent>
-        </Dialog>
-      </Example>
-      <Example name="Sticky Footer">
-        <Dialog>
-          <DialogTrigger render={<Button variant="outline" />}>Sticky Footer</DialogTrigger>
-          <DialogContent>
-            <DialogHeader>
-              <DialogTitle>Sticky Footer</DialogTitle>
-              <DialogDescription>
-                This dialog has a sticky footer that stays visible while the content scrolls.
-              </DialogDescription>
-            </DialogHeader>
-            <LongText />
-            <DialogFooter>
-              <DialogClose render={<Button variant="outline" />}>Close</DialogClose>
-            </DialogFooter>
           </DialogContent>
         </Dialog>
       </Example>
