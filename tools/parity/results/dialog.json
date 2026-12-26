@@ -1,0 +1,311 @@
+{
+  "slug": "dialog",
+  "examples": {
+    "compared": [
+      "Default",
+      "Small",
+      "Custom Close Button",
+      "No Close Button",
+      "Description With Link",
+      "Scrollable Content",
+      "Sticky Footer"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 58,
+      "matchingStates": 0,
+      "checks": 14570,
+      "matchingChecks": 8575,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "backdropFilter",
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textDecoration",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 58,
+      "matchingStates": 0,
+      "checks": 14570,
+      "matchingChecks": 12508,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 58,
+      "matchingStates": 50,
+      "checks": 14570,
+      "matchingChecks": 14490,
+      "examplesAtParity": [
+        "No Close Button",
+        "Description With Link",
+        "Scrollable Content"
+      ],
+      "differingProperties": [
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "pixels",
+        "shadow"
+      ]
+    }
+  },
+  "beyondAppConfig": [
+    "In dark mode, an outline button that has its dialog open keeps a transparent background. Nuxt UI's `dark:` adds no specificity, so `aria-expanded:bg-muted` beats `dark:bg-transparent`."
+  ],
+  "remaining": [
+    {
+      "part": "footerButton",
+      "property": "shadow",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-top",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-right",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-bottom",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "footerButton",
+      "property": "border-left",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "1px solid [161 161 161 / 161 161 161]",
+        "skinned": "none"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "shadow",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-top",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-right",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-bottom",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "close",
+      "property": "border-left",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "A dialog opened with the keyboard shows the focus ring on its first button. Nuxt UI renders the close button in the header, before the footer, and shadcn/ui renders it last. A skin cannot reorder markup."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Custom Close Button",
+        "Default",
+        "Small",
+        "Sticky Footer"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1102
+      },
+      "gap": "The pixels of the gaps above."
+    }
+  ]
+}
