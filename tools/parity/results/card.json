@@ -1,0 +1,94 @@
+{
+  "slug": "card",
+  "examples": {
+    "compared": [
+      "Default",
+      "Title Only",
+      "Content Only",
+      "With Borders",
+      "Edge To Edge",
+      "Image",
+      "Custom Spacing"
+    ],
+    "noCounterpart": {
+      "Small": "Nuxt UI's Card has no size prop.",
+      "With Action": "Nuxt UI's Card has no action slot, and its header slot replaces the title and the description."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 2352,
+      "matchingChecks": 1429,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "fontWeight",
+        "height",
+        "lineHeight",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 14,
+      "matchingStates": 0,
+      "checks": 2352,
+      "matchingChecks": 2029,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 14,
+      "matchingStates": 14,
+      "checks": 2352,
+      "matchingChecks": 2352,
+      "examplesAtParity": [
+        "Default",
+        "Title Only",
+        "Content Only",
+        "With Borders",
+        "Edge To Edge",
+        "Image",
+        "Custom Spacing"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
