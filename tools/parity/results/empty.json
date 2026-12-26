@@ -2,22 +2,23 @@
   "slug": "empty",
   "examples": {
     "compared": [
-      "Default",
+      "Demo",
       "Outline",
       "Background",
       "Avatar",
+      "Avatar Group",
+      "InputGroup",
       "Loading",
-      "With Link",
-      "Text Only"
+      "With Link"
     ],
     "noCounterpart": {}
   },
   "modes": {
     "stock": {
-      "states": 50,
+      "states": 70,
       "matchingStates": 0,
-      "checks": 9182,
-      "matchingChecks": 5543,
+      "checks": 15536,
+      "matchingChecks": 9782,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -26,14 +27,15 @@
         "border-right",
         "border-top",
         "color",
+        "contentX",
         "fontFamily",
         "fontSize",
-        "fontWeight",
         "height",
         "letterSpacing",
         "lineHeight",
         "outline",
         "pixels",
+        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
@@ -50,10 +52,10 @@
       ]
     },
     "config": {
-      "states": 50,
+      "states": 70,
       "matchingStates": 0,
-      "checks": 9182,
-      "matchingChecks": 7389,
+      "checks": 15536,
+      "matchingChecks": 12929,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -77,18 +79,19 @@
       ]
     },
     "skin": {
-      "states": 50,
-      "matchingStates": 50,
-      "checks": 9182,
-      "matchingChecks": 9182,
+      "states": 70,
+      "matchingStates": 70,
+      "checks": 15536,
+      "matchingChecks": 15536,
       "examplesAtParity": [
-        "Default",
+        "Demo",
         "Outline",
         "Background",
         "Avatar",
+        "Avatar Group",
+        "InputGroup",
         "Loading",
-        "With Link",
-        "Text Only"
+        "With Link"
       ],
       "differingProperties": []
     }

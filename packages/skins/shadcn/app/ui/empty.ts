@@ -3,6 +3,8 @@ import type { SkinConfig } from "../../types";
 export const empty = {
   slots: {
     root: "w-full flex-1 rounded-3xl p-12 text-center text-balance sm:p-12 lg:p-12",
+    // Avatars in the leading slot keep the distance of shadcn/ui's EmptyMedia.
+    header: "[&>[data-slot=root]:first-child]:mb-2",
     // Nuxt UI draws the icon as an avatar, and shadcn/ui as a rounded square.
     avatar:
       "has-data-[slot=icon]:rounded-xl has-data-[slot=icon]:bg-muted has-data-[slot=icon]:after:hidden *:data-[slot=icon]:text-foreground",
@@ -10,6 +12,8 @@ export const empty = {
     description:
       "text-muted-foreground [&>a]:underline [&>a]:underline-offset-4 [&>a:hover]:text-primary [&>a]:focus-visible:outline-offset-1",
     body: "w-full min-w-0 text-sm text-balance",
+    footer:
+      "text-sm/relaxed text-muted-foreground [&_a:not([data-slot])]:underline [&_a:not([data-slot])]:underline-offset-4 [&_a:not([data-slot])]:hover:text-primary [&_a:not([data-slot])]:focus-visible:outline-offset-1",
   },
   variants: {
     size: {
