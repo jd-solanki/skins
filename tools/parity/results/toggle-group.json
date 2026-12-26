@@ -1,0 +1,95 @@
+{
+  "slug": "toggle-group",
+  "examples": {
+    "compared": [
+      "Default",
+      "Outline",
+      "Size",
+      "Attached",
+      "Vertical",
+      "Vertical Attached",
+      "Disabled"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 188,
+      "matchingStates": 0,
+      "checks": 37380,
+      "matchingChecks": 21804,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 188,
+      "matchingStates": 0,
+      "checks": 37380,
+      "matchingChecks": 31448,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 188,
+      "matchingStates": 188,
+      "checks": 37380,
+      "matchingChecks": 37380,
+      "examplesAtParity": [
+        "Default",
+        "Outline",
+        "Size",
+        "Attached",
+        "Vertical",
+        "Vertical Attached",
+        "Disabled"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

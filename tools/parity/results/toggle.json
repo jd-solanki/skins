@@ -1,0 +1,97 @@
+{
+  "slug": "toggle",
+  "examples": {
+    "compared": [
+      "Default",
+      "Outline",
+      "Pressed",
+      "With Icon",
+      "Icon",
+      "Size",
+      "Disabled"
+    ],
+    "noCounterpart": {
+      "Color": "shadcn/ui's Toggle has no colours and no filled variants."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 116,
+      "matchingStates": 0,
+      "checks": 11758,
+      "matchingChecks": 5630,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "opacity",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 116,
+      "matchingStates": 0,
+      "checks": 11758,
+      "matchingChecks": 9064,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 116,
+      "matchingStates": 116,
+      "checks": 11758,
+      "matchingChecks": 11758,
+      "examplesAtParity": [
+        "Default",
+        "Outline",
+        "Pressed",
+        "With Icon",
+        "Icon",
+        "Size",
+        "Disabled"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

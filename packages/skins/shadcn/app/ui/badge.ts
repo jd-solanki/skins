@@ -15,15 +15,15 @@ export const badge = {
       },
     },
     size: {
-      xs: "rounded-2xl",
-      sm: "rounded-2xl",
+      xs: { base: "rounded-2xl" },
+      sm: { base: "rounded-2xl" },
       md: {
         base: "h-5 rounded-2xl py-0.5 has-data-[slot=leadingIcon]:pl-1.5 has-data-[slot=trailingIcon]:pr-1.5",
         leadingIcon: "size-3",
         trailingIcon: "size-3",
       },
-      lg: "rounded-2xl",
-      xl: "rounded-2xl",
+      lg: { base: "rounded-2xl" },
+      xl: { base: "rounded-2xl" },
     },
   },
   compoundVariants: [

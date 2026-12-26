@@ -12,16 +12,16 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 | [Alert](#alert) | 60% | 84% | 100% | 22 of 44 | 5 of 7 | No | 1 |
 | [Avatar](#avatar) | 66% | 93% | 99% | 14 of 18 | 7 of 9 | No | 4 |
 | [Badge](#badge) | 55% | 86% | 100% | 104 of 104 | 10 of 10 | No | 0 |
+| [Breadcrumb](#breadcrumb) | 67% | 86% | 100% | 58 of 60 | 4 of 5 | No | 1 |
 | [Button](#button) | 52% | 80% | 100% | 192 of 192 | 14 of 14 | No | 0 |
+| [Button Group](#button-group) | 59% | 83% | 100% | 102 of 154 | 6 of 8 | No | 1 |
 | [Card](#card) | 60% | 86% | 100% | 14 of 14 | 7 of 7 | No | 0 |
 | [Checkbox](#checkbox) | 58% | 84% | 100% | 86 of 90 | 6 of 7 | No | 1 |
 | [Dialog](#dialog) | 58% | 85% | 99% | 50 of 58 | 3 of 7 | No | 1 |
 | [Dropdown Menu](#dropdown-menu) | 57% | 79% | 99% | 88 of 112 | 0 of 8 | No | 3 |
-| [Field](#field) | 70% | 89% | 100% | 110 of 110 | 6 of 6 | No | 0 |
 | [Input](#input) | 52% | 79% | 100% | 72 of 72 | 7 of 7 | No | 0 |
-| [Input Group](#input-group) | 59% | 89% | 100% | 116 of 116 | 8 of 8 | No | 0 |
-| [Input OTP](#input-otp) | 43% | 62% | 78% | 0 of 42 | 0 of 6 | No | 6 |
-| [Progress](#progress) | 82% | 91% | 96% | 0 of 8 | 0 of 4 | No | 1 |
+| [Kbd](#kbd) | 50% | 75% | 100% | 14 of 14 | 5 of 5 | No | 0 |
+| [Pagination](#pagination) | 65% | 88% | 100% | 128 of 128 | 4 of 4 | No | 0 |
 | [Radio Group](#radio-group) | 68% | 88% | 100% | 150 of 158 | 5 of 7 | No | 1 |
 | [Select](#select) | 62% | 80% | 99% | 118 of 126 | 8 of 10 | Yes | 3 |
 | [Separator](#separator) | 86% | 95% | 100% | 10 of 10 | 5 of 5 | No | 0 |
@@ -31,6 +31,8 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 | [Table](#table) | 71% | 88% | 100% | 154 of 154 | 7 of 7 | No | 0 |
 | [Tabs](#tabs) | 61% | 85% | 99% | 75 of 98 | 0 of 6 | No | 3 |
 | [Textarea](#textarea) | 47% | 65% | 100% | 62 of 62 | 6 of 6 | No | 0 |
+| [Toggle](#toggle) | 47% | 77% | 100% | 116 of 116 | 7 of 7 | No | 0 |
+| [Toggle Group](#toggle-group) | 58% | 84% | 100% | 188 of 188 | 7 of 7 | No | 0 |
 | [Tooltip](#tooltip) | 55% | 83% | 100% | 40 of 40 | 5 of 5 | No | 0 |
 
 Animations, screen sizes other than 1024 × 768 and browsers other than Chromium are not measured.
@@ -72,11 +74,31 @@ Nuxt UI: Badge. Examples: Default, Secondary, Destructive, Outline, Ghost, Link,
 
 With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, outline, pixels, shadow, textWidth, textX, width, x.
 
+### Breadcrumb
+
+Nuxt UI: Breadcrumb. Examples: Default, Custom Separator, With Icon, Ellipsis, Dropdown.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, outline, pixels, shadow, textWidth, textX, width, x.
+
+Gaps:
+
+- shadcn/ui's menu is already open while its trigger is held down. Reka UI opens a menu only once the button is released, and a skin cannot change when.
+
 ### Button
 
 Nuxt UI: Button. Examples: Default, Outline, Secondary, Ghost, Destructive, Link, Size, Icon, With Icon, With Icon Sizes, Rounded, Spinner, Disabled, As Link.
 
 With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
+
+### Button Group
+
+Nuxt UI: FieldGroup. Examples: Default, Size, Vertical, Separator, Nested, With Input, With Text, With Select.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, contentX, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
+
+Gaps:
+
+- Two or three pixels in the middle of each plus icon are shaded differently: Iconify joins lucide's two strokes into one path, and Nuxt UI draws that as a mask. The app config cannot change the icon's drawing.
 
 ### Card
 
@@ -125,19 +147,6 @@ No counterpart:
 
 - Radio Group: Nuxt UI's menu has no radio item. Checkbox items with one checked stand in for it.
 
-### Field
-
-Nuxt UI: FormField. Examples: Default, Description, Textarea, Invalid, Disabled, Horizontal.
-
-With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, placeholderColor, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, width.
-
-No counterpart:
-
-- Fieldset: Nuxt UI's FormField wraps one control. It has no fieldset, legend or field group.
-- Responsive: Nuxt UI's FormField is vertical or horizontal. It cannot switch with the width of its container.
-- Hint and Required: shadcn/ui's Field has no hint beside the label and no mark for a required field.
-- Size: shadcn/ui's Field has one size, Nuxt UI's md.
-
 ### Input
 
 Nuxt UI: Input. Examples: Default, With Value, Password, File, Width, Disabled, Invalid.
@@ -149,54 +158,26 @@ No counterpart:
 - With Icon: shadcn/ui's Input takes no icon. Its Input Group, a separate component, adds one.
 - Size: shadcn/ui's Input has one size, Nuxt UI's md.
 
-### Input Group
+### Kbd
 
-Nuxt UI: Input, Textarea. Examples: Icon, Text, Button, Loading, Disabled, Invalid, Textarea, Textarea With Icon.
+Nuxt UI: Kbd. Examples: Default, Symbols, Group, In Button, In Tooltip.
 
-With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, contentX, fontFamily, pixels, placeholderColor, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
-
-No counterpart:
-
-- Input With Rows: Nuxt UI's Input places its slots only beside the text, never above or below it.
-- Size: shadcn/ui's Input Group has one size, Nuxt UI's md.
-
-### Input OTP
-
-Nuxt UI: PinInput. Examples: Default, With Value, Separator, Pairs, Disabled, Invalid.
-
-With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, contentX, fontFamily, fontSize, fontWeight, letterSpacing, lineHeight, pixels, placeholderColor, shadow, textDecoration, textHeight, textWidth, textX, textY.
-
-Gaps:
-
-- shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots.
-- An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character.
-- shadcn/ui draws its own caret in the empty slot, 16px high. Nuxt UI shows the browser's caret there, which screenshots leave out. No other pixel differs.
-- shadcn/ui draws the error ring around a group of slots. Nuxt UI has no element for that group, so the skin draws the ring on the slots and clips it to the outside of the group.
-- Three edge pixels on the round corner of a group, shaded differently because the skin clips the ring there.
-- shadcn/ui stacks two translucent rings on the focused slot of an invalid group: its own, over the one of the group. Nuxt UI has one element for both, so the ring there is lighter.
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, textWidth, textX, width, x.
 
 No counterpart:
 
-- Size: shadcn/ui's Input OTP has one size, Nuxt UI's md.
-- Masked: shadcn/ui's Input OTP always shows what the user typed.
+- Size: shadcn/ui's Kbd has one size, Nuxt UI's md.
+- Variant: shadcn/ui's Kbd has one look, Nuxt UI's soft neutral.
 
-### Progress
+### Pagination
 
-Nuxt UI: Progress. Examples: Default, Width, Empty and Full, With Value.
+Nuxt UI: Pagination. Examples: Default, Simple, Ellipsis, Large Numbers.
 
-With the app config only, these still differ: background, count, fontFamily, pixels, textWidth, textX, width, x.
-
-Gaps:
-
-- No pixel differs. shadcn/ui sets the width of the bar, Nuxt UI slides a full-width bar out of its track with an inline transform, so the part outside the track is hidden but still measured.
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, shadow, textWidth, textX, width, x.
 
 No counterpart:
 
-- With Label: Nuxt UI's Progress has no label. Its status slot takes free content, which the app has to style.
-- Indeterminate: shadcn/ui's bar stays empty while the value is unknown. Nuxt UI animates it.
-- Steps: shadcn/ui's Progress has no named steps.
-- Size: shadcn/ui's Progress has one size, Nuxt UI's md.
-- Vertical: shadcn/ui's Progress is horizontal only.
+- Icon Controls: shadcn/ui's previous and next links always carry a label, and it has no first or last page link.
 
 ### Radio Group
 
@@ -294,6 +275,22 @@ Gaps:
 Nuxt UI: Textarea. Examples: Default, With Value, Long Value, Width, Disabled, Invalid.
 
 With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, placeholderColor, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow.
+
+### Toggle
+
+Nuxt UI: Toggle. Examples: Default, Outline, Pressed, With Icon, Icon, Size, Disabled.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
+
+No counterpart:
+
+- Color: shadcn/ui's Toggle has no colours and no filled variants.
+
+### Toggle Group
+
+Nuxt UI: ToggleGroup. Examples: Default, Outline, Size, Attached, Vertical, Vertical Attached, Disabled.
+
+With the app config only, these still differ: background, border-bottom, border-left, border-right, border-top, color, fontFamily, pixels, radius-bottom-left, radius-bottom-right, radius-top-left, radius-top-right, shadow, textWidth, textX, width, x.
 
 ### Tooltip
 
