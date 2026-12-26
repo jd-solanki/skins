@@ -1,0 +1,83 @@
+{
+  "slug": "input",
+  "examples": {
+    "compared": [
+      "Default",
+      "With Value",
+      "Password",
+      "File",
+      "Width",
+      "Disabled",
+      "Invalid"
+    ],
+    "noCounterpart": {
+      "With Icon": "shadcn/ui's Input takes no icon. Its Input Group, a separate component, adds one.",
+      "Size": "shadcn/ui's Input has one size, Nuxt UI's md."
+    }
+  },
+  "modes": {
+    "stock": {
+      "states": 72,
+      "matchingStates": 0,
+      "checks": 2718,
+      "matchingChecks": 1434,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "contentX",
+        "fontFamily",
+        "outline",
+        "pixels",
+        "placeholderColor",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "width"
+      ]
+    },
+    "config": {
+      "states": 72,
+      "matchingStates": 0,
+      "checks": 2718,
+      "matchingChecks": 2172,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "placeholderColor",
+        "shadow"
+      ]
+    },
+    "skin": {
+      "states": 72,
+      "matchingStates": 72,
+      "checks": 2718,
+      "matchingChecks": 2718,
+      "examplesAtParity": [
+        "Default",
+        "With Value",
+        "Password",
+        "File",
+        "Width",
+        "Disabled",
+        "Invalid"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}
