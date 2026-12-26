@@ -1,0 +1,92 @@
+{
+  "slug": "toast",
+  "examples": {
+    "compared": [
+      "Default",
+      "Title Only",
+      "Description Only",
+      "Long Text",
+      "Types",
+      "Several"
+    ],
+    "noCounterpart": {}
+  },
+  "modes": {
+    "stock": {
+      "states": 52,
+      "matchingStates": 0,
+      "checks": 8280,
+      "matchingChecks": 4421,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "fontSize",
+        "height",
+        "lineHeight",
+        "outline",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textHeight",
+        "textWidth",
+        "textX",
+        "textY",
+        "width",
+        "x",
+        "y"
+      ]
+    },
+    "config": {
+      "states": 52,
+      "matchingStates": 0,
+      "checks": 8280,
+      "matchingChecks": 6657,
+      "examplesAtParity": [],
+      "differingProperties": [
+        "background",
+        "border-bottom",
+        "border-left",
+        "border-right",
+        "border-top",
+        "color",
+        "fontFamily",
+        "pixels",
+        "radius-bottom-left",
+        "radius-bottom-right",
+        "radius-top-left",
+        "radius-top-right",
+        "shadow",
+        "textWidth",
+        "textX",
+        "width",
+        "x"
+      ]
+    },
+    "skin": {
+      "states": 52,
+      "matchingStates": 52,
+      "checks": 8280,
+      "matchingChecks": 8280,
+      "examplesAtParity": [
+        "Default",
+        "Title Only",
+        "Description Only",
+        "Long Text",
+        "Types",
+        "Several"
+      ],
+      "differingProperties": []
+    }
+  },
+  "beyondAppConfig": [],
+  "remaining": []
+}

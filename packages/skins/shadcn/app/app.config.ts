@@ -47,6 +47,7 @@ import { table } from "./ui/table";
 import { tabs } from "./ui/tabs";
 import { textarea } from "./ui/textarea";
 import { toast } from "./ui/toast";
+import { toaster } from "./ui/toaster";
 import { toggle } from "./ui/toggle";
 import { toggleGroup } from "./ui/toggle-group";
 import { tooltip } from "./ui/tooltip";
@@ -107,6 +108,7 @@ export default defineAppConfig({
     tabs,
     textarea,
     toast,
+    toaster,
     toggle,
     toggleGroup,
     tooltip,
