@@ -85,8 +85,8 @@
         "light rest",
         "light scrolled",
         "light focus",
-        "dark scrolled",
         "dark rest",
+        "dark scrolled",
         "dark focus"
       ],
       "sample": {

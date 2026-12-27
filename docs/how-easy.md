@@ -20,7 +20,7 @@ and dark mode, and compares the resolved styles and the pixels.
 |                                          | Nuxt UI as shipped | App config only | Whole skin   |
 | ---------------------------------------- | ------------------ | --------------- | ------------ |
 | Checks that match, components            | 62.3%              | 86.4%           | 99.6%        |
-| Checks that match, blocks                | 62.7%              | 84.4%           | 99.9%        |
+| Checks that match, blocks                | 62.7%              | 87.3%           | 99.9%        |
 | States that match completely, components | 0 of 5520          | 6 of 5520       | 4642 of 5520 |
 | States that match completely, blocks     | 0 of 1042          | 0 of 1042       | 724 of 1042  |
 
@@ -33,7 +33,7 @@ The numbers of each component are in [`parity-results.md`](./parity-results.md).
 ## What the app config does alone
 
 Sizes, spacing, borders, focus rings, hover and disabled looks, icon sizes, and the choice of
-defaults. That is 55 small files, about 2,900 lines, mostly shadcn/ui's own class strings.
+defaults. That is 57 small files, about 2,900 lines, mostly shadcn/ui's own class strings.
 
 It stops at 86% because it cannot define a value, only use one. The colours, the corner sizes and the
 font come from CSS. You can write the values into every class instead: for Button that raised the
@@ -92,7 +92,7 @@ For an app that already uses Nuxt UI: yes, the look carries over. Before you do,
 - Some defaults change: a Select opens over its trigger, a Textarea grows with its text and ignores
   `rows`, and at most 3 toasts show.
 - shadcn/ui and Nuxt UI both change often. After an update of either, run `vp run parity`. The full run
-  takes about 80 minutes; one page takes about a minute.
+  takes about 90 minutes; one page takes about a minute.
 
 ## Limits of these numbers
 

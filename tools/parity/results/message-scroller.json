@@ -143,8 +143,8 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": 1526,
@@ -168,11 +168,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": 353
@@ -195,11 +195,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": 490
@@ -222,11 +222,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": 307.42
@@ -249,11 +249,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": 17
@@ -275,11 +275,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "[10 10 10 / 10 10 10]"
@@ -301,11 +301,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "Inter Variable"
@@ -327,11 +327,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "14px"
@@ -353,11 +353,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "400"
@@ -379,11 +379,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "20px"
@@ -405,11 +405,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "normal"
@@ -431,11 +431,11 @@
         "light scrolled back with the button",
         "light reset",
         "dark rest",
-        "dark reset",
         "dark scrolled up",
         "dark scrolled up, button hovered",
         "dark scrolled up, button focused",
-        "dark scrolled back with the button"
+        "dark scrolled back with the button",
+        "dark reset"
       ],
       "sample": {
         "reference": "none"
@@ -447,26 +447,26 @@
       "property": "pixels",
       "examples": [
         "Demo",
-        "Reading Scroll State",
-        "Opening Saved Threads"
+        "Opening Saved Threads",
+        "Reading Scroll State"
       ],
       "states": [
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light reset",
-        "light rest",
-        "light scrolled halfway",
+        "dark scrolled up",
+        "dark scrolled up, button hovered",
+        "dark scrolled up, button focused",
+        "dark reset",
         "light opened at the start",
         "light opened at the last anchor",
         "dark opened at the start",
         "dark opened at the last anchor",
+        "light rest",
+        "light scrolled halfway",
         "dark rest",
-        "dark scrolled halfway",
-        "dark scrolled up",
-        "dark scrolled up, button hovered",
-        "dark scrolled up, button focused",
-        "dark reset"
+        "dark scrolled halfway"
       ],
       "sample": {
         "reference": 0,
@@ -699,7 +699,7 @@
         "reference": -1013,
         "skinned": -1019
       },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+      "gap": "shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end."
     },
     {
       "part": "bubble",
@@ -715,7 +715,7 @@
         "reference": -1026,
         "skinned": -1032
       },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+      "gap": "shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end."
     },
     {
       "part": "bubble",
@@ -731,7 +731,7 @@
         "reference": -1013,
         "skinned": -1019
       },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+      "gap": "shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end."
     },
     {
       "part": "screenshot",
@@ -748,7 +748,7 @@
         "reference": 0,
         "skinned": 19057
       },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+      "gap": "shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end."
     },
     {
       "part": "screenshot",

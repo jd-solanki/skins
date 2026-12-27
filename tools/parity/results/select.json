@@ -145,12 +145,12 @@
         "light press trigger 0",
         "light open",
         "light open, last item hovered",
-        "light open, scrolled to the end",
-        "light reopened on the second item",
         "dark press trigger 0",
         "dark open",
-        "dark open, scrolled to the end",
         "dark open, last item hovered",
+        "light open, scrolled to the end",
+        "dark open, scrolled to the end",
+        "light reopened on the second item",
         "dark reopened on the second item"
       ],
       "sample": {

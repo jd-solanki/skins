@@ -106,83 +106,11 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "label",
-      "property": "width",
-      "examples": [
-        "With Form"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "dark open by pointer",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": 67.77,
-        "skinned": 70.67
-      },
-      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
-    },
-    {
-      "part": "input",
-      "property": "x",
-      "examples": [
-        "With Form"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "dark open by pointer",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": 135.77,
-        "skinned": 138.67
-      },
-      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
-    },
-    {
-      "part": "input",
-      "property": "width",
-      "examples": [
-        "With Form"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "dark open by pointer",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": 144.23,
-        "skinned": 141.33
-      },
-      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
-    },
-    {
-      "part": "input",
-      "property": "contentX",
-      "examples": [
-        "With Form"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "dark open by pointer",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": 146.77,
-        "skinned": 149.67
-      },
-      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
-    },
-    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "With Form",
-        "Demo"
+        "Demo",
+        "With Form"
       ],
       "states": [
         "light open by pointer",
@@ -192,7 +120,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 924
+        "skinned": 465
       },
       "gap": "Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that."
     },
@@ -291,6 +219,78 @@
         "skinned": 1187
       },
       "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "label",
+      "property": "width",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 67.77,
+        "skinned": 70.67
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "x",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 135.77,
+        "skinned": 138.67
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "width",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 144.23,
+        "skinned": 141.33
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
+    },
+    {
+      "part": "input",
+      "property": "contentX",
+      "examples": [
+        "With Form"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "dark open by pointer",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": 146.77,
+        "skinned": 149.67
+      },
+      "gap": "The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower."
     }
   ]
 }

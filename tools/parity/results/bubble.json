@@ -20,7 +20,7 @@
       "states": 44,
       "matchingStates": 0,
       "checks": 6380,
-      "matchingChecks": 3347,
+      "matchingChecks": 3372,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -109,15 +109,15 @@
       "property": "textWidth",
       "examples": [
         "Demo",
-        "Reactions",
-        "Variants"
+        "Variants",
+        "Reactions"
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light button hovered",
         "light button pressed",
         "light button focused",
-        "dark rest",
         "dark button hovered",
         "dark button pressed",
         "dark button focused"
@@ -133,16 +133,16 @@
       "property": "textHeight",
       "examples": [
         "Demo",
-        "Reactions",
         "Variants",
-        "Group Demo"
+        "Group Demo",
+        "Reactions"
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light button hovered",
         "light button pressed",
         "light button focused",
-        "dark rest",
         "dark button hovered",
         "dark button pressed",
         "dark button focused"
@@ -150,28 +150,6 @@
       "sample": {
         "reference": 39.75,
         "skinned": 68.5
-      },
-      "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
-    },
-    {
-      "part": "content",
-      "property": "textY",
-      "examples": [
-        "Reactions"
-      ],
-      "states": [
-        "light rest",
-        "light button hovered",
-        "light button pressed",
-        "light button focused",
-        "dark rest",
-        "dark button hovered",
-        "dark button pressed",
-        "dark button focused"
-      ],
-      "sample": {
-        "reference": 309.25,
-        "skinned": 281.25
       },
       "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
     },
@@ -208,6 +186,28 @@
         "skinned": 244
       },
       "gap": "The lighter text of the secondary bubble, as above."
+    },
+    {
+      "part": "content",
+      "property": "textY",
+      "examples": [
+        "Reactions"
+      ],
+      "states": [
+        "light rest",
+        "light button hovered",
+        "light button pressed",
+        "light button focused",
+        "dark rest",
+        "dark button hovered",
+        "dark button pressed",
+        "dark button focused"
+      ],
+      "sample": {
+        "reference": 309.25,
+        "skinned": 281.25
+      },
+      "gap": "Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves."
     },
     {
       "part": "button",

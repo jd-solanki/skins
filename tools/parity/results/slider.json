@@ -87,20 +87,20 @@
       "part": "thumb",
       "property": "shadow",
       "examples": [
-        "Range",
         "Demo",
-        "Controlled",
-        "Vertical",
-        "Minimum and Maximum",
+        "Range",
         "Multiple Thumbs",
+        "Vertical",
+        "Controlled",
+        "Minimum and Maximum",
         "Vertical Range"
       ],
       "states": [
         "light focus thumb 0",
-        "light focus thumb 1",
-        "light focus thumb 2",
         "dark focus thumb 0",
+        "light focus thumb 1",
         "dark focus thumb 1",
+        "light focus thumb 2",
         "dark focus thumb 2"
       ],
       "sample": {
@@ -113,20 +113,20 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Range",
         "Demo",
-        "Controlled",
-        "Vertical",
-        "Minimum and Maximum",
+        "Range",
         "Multiple Thumbs",
+        "Vertical",
+        "Controlled",
+        "Minimum and Maximum",
         "Vertical Range"
       ],
       "states": [
         "light focus thumb 0",
-        "light focus thumb 1",
-        "light focus thumb 2",
         "dark focus thumb 0",
+        "light focus thumb 1",
         "dark focus thumb 1",
+        "light focus thumb 2",
         "dark focus thumb 2"
       ],
       "sample": {

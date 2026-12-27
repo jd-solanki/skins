@@ -61,8 +61,8 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 | [Tabs](#tabs) | 61% | 85% | 99% | 87 of 114 | 0 of 7 | No | 3 |
 | [Textarea](#textarea) | 61% | 78% | 100% | 60 of 60 | 7 of 7 | No | 0 |
 | [Toast](#toast) | 53% | 80% | 100% | 54 of 54 | 6 of 6 | No | 0 |
-| [Toggle](#toggle) | 48% | 79% | 100% | 120 of 120 | 8 of 8 | No | 0 |
-| [Toggle Group](#toggle-group) | 58% | 84% | 99% | 264 of 284 | 11 of 12 | No | 1 |
+| [Toggle](#toggle) | 48% | 75% | 100% | 120 of 120 | 8 of 8 | No | 0 |
+| [Toggle Group](#toggle-group) | 58% | 81% | 99% | 264 of 284 | 11 of 12 | No | 1 |
 | [Tooltip](#tooltip) | 55% | 83% | 100% | 40 of 40 | 5 of 5 | No | 0 |
 | [Trace](#trace) | 71% | 84% | 97% | 18 of 76 | 4 of 17 | No | 9 |
 
@@ -70,23 +70,23 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 
 | Block | Checks: Nuxt UI as shipped | Checks: app config only | Checks: whole skin | Matching states | Examples at parity | Needs more than tokens | Gaps |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [dashboard-01](#dashboard-01) | 61% | 86% | 99% | 0 of 124 | 0 of 1 | No | 7 |
-| [sidebar-01](#sidebar-01) | 62% | 79% | 99% | 18 of 36 | 0 of 1 | No | 2 |
-| [sidebar-02](#sidebar-02) | 64% | 78% | 99% | 20 of 40 | 0 of 1 | No | 2 |
-| [sidebar-03](#sidebar-03) | 63% | 79% | 100% | 34 of 34 | 1 of 1 | No | 0 |
-| [sidebar-04](#sidebar-04) | 61% | 79% | 100% | 34 of 34 | 1 of 1 | No | 0 |
-| [sidebar-05](#sidebar-05) | 63% | 81% | 100% | 44 of 44 | 1 of 1 | No | 0 |
-| [sidebar-06](#sidebar-06) | 66% | 84% | 99% | 21 of 22 | 0 of 1 | No | 1 |
-| [sidebar-07](#sidebar-07) | 62% | 82% | 99% | 35 of 42 | 0 of 1 | No | 3 |
-| [sidebar-08](#sidebar-08) | 63% | 83% | 99% | 33 of 34 | 0 of 1 | No | 1 |
-| [sidebar-09](#sidebar-09) | 71% | 84% | 99% | 22 of 24 | 0 of 1 | No | 1 |
-| [sidebar-10](#sidebar-10) | 59% | 84% | 99% | 29 of 34 | 0 of 1 | No | 3 |
-| [sidebar-11](#sidebar-11) | 61% | 82% | 99% | 0 of 26 | 0 of 1 | No | 2 |
-| [sidebar-12](#sidebar-12) | 65% | 81% | 100% | 2 of 20 | 0 of 1 | No | 1 |
-| [sidebar-13](#sidebar-13) | 57% | 80% | 99% | 20 of 22 | 0 of 1 | No | 1 |
-| [sidebar-14](#sidebar-14) | 61% | 79% | 100% | 30 of 30 | 1 of 1 | No | 0 |
-| [sidebar-15](#sidebar-15) | 58% | 83% | 100% | 0 of 48 | 0 of 1 | No | 2 |
-| [sidebar-16](#sidebar-16) | 62% | 82% | 97% | 0 of 46 | 0 of 1 | No | 3 |
+| [dashboard-01](#dashboard-01) | 61% | 87% | 99% | 0 of 124 | 0 of 1 | No | 7 |
+| [sidebar-01](#sidebar-01) | 63% | 88% | 99% | 18 of 36 | 0 of 1 | No | 2 |
+| [sidebar-02](#sidebar-02) | 64% | 85% | 99% | 20 of 40 | 0 of 1 | No | 2 |
+| [sidebar-03](#sidebar-03) | 63% | 88% | 100% | 34 of 34 | 1 of 1 | No | 0 |
+| [sidebar-04](#sidebar-04) | 61% | 88% | 100% | 34 of 34 | 1 of 1 | No | 0 |
+| [sidebar-05](#sidebar-05) | 63% | 87% | 100% | 44 of 44 | 1 of 1 | No | 0 |
+| [sidebar-06](#sidebar-06) | 67% | 86% | 99% | 21 of 22 | 0 of 1 | No | 1 |
+| [sidebar-07](#sidebar-07) | 62% | 86% | 99% | 35 of 42 | 0 of 1 | No | 3 |
+| [sidebar-08](#sidebar-08) | 63% | 88% | 99% | 33 of 34 | 0 of 1 | No | 1 |
+| [sidebar-09](#sidebar-09) | 71% | 85% | 99% | 22 of 24 | 0 of 1 | No | 1 |
+| [sidebar-10](#sidebar-10) | 59% | 91% | 99% | 29 of 34 | 0 of 1 | No | 3 |
+| [sidebar-11](#sidebar-11) | 61% | 89% | 99% | 0 of 26 | 0 of 1 | No | 2 |
+| [sidebar-12](#sidebar-12) | 65% | 83% | 100% | 2 of 20 | 0 of 1 | No | 1 |
+| [sidebar-13](#sidebar-13) | 57% | 85% | 99% | 20 of 22 | 0 of 1 | No | 1 |
+| [sidebar-14](#sidebar-14) | 61% | 88% | 100% | 30 of 30 | 1 of 1 | No | 0 |
+| [sidebar-15](#sidebar-15) | 58% | 87% | 100% | 0 of 48 | 0 of 1 | No | 2 |
+| [sidebar-16](#sidebar-16) | 62% | 86% | 97% | 0 of 46 | 0 of 1 | No | 3 |
 | [login-01](#login-01) | 64% | 86% | 100% | 28 of 28 | 1 of 1 | Yes | 0 |
 | [login-02](#login-02) | 72% | 84% | 100% | 28 of 28 | 1 of 1 | Yes | 0 |
 | [login-03](#login-03) | 64% | 84% | 100% | 46 of 46 | 1 of 1 | Yes | 0 |
@@ -133,10 +133,10 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Nuxt UI has no row of attachments. Its scroll area fades the end of the row the same way, but its mask blends the first icon and the left edge of the first card slightly differently.
 - Nuxt UI's ChatAttachment has one status, idle, for a file that waits and for one that is done. The skin gives it the look of the done one, so a waiting file has no dashed border.
 - Nuxt UI's ChatAttachment has one button, which removes the file, and no slot for more. A card that opens a dialog is a button itself, so it cannot hold even that one.
 - The missing buttons and the dashed border, as above. Nuxt UI also has no processing status, so that file shows the spinner of an upload.
+- Nuxt UI has no row of attachments. Its scroll area fades the end of the row the same way, but its mask blends the first icon and the left edge of the first card slightly differently.
 
 No counterpart:
 
@@ -193,8 +193,8 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this.
 - The docs mark the spinner after "Downloading" as an icon at the start, which trims the padding on the side without the icon. Nuxt UI knows where its icon is, so the skin trims the side of the icon, as shadcn/ui does for a correctly marked one.
+- shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this.
 
 ### Button Group
 
@@ -205,9 +205,9 @@ With the app config only, these still differ: background, border-bottom, border-
 Gaps:
 
 - shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this.
-- Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place.
 - The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon.
 - shadcn/ui dims an addon when the app also sets `data-disabled` on the group, which the docs do not do here. Nuxt UI has only the input's `disabled`, so the skin dims the slots of every disabled input.
+- Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place.
 
 ### Calendar
 
@@ -223,12 +223,12 @@ Needs more than the app config and the shared tokens:
 
 Gaps:
 
-- shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is.
-- shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it.
 - A day of the next or previous month takes focus in shadcn/ui when it is clicked, and shows the ring. Reka UI gives such a day no tab index, so it can be clicked but not focused.
-- shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as "June - July 2025", and a skin cannot split it.
 - The docs give this example a copy of the Calendar with its own corners. The skin follows the Calendar that shadcn/ui installs. The boxes have no background here, so nothing shows.
 - date-fns shortens the Persian weekdays to a number and a letter, such as 1ش. Nuxt UI takes their names from the browser, which knows one letter or the whole name.
+- shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as "June - July 2025", and a skin cannot split it.
+- shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is.
+- shadcn/ui writes the number of a week with two digits, such as 01. Nuxt UI writes 1, and has no slot to change it.
 
 No counterpart:
 
@@ -266,20 +266,20 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- A script draws the bars. shadcn/ui's have four round corners, a 4px gap in a group and a grey band behind the hovered group. Nuxt UI's have two round corners, other widths and heights, and no band.
+- The boxes match. The text inside them is the axis and tooltip text of the gaps below.
 - The box itself matches. The text inside it is the axis, legend and tooltip text of the gaps below.
+- A script leaves out the days that do not fit. The docs ask recharts for 32px between two labels, TanStack Charts packs them closer, and Nuxt UI's Chart has no prop for it.
+- A script draws the bars. shadcn/ui's have four round corners, a 4px gap in a group and a grey band behind the hovered group. Nuxt UI's have two round corners, other widths and heights, and no band.
+- recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides.
+- The docs format a label twice: short on the axis (Jan) and long in the tooltip (January). Nuxt UI's Chart shows the text of the data in both places, and formats only values.
 - A script places the plot. recharts keeps a 5px margin and 30px for the axis, TanStack Charts measures the labels and leaves 4px. Only a hand-written `definition` can set other margins. The colour differs too, which the tool cannot read from SVG text: shadcn/ui asks for muted-foreground, but its selector misses the class names of recharts 3.8, so recharts' own #666 shows. The skin uses the colour shadcn/ui asks for.
+- shadcn/ui turns off the outline of a focused chart and shows only the tooltip. The skin keeps Nuxt UI's focus ring, in shadcn/ui's ring colour, so keyboard users can see where they are.
 - A script places the legend, by default above the plot where shadcn/ui's is below. It also spaces the entries for its own 11px text before the skin sets 12px. Only a hand-written `definition` can move it.
 - The boxes are not the same thing. shadcn/ui's legend is HTML: a row as wide as the plot with padding, and labels that contain their swatch. Nuxt UI's is SVG text next to a circle.
 - Not visible. The skin cuts the same 8px rounded square out of a 12px SVG circle, which has a fill and a clip path where shadcn/ui's div has a background and a radius.
-- recharts puts the tooltip beside the pointer or the category. Nuxt UI centres it above the nearest data point, whose place on the screen its plot decides.
-- The docs format a label twice: short on the axis (Jan) and long in the tooltip (January). Nuxt UI's Chart shows the text of the data in both places, and formats only values.
-- A script draws the ring. recharts fills 80% of the box and starts at the right, counterclockwise. Nuxt UI fills the whole box and starts at the top, clockwise, and its `thickness` prop only moves the inner edge.
-- shadcn/ui turns off the outline of a focused chart and shows only the tooltip. The skin keeps Nuxt UI's focus ring, in shadcn/ui's ring colour, so keyboard users can see where they are.
-- The boxes match. The text inside them is the axis and tooltip text of the gaps below.
-- A script leaves out the days that do not fit. The docs ask recharts for 32px between two labels, TanStack Charts packs them closer, and Nuxt UI's Chart has no prop for it.
-- A script draws the curves on a scale with other steps and another height. On hover, shadcn/ui puts a dot on every line and Nuxt UI only on the nearest one.
 - recharts picks the steps 0, 80, 160 to 320 for this data and TanStack Charts 0, 100, 200 to 400. The labels are different numbers in different places, and Nuxt UI's Chart has no prop for the steps.
+- A script draws the curves on a scale with other steps and another height. On hover, shadcn/ui puts a dot on every line and Nuxt UI only on the nearest one.
+- A script draws the ring. recharts fills 80% of the box and starts at the right, counterclockwise. Nuxt UI fills the whole box and starts at the top, clockwise, and its `thickness` prop only moves the inner edge.
 
 No counterpart:
 
@@ -294,9 +294,9 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.
 - The taller label makes the first row 3.25px taller, which moves everything under it.
 - The first row uses shadcn/ui's Label, with a line height of 1, and every other row its FieldLabel, with 1.375. Nuxt UI's Checkbox has one label for both, and the skin matches the FieldLabel.
+- Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.
 
 ### Collapsible
 
@@ -316,12 +316,12 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks.
-- Two pixels in the "(br)" of a description. React writes it as four pieces of text and Nuxt UI as one, and the browser rounds where each piece starts.
-- Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off.
 - Base UI opens the popup when the pointer goes down, Reka UI when it comes up again. That is script, which a skin cannot reach.
 - The same early opening: while the button is held down, Base UI has already moved the focus to the input and shows the button of an open popup.
+- Reka UI highlights the first item when the popup opens, so Enter picks it. Base UI highlights nothing until an arrow key or the pointer does. Hiding the highlight would hide what Enter picks.
+- Reka UI also highlights the first match after every typed letter. Base UI does that only with `autoHighlight`, and those examples match. Nuxt UI has no prop that turns it off.
 - Base UI keeps the focus in the input after an item is clicked, so its focus ring stays. In Reka UI the click moves the focus to the item, and it is lost when the popup closes.
+- Two pixels in the "(br)" of a description. React writes it as four pieces of text and Nuxt UI as one, and the browser rounds where each piece starts.
 
 ### Command
 
@@ -407,8 +407,8 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- A few pixels on the edge of the last letter of "⇧⌘P". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string.
 - shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released.
+- A few pixels on the edge of the last letter of "⇧⌘P". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string.
 - In dark mode, shadcn/ui's trigger keeps its hover background while the menu it opened is under the pointer's reach. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered. Only the `modal` prop changes that, and it also changes how the menu behaves.
 
 ### Empty
@@ -430,11 +430,11 @@ Needs more than the app config and the shared tokens:
 Gaps:
 
 - Base UI caps a menu over the trigger at the space below the trigger, which its script measures. Reka UI lets the menu run to the window's edge and gives CSS no such measurement in this position.
-- Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has.
 - shadcn/ui has two parts for the name of a field, and the title is 0.75px taller than the label. Nuxt UI's FormField has one label, which matches the other. The difference rounds away in the screenshots.
 - On purpose: shadcn/ui's thumb has a focus ring in its classes, but Base UI focuses an input inside the thumb, so the ring never shows. The skin shows it, because without it keyboard users cannot see where they are.
 - shadcn/ui fades the label of a disabled checkbox only when the app also marks the field as disabled, which the docs leave out here. Nuxt UI knows it from the checkbox, so its label always fades.
 - Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.
+- Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has.
 
 No counterpart:
 
@@ -477,9 +477,9 @@ Gaps:
 - A pressed button moves down 1px, unless it opens a popup. In Nuxt UI the button itself opens the popover. In shadcn/ui's docs the addon around it does.
 - In shadcn/ui's docs the whole addon around the button opens the popover, so the popover lines up with the addon and the button does not know that it is open. A slot of Nuxt UI's Input is no component and cannot be a trigger, so the button is: the popover starts 8px further right and 6px higher, and the button takes its open colour.
 - shadcn/ui's docs colour the fill and stroke of the star. Nuxt UI draws an icon as a mask, which only has a text colour. The screenshots match.
-- The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field.
 - Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script.
 - In dark mode, shadcn/ui's trigger keeps its hover background under the pointer. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered.
+- The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field.
 
 No counterpart:
 
@@ -493,8 +493,8 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- One pixel at the edge of a digit: the browser places text in an input differently.
 - shadcn/ui draws its own caret in the empty slot, 16px high. Nuxt UI shows the browser's caret there, which screenshots leave out. No other pixel differs.
+- One pixel at the edge of a digit: the browser places text in an input differently.
 - shadcn/ui draws the error ring around a group of slots. Nuxt UI has no element for that group, so the skin draws the ring on the slots and clips it to the outside of the group.
 - Three edge pixels on the round corner of a group, shaded differently because the skin clips the ring there.
 - shadcn/ui stacks two translucent rings on the focused slot of an invalid group: its own, over the one of the group. Nuxt UI has one element for both, so the ring there is lighter.
@@ -528,9 +528,9 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button.
 - Nuxt UI's ChatMessage has no reactions. The page puts them inside the box, where they count as its text. They are compared by themselves.
 - Nuxt UI's ChatShimmer takes one plain text, so the name of who is typing cannot be bolder than the rest.
+- Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button.
 
 ### Message Scroller
 
@@ -548,7 +548,7 @@ Gaps:
 - The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it.
 - shadcn/ui fades the messages at the bottom of the scroll area until its end is reached. In Nuxt UI that area is the app's own element and holds the scroll button too, so a fade on it would also fade the button.
 - shadcn/ui scrolls any item marked as an anchor to the top, and makes room below it. Nuxt UI does this for a sent user message only, not for a marker.
-- shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end.
+- shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end.
 - The docs announce the loaded history with a Sonner toast. The skin gives Nuxt UI's toast the look of shadcn/ui's own Toast instead.
 
 No counterpart:
@@ -564,8 +564,8 @@ With the app config only, these still differ: background, color, fontFamily, hei
 
 Gaps:
 
-- Letters half a pixel to the side. Reka UI rounds the popup's distance to the bar, so a bar that starts between two pixels takes the popup with it. shadcn/ui's popup always starts on a whole pixel.
 - shadcn/ui's disabled trigger looks enabled: Base UI marks it with `aria-disabled` and the component only styles `:disabled`. The skin keeps the faded look shadcn/ui's classes ask for, because a disabled item has to look disabled.
+- Letters half a pixel to the side. Reka UI rounds the popup's distance to the bar, so a bar that starts between two pixels takes the popup with it. shadcn/ui's popup always starts on a whole pixel.
 
 ### Pagination
 
@@ -591,9 +591,9 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower.
 - Both libraries focus the first field as the popover opens. Reka UI's script also selects its text, and the browser highlights that.
 - When nothing inside a popover can take focus, Base UI focuses the popover itself. Reka UI leaves the focus on the trigger, which rightly keeps its ring.
+- The label and the input share the row by shrinking, and shadcn/ui's input shrinks less because of its own padding. Nuxt UI's sits in two wrappers without padding, so it ends up 3px narrower.
 
 No counterpart:
 
@@ -629,8 +629,8 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Base UI renders a disabled radio as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.
 - This example uses shadcn/ui's Label, with a line height of 1, and every other one its FieldLabel, with 1.375. Nuxt UI's RadioGroup has one label for both, and the skin matches the FieldLabel, so each row is 3.25px taller.
+- Base UI renders a disabled radio as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference.
 
 ### Resizable
 
@@ -707,13 +707,13 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
-- Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge.
-- Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.
-- Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge.
 - The chevron of the open submenu. The docs example asks for a turned one with `data-[state=open]`, which Base UI never sets, so shadcn/ui's keeps pointing right. Nuxt UI's turns.
 - The icon of the hovered "More" item. Nuxt UI sets the colour of an icon again on hover, so the faded colour the example gives it does not hold there.
 - The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted.
 - The button of the open project menu. The skin keeps the background of an open ghost button. shadcn/ui's sidebar blocks ask for it with a class, but this example does not, and an app config cannot tell the two apart.
+- Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.
+- Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge.
+- Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge.
 
 No counterpart:
 
@@ -825,15 +825,15 @@ With the app config only, these still differ: background, border-left, color, co
 
 Gaps:
 
-- Nuxt UI's ChatTool has no look for a step that has not started.
-- shadcn/ui sets the text size and the colour on the line inside the trigger, Nuxt UI on the trigger. The title inside, which shows them, is compared by itself.
 - Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own.
-- Reka UI keeps the content of a closed row in the page, where its text still counts. It does not show.
-- The focus outline of the Link, as above.
-- A failed ChatTool always shows an icon. shadcn/ui's summary of the turn has none, so its title starts further left.
+- Nuxt UI's ChatTool has no look for a step that has not started.
 - Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. The box of the label is wider, which does not show.
-- Nuxt UI only has a code block for Markdown content, so the diff is the page's own. It has no fade where a long line runs out of the box.
 - Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own.
+- shadcn/ui sets the text size and the colour on the line inside the trigger, Nuxt UI on the trigger. The title inside, which shows them, is compared by itself.
+- The focus outline of the Link, as above.
+- Reka UI keeps the content of a closed row in the page, where its text still counts. It does not show.
+- Nuxt UI only has a code block for Markdown content, so the diff is the page's own. It has no fade where a long line runs out of the box.
+- A failed ChatTool always shows an icon. shadcn/ui's summary of the turn has none, so its title starts further left.
 
 No counterpart:
 

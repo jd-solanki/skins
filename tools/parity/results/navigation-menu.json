@@ -85,34 +85,6 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Align End"
-      ],
-      "states": [
-        "light hover Resources",
-        "light press Resources",
-        "light keyboard open Resources",
-        "light hover link 0 of Resources",
-        "light focus link 0 of Resources",
-        "light hover link 1 of Resources",
-        "light focus link 1 of Resources",
-        "dark hover Resources",
-        "dark press Resources",
-        "dark keyboard open Resources",
-        "dark hover link 0 of Resources",
-        "dark focus link 0 of Resources",
-        "dark hover link 1 of Resources",
-        "dark focus link 1 of Resources"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 78
-      },
-      "gap": "Letters half a pixel to the side. Reka UI rounds the popup's distance to the bar, so a bar that starts between two pixels takes the popup with it. shadcn/ui's popup always starts on a whole pixel."
-    },
-    {
       "part": "link",
       "property": "opacity",
       "examples": [
@@ -199,6 +171,34 @@
         "skinned": "[255 255 255 / 0 0 0]"
       },
       "gap": "shadcn/ui's disabled trigger looks enabled: Base UI marks it with `aria-disabled` and the component only styles `:disabled`. The skin keeps the faded look shadcn/ui's classes ask for, because a disabled item has to look disabled."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Align End"
+      ],
+      "states": [
+        "light hover Resources",
+        "light press Resources",
+        "light keyboard open Resources",
+        "light hover link 0 of Resources",
+        "light focus link 0 of Resources",
+        "light hover link 1 of Resources",
+        "light focus link 1 of Resources",
+        "dark hover Resources",
+        "dark press Resources",
+        "dark keyboard open Resources",
+        "dark hover link 0 of Resources",
+        "dark focus link 0 of Resources",
+        "dark hover link 1 of Resources",
+        "dark focus link 1 of Resources"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 78
+      },
+      "gap": "Letters half a pixel to the side. Reka UI rounds the popup's distance to the bar, so a bar that starts between two pixels takes the popup with it. shadcn/ui's popup always starts on a whole pixel."
     }
   ]
 }

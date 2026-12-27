@@ -175,230 +175,6 @@
       "part": "root",
       "property": "height",
       "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 88.25,
-        "skinned": 65.25
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "root",
-      "property": "textWidth",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 260.14,
-        "skinned": 170.63
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "root",
-      "property": "textHeight",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 41.25,
-        "skinned": 62.25
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "description",
-      "property": "width",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 400,
-        "skinned": 200
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "description",
-      "property": "height",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 21,
-        "skinned": 42
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "description",
-      "property": "textWidth",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 260.14,
-        "skinned": 170.63
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "description",
-      "property": "textHeight",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 17,
-        "skinned": 38
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "control",
-      "property": "x",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 40,
-        "skinned": 252
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "control",
-      "property": "y",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 171.25,
-        "skinned": 115
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "control",
-      "property": "width",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 400,
-        "skinned": 188
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "control",
-      "property": "contentX",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 51,
-        "skinned": 263
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "button",
-      "property": "y",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 227.25,
-        "skinned": 204.25
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "button",
-      "property": "textY",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 234.25,
-        "skinned": 211.25
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Responsive Layout"
-      ],
-      "states": [
-        "light narrow",
-        "dark narrow"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 38941
-      },
-      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
-    },
-    {
-      "part": "root",
-      "property": "height",
-      "examples": [
         "Slider"
       ],
       "states": [
@@ -632,6 +408,230 @@
         "skinned": "missing"
       },
       "gap": "Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
+    },
+    {
+      "part": "root",
+      "property": "height",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 88.25,
+        "skinned": 65.25
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "root",
+      "property": "textWidth",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 260.14,
+        "skinned": 170.63
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "root",
+      "property": "textHeight",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 41.25,
+        "skinned": 62.25
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "description",
+      "property": "width",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 400,
+        "skinned": 200
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "description",
+      "property": "height",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 21,
+        "skinned": 42
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "description",
+      "property": "textWidth",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 260.14,
+        "skinned": 170.63
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "description",
+      "property": "textHeight",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 17,
+        "skinned": 38
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "control",
+      "property": "x",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 40,
+        "skinned": 252
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "control",
+      "property": "y",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 171.25,
+        "skinned": 115
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "control",
+      "property": "width",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 400,
+        "skinned": 188
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "control",
+      "property": "contentX",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 51,
+        "skinned": 263
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "button",
+      "property": "y",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 227.25,
+        "skinned": 204.25
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "button",
+      "property": "textY",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 234.25,
+        "skinned": 211.25
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Responsive Layout"
+      ],
+      "states": [
+        "light narrow",
+        "dark narrow"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 38941
+      },
+      "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
     }
   ]
 }

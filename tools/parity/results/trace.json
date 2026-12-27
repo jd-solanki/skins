@@ -29,7 +29,7 @@
       "states": 76,
       "matchingStates": 0,
       "checks": 16850,
-      "matchingChecks": 11974,
+      "matchingChecks": 11992,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -123,6 +123,146 @@
   "pixelsOnly": [],
   "remaining": [
     {
+      "part": "link",
+      "property": "radius-top-left",
+      "examples": [
+        "Demo",
+        "Link",
+        "Dialog",
+        "Sheet",
+        "Sources",
+        "Chain of Thought",
+        "Commit",
+        "Whole Turn"
+      ],
+      "states": [
+        "light all toggled",
+        "dark all toggled",
+        "light rest",
+        "light hover link 0",
+        "light focus link 0",
+        "dark rest",
+        "dark hover link 0",
+        "dark focus link 0",
+        "light opened",
+        "dark opened",
+        "light hover trigger 0",
+        "light focus trigger 0",
+        "dark hover trigger 0",
+        "dark focus trigger 0"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 8
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
+      "part": "link",
+      "property": "radius-top-right",
+      "examples": [
+        "Demo",
+        "Link",
+        "Dialog",
+        "Sheet",
+        "Sources",
+        "Chain of Thought",
+        "Commit",
+        "Whole Turn"
+      ],
+      "states": [
+        "light all toggled",
+        "dark all toggled",
+        "light rest",
+        "light hover link 0",
+        "light focus link 0",
+        "dark rest",
+        "dark hover link 0",
+        "dark focus link 0",
+        "light opened",
+        "dark opened",
+        "light hover trigger 0",
+        "light focus trigger 0",
+        "dark hover trigger 0",
+        "dark focus trigger 0"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 8
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
+      "part": "link",
+      "property": "radius-bottom-right",
+      "examples": [
+        "Demo",
+        "Link",
+        "Dialog",
+        "Sheet",
+        "Sources",
+        "Chain of Thought",
+        "Commit",
+        "Whole Turn"
+      ],
+      "states": [
+        "light all toggled",
+        "dark all toggled",
+        "light rest",
+        "light hover link 0",
+        "light focus link 0",
+        "dark rest",
+        "dark hover link 0",
+        "dark focus link 0",
+        "light opened",
+        "dark opened",
+        "light hover trigger 0",
+        "light focus trigger 0",
+        "dark hover trigger 0",
+        "dark focus trigger 0"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 8
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
+      "part": "link",
+      "property": "radius-bottom-left",
+      "examples": [
+        "Demo",
+        "Link",
+        "Dialog",
+        "Sheet",
+        "Sources",
+        "Chain of Thought",
+        "Commit",
+        "Whole Turn"
+      ],
+      "states": [
+        "light all toggled",
+        "dark all toggled",
+        "light rest",
+        "light hover link 0",
+        "light focus link 0",
+        "dark rest",
+        "dark hover link 0",
+        "dark focus link 0",
+        "light opened",
+        "dark opened",
+        "light hover trigger 0",
+        "light focus trigger 0",
+        "dark hover trigger 0",
+        "dark focus trigger 0"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 8
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
       "part": "icon",
       "property": "opacity",
       "examples": [
@@ -171,27 +311,109 @@
       "gap": "Nuxt UI's ChatTool has no look for a step that has not started."
     },
     {
-      "part": "trigger",
-      "property": "fontSize",
+      "part": "title",
+      "property": "width",
       "examples": [
-        "Open State",
-        "Chain of Thought",
-        "Whole Turn",
-        "Thinking",
-        "Collapsible",
-        "Commit",
-        "Sources"
+        "Description",
+        "Whole Turn"
       ],
       "states": [
         "light rest",
-        "light all toggled",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 292.98,
+        "skinned": 360
+      },
+      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. The box of the label is wider, which does not show."
+    },
+    {
+      "part": "title",
+      "property": "textWidth",
+      "examples": [
+        "Description",
+        "Whole Turn"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 410.98,
+        "skinned": 478
+      },
+      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. The box of the label is wider, which does not show."
+    },
+    {
+      "part": "description",
+      "property": "x",
+      "examples": [
+        "Description"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 364.98,
+        "skinned": 482.98
+      },
+      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
+    },
+    {
+      "part": "description",
+      "property": "textX",
+      "examples": [
+        "Description"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 364.98,
+        "skinned": 482.98
+      },
+      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Description"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 352
+      },
+      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
+    },
+    {
+      "part": "trigger",
+      "property": "fontSize",
+      "examples": [
+        "Collapsible",
+        "Open State",
+        "Sources",
+        "Chain of Thought",
+        "Commit",
+        "Whole Turn",
+        "Thinking"
+      ],
+      "states": [
+        "light rest",
         "light hover trigger 0",
         "light focus trigger 0",
-        "light opened",
+        "light all toggled",
         "dark rest",
-        "dark all toggled",
         "dark hover trigger 0",
         "dark focus trigger 0",
+        "dark all toggled",
+        "light opened",
         "dark opened"
       ],
       "sample": {
@@ -204,24 +426,24 @@
       "part": "trigger",
       "property": "lineHeight",
       "examples": [
-        "Open State",
-        "Chain of Thought",
-        "Whole Turn",
-        "Thinking",
         "Collapsible",
+        "Open State",
+        "Sources",
+        "Chain of Thought",
         "Commit",
-        "Sources"
+        "Whole Turn",
+        "Thinking"
       ],
       "states": [
         "light rest",
-        "light all toggled",
         "light hover trigger 0",
         "light focus trigger 0",
-        "light opened",
+        "light all toggled",
         "dark rest",
-        "dark all toggled",
         "dark hover trigger 0",
         "dark focus trigger 0",
+        "dark all toggled",
+        "light opened",
         "dark opened"
       ],
       "sample": {
@@ -232,167 +454,78 @@
     },
     {
       "part": "link",
-      "property": "radius-top-left",
-      "examples": [
-        "Sheet",
-        "Chain of Thought",
-        "Demo",
-        "Dialog",
-        "Whole Turn",
-        "Commit",
-        "Link",
-        "Sources"
-      ],
-      "states": [
-        "light rest",
-        "light opened",
-        "light hover trigger 0",
-        "light focus trigger 0",
-        "light all toggled",
-        "light hover link 0",
-        "light focus link 0",
-        "dark rest",
-        "dark opened",
-        "dark hover trigger 0",
-        "dark focus trigger 0",
-        "dark hover link 0",
-        "dark focus link 0",
-        "dark all toggled"
-      ],
-      "sample": {
-        "reference": 10,
-        "skinned": 8
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
-      "part": "link",
-      "property": "radius-top-right",
-      "examples": [
-        "Sheet",
-        "Chain of Thought",
-        "Demo",
-        "Dialog",
-        "Whole Turn",
-        "Commit",
-        "Link",
-        "Sources"
-      ],
-      "states": [
-        "light rest",
-        "light opened",
-        "light hover trigger 0",
-        "light focus trigger 0",
-        "light all toggled",
-        "light hover link 0",
-        "light focus link 0",
-        "dark rest",
-        "dark opened",
-        "dark hover trigger 0",
-        "dark focus trigger 0",
-        "dark hover link 0",
-        "dark focus link 0",
-        "dark all toggled"
-      ],
-      "sample": {
-        "reference": 10,
-        "skinned": 8
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
-      "part": "link",
-      "property": "radius-bottom-right",
-      "examples": [
-        "Sheet",
-        "Chain of Thought",
-        "Demo",
-        "Dialog",
-        "Whole Turn",
-        "Commit",
-        "Link",
-        "Sources"
-      ],
-      "states": [
-        "light rest",
-        "light opened",
-        "light hover trigger 0",
-        "light focus trigger 0",
-        "light all toggled",
-        "light hover link 0",
-        "light focus link 0",
-        "dark rest",
-        "dark opened",
-        "dark hover trigger 0",
-        "dark focus trigger 0",
-        "dark hover link 0",
-        "dark focus link 0",
-        "dark all toggled"
-      ],
-      "sample": {
-        "reference": 10,
-        "skinned": 8
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
-      "part": "link",
-      "property": "radius-bottom-left",
-      "examples": [
-        "Sheet",
-        "Chain of Thought",
-        "Demo",
-        "Dialog",
-        "Whole Turn",
-        "Commit",
-        "Link",
-        "Sources"
-      ],
-      "states": [
-        "light rest",
-        "light opened",
-        "light hover trigger 0",
-        "light focus trigger 0",
-        "light all toggled",
-        "light hover link 0",
-        "light focus link 0",
-        "dark rest",
-        "dark opened",
-        "dark hover trigger 0",
-        "dark focus trigger 0",
-        "dark hover link 0",
-        "dark focus link 0",
-        "dark all toggled"
-      ],
-      "sample": {
-        "reference": 10,
-        "skinned": 8
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
-      "part": "link",
       "property": "color",
       "examples": [
-        "Sheet",
+        "Link",
         "Dialog",
-        "Link"
+        "Sheet"
       ],
       "states": [
         "light rest",
-        "light opened",
-        "light focus link 0",
         "light hover link 0",
+        "light focus link 0",
         "dark rest",
-        "dark opened",
         "dark hover link 0",
-        "dark focus link 0"
+        "dark focus link 0",
+        "light opened",
+        "dark opened"
       ],
       "sample": {
         "reference": "[10 10 10 / 10 10 10]",
         "skinned": "[115 115 115 / 115 115 115]"
       },
       "gap": "shadcn/ui sets the text size and the colour on the line inside the trigger, Nuxt UI on the trigger. The title inside, which shows them, is compared by itself."
+    },
+    {
+      "part": "link",
+      "property": "shadow",
+      "examples": [
+        "Link",
+        "Dialog"
+      ],
+      "states": [
+        "light focus link 0",
+        "dark focus link 0"
+      ],
+      "sample": {
+        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
+        "skinned": "none"
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
+      "part": "link",
+      "property": "outline",
+      "examples": [
+        "Link",
+        "Dialog"
+      ],
+      "states": [
+        "light focus link 0",
+        "dark focus link 0"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "3px solid 0px [197 197 197 / 6 6 6]"
+      },
+      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Link",
+        "Dialog"
+      ],
+      "states": [
+        "light focus link 0",
+        "dark focus link 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1342
+      },
+      "gap": "The focus outline of the Link, as above."
     },
     {
       "part": "content",
@@ -437,55 +570,20 @@
       "gap": "Reka UI keeps the content of a closed row in the page, where its text still counts. It does not show."
     },
     {
-      "part": "link",
-      "property": "shadow",
-      "examples": [
-        "Dialog",
-        "Link"
-      ],
-      "states": [
-        "light focus link 0",
-        "dark focus link 0"
-      ],
-      "sample": {
-        "reference": "0px 0px 0px 3px [227 227 227 / 49 49 49]",
-        "skinned": "none"
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
-      "part": "link",
-      "property": "outline",
-      "examples": [
-        "Dialog",
-        "Link"
-      ],
-      "states": [
-        "light focus link 0",
-        "dark focus link 0"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "3px solid 0px [197 197 197 / 6 6 6]"
-      },
-      "gap": "Nuxt UI has no trace row that is a link or opens a dialog: a ChatTool only opens its own content. The page builds one from its Link, which has corners and a focus outline of its own."
-    },
-    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Dialog",
-        "Link"
+        "Commit"
       ],
       "states": [
-        "light focus link 0",
-        "dark focus link 0"
+        "light opened",
+        "dark opened"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 1669
+        "skinned": 3794
       },
-      "gap": "The focus outline of the Link, as above."
+      "gap": "Nuxt UI only has a code block for Markdown content, so the diff is the page's own. It has no fade where a long line runs out of the box."
     },
     {
       "part": "trigger",
@@ -578,40 +676,6 @@
       "gap": "A failed ChatTool always shows an icon. shadcn/ui's summary of the turn has none, so its title starts further left."
     },
     {
-      "part": "title",
-      "property": "width",
-      "examples": [
-        "Whole Turn",
-        "Description"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 55.44,
-        "skinned": 88.98
-      },
-      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. The box of the label is wider, which does not show."
-    },
-    {
-      "part": "title",
-      "property": "textWidth",
-      "examples": [
-        "Whole Turn",
-        "Description"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 55.44,
-        "skinned": 88.98
-      },
-      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. The box of the label is wider, which does not show."
-    },
-    {
       "part": "chevron",
       "property": "x",
       "examples": [
@@ -646,70 +710,6 @@
         "skinned": 904
       },
       "gap": "A failed ChatTool always shows an icon. shadcn/ui's summary of the turn has none, so its title starts further left."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Commit"
-      ],
-      "states": [
-        "light opened",
-        "dark opened"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 3794
-      },
-      "gap": "Nuxt UI only has a code block for Markdown content, so the diff is the page's own. It has no fade where a long line runs out of the box."
-    },
-    {
-      "part": "description",
-      "property": "x",
-      "examples": [
-        "Description"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 364.98,
-        "skinned": 482.98
-      },
-      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
-    },
-    {
-      "part": "description",
-      "property": "textX",
-      "examples": [
-        "Description"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 364.98,
-        "skinned": 482.98
-      },
-      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Description"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 352
-      },
-      "gap": "Nuxt UI puts the suffix inside the label, where shadcn/ui's description is a neighbour of the title. A label that is too long cuts off the suffix, and text beside another element cannot end in an ellipsis of its own."
     }
   ]
 }

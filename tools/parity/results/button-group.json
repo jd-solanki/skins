@@ -23,7 +23,7 @@
       "states": 276,
       "matchingStates": 0,
       "checks": 48140,
-      "matchingChecks": 28997,
+      "matchingChecks": 29141,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -123,13 +123,13 @@
       "part": "popup",
       "property": "count",
       "examples": [
-        "Dropdown Menu",
-        "Demo"
+        "Demo",
+        "Dropdown Menu"
       ],
       "states": [
-        "light press button 1",
         "light press button 4",
         "dark press button 4",
+        "light press button 1",
         "dark press button 1"
       ],
       "sample": {
@@ -142,13 +142,13 @@
       "part": "menuItem",
       "property": "count",
       "examples": [
-        "Dropdown Menu",
-        "Demo"
+        "Demo",
+        "Dropdown Menu"
       ],
       "states": [
-        "light press button 1",
         "light press button 4",
         "dark press button 4",
+        "light press button 1",
         "dark press button 1"
       ],
       "sample": {
@@ -161,17 +161,17 @@
       "part": "menuIcon",
       "property": "count",
       "examples": [
-        "Dropdown Menu",
-        "Demo"
+        "Demo",
+        "Dropdown Menu"
       ],
       "states": [
-        "light press button 1",
         "light press button 4",
         "dark press button 4",
+        "light press button 1",
         "dark press button 1"
       ],
       "sample": {
-        "reference": 7,
+        "reference": 8,
         "skinned": 0
       },
       "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
@@ -180,221 +180,20 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Dropdown Menu",
-        "Demo"
+        "Demo",
+        "Dropdown Menu"
       ],
       "states": [
-        "light press button 1",
         "light press button 4",
         "dark press button 4",
+        "light press button 1",
         "dark press button 1"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 7711
+        "skinned": 5801
       },
       "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
-    },
-    {
-      "part": "popup",
-      "property": "x",
-      "examples": [
-        "Dropdown Menu",
-        "Popover"
-      ],
-      "states": [
-        "light open menu",
-        "light open popover",
-        "dark open menu",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 109,
-        "skinned": 8
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "popup",
-      "property": "textX",
-      "examples": [
-        "Dropdown Menu",
-        "Popover"
-      ],
-      "states": [
-        "light open menu",
-        "light open popover",
-        "dark open menu",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 145,
-        "skinned": 44
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "menuItem",
-      "property": "x",
-      "examples": [
-        "Dropdown Menu"
-      ],
-      "states": [
-        "light open menu",
-        "dark open menu"
-      ],
-      "sample": {
-        "reference": 113,
-        "skinned": 12
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "menuItem",
-      "property": "textX",
-      "examples": [
-        "Dropdown Menu"
-      ],
-      "states": [
-        "light open menu",
-        "dark open menu"
-      ],
-      "sample": {
-        "reference": 145,
-        "skinned": 44
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "menuIcon",
-      "property": "x",
-      "examples": [
-        "Dropdown Menu"
-      ],
-      "states": [
-        "light open menu",
-        "dark open menu"
-      ],
-      "sample": {
-        "reference": 121,
-        "skinned": 20
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Dropdown Menu",
-        "Popover"
-      ],
-      "states": [
-        "light open menu",
-        "light open popover",
-        "dark open menu",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 18091
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "title",
-      "property": "x",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 152,
-        "skinned": 24
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "title",
-      "property": "textX",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 152,
-        "skinned": 24
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "textarea",
-      "property": "x",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 152,
-        "skinned": 24
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "textarea",
-      "property": "contentX",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 163,
-        "skinned": 35
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "help",
-      "property": "x",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 152,
-        "skinned": 24
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
-    },
-    {
-      "part": "help",
-      "property": "textX",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 152,
-        "skinned": 24
-      },
-      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
     },
     {
       "part": "popup",
@@ -523,6 +322,207 @@
         "skinned": 331
       },
       "gap": "shadcn/ui dims an addon when the app also sets `data-disabled` on the group, which the docs do not do here. Nuxt UI has only the input's `disabled`, so the skin dims the slots of every disabled input."
+    },
+    {
+      "part": "popup",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu",
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 109,
+        "skinned": 8
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "popup",
+      "property": "textX",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu",
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 145,
+        "skinned": 44
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuItem",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 113,
+        "skinned": 12
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuItem",
+      "property": "textX",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 145,
+        "skinned": 44
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "menuIcon",
+      "property": "x",
+      "examples": [
+        "Dropdown Menu"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu"
+      ],
+      "sample": {
+        "reference": 121,
+        "skinned": 20
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown Menu",
+        "Popover"
+      ],
+      "states": [
+        "light open menu",
+        "dark open menu",
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 18091
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "title",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "title",
+      "property": "textX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "textarea",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "textarea",
+      "property": "contentX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 163,
+        "skinned": 35
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "help",
+      "property": "x",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "help",
+      "property": "textX",
+      "examples": [
+        "Popover"
+      ],
+      "states": [
+        "light open popover",
+        "dark open popover"
+      ],
+      "sample": {
+        "reference": 152,
+        "skinned": 24
+      },
+      "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
     }
   ]
 }

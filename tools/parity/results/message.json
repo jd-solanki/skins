@@ -18,7 +18,7 @@
       "states": 24,
       "matchingStates": 0,
       "checks": 4860,
-      "matchingChecks": 2748,
+      "matchingChecks": 2749,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -99,38 +99,6 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "attachment",
-      "property": "width",
-      "examples": [
-        "Attachment"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 241.7,
-        "skinned": 205.7
-      },
-      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Attachment"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 705
-      },
-      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
-    },
-    {
       "part": "bubble",
       "property": "textHeight",
       "examples": [
@@ -193,6 +161,38 @@
         "skinned": 34
       },
       "gap": "Nuxt UI's ChatShimmer takes one plain text, so the name of who is typing cannot be bolder than the rest."
+    },
+    {
+      "part": "attachment",
+      "property": "width",
+      "examples": [
+        "Attachment"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 241.7,
+        "skinned": 205.7
+      },
+      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Attachment"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 705
+      },
+      "gap": "Nuxt UI's ChatAttachment has one button, which removes the file. It has no slot for a download button."
     }
   ]
 }

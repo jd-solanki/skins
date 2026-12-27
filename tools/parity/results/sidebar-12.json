@@ -11,7 +11,7 @@
       "states": 20,
       "matchingStates": 0,
       "checks": 28392,
-      "matchingChecks": 18533,
+      "matchingChecks": 18553,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -46,7 +46,7 @@
       "states": 20,
       "matchingStates": 0,
       "checks": 48692,
-      "matchingChecks": 39755,
+      "matchingChecks": 40667,
       "examplesAtParity": [],
       "differingProperties": [
         "background",

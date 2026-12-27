@@ -104,52 +104,26 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Complex",
-        "Shortcuts",
-        "Demo"
-      ],
-      "states": [
-        "light open by pointer",
-        "light open by keyboard",
-        "light hover item 2",
-        "light hover item 5",
-        "light hover item 7",
-        "light hover item 10",
-        "light hover item 13",
-        "light open recent projects",
-        "light open notification types",
-        "light hover item 0",
-        "light hover item 4",
-        "light hover item 8",
-        "light hold item",
-        "dark open by pointer",
-        "dark open by keyboard",
-        "dark hover item 0",
-        "dark hover item 4",
-        "dark hover item 5",
-        "dark hover item 8",
-        "dark hold item",
-        "dark hover item 2",
-        "dark hover item 7",
-        "dark hover item 10",
-        "dark hover item 13",
-        "dark open recent projects",
-        "dark open notification types"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 4
-      },
-      "gap": "A few pixels on the edge of the last letter of \"⇧⌘P\". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string."
-    },
-    {
       "part": "content",
       "property": "count",
       "examples": [
-        "Avatar",
+        "Demo",
+        "Avatar"
+      ],
+      "states": [
+        "light press trigger",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
+    },
+    {
+      "part": "label",
+      "property": "count",
+      "examples": [
         "Demo"
       ],
       "states": [
@@ -166,15 +140,15 @@
       "part": "separator",
       "property": "count",
       "examples": [
-        "Avatar",
-        "Demo"
+        "Demo",
+        "Avatar"
       ],
       "states": [
         "light press trigger",
         "dark press trigger"
       ],
       "sample": {
-        "reference": 1,
+        "reference": 3,
         "skinned": 0
       },
       "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
@@ -183,23 +157,7 @@
       "part": "item",
       "property": "count",
       "examples": [
-        "Avatar",
-        "Demo"
-      ],
-      "states": [
-        "light press trigger",
-        "dark press trigger"
-      ],
-      "sample": {
-        "reference": 4,
-        "skinned": 0
-      },
-      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
-    },
-    {
-      "part": "icon",
-      "property": "count",
-      "examples": [
+        "Demo",
         "Avatar"
       ],
       "states": [
@@ -207,40 +165,7 @@
         "dark press trigger"
       ],
       "sample": {
-        "reference": 4,
-        "skinned": 0
-      },
-      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Avatar",
-        "Demo"
-      ],
-      "states": [
-        "light press trigger",
-        "dark press trigger"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 3458
-      },
-      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
-    },
-    {
-      "part": "label",
-      "property": "count",
-      "examples": [
-        "Demo"
-      ],
-      "states": [
-        "light press trigger",
-        "dark press trigger"
-      ],
-      "sample": {
-        "reference": 1,
+        "reference": 10,
         "skinned": 0
       },
       "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
@@ -278,21 +203,80 @@
       "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
     },
     {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo",
+        "Avatar"
+      ],
+      "states": [
+        "light press trigger",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 6786
+      },
+      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo",
+        "Shortcuts",
+        "Complex"
+      ],
+      "states": [
+        "light open by pointer",
+        "light open by keyboard",
+        "light hover item 0",
+        "light hover item 4",
+        "light hover item 5",
+        "light hover item 8",
+        "light hold item",
+        "dark open by pointer",
+        "dark open by keyboard",
+        "dark hover item 0",
+        "dark hover item 4",
+        "dark hover item 5",
+        "dark hover item 8",
+        "dark hold item",
+        "light hover item 2",
+        "light hover item 7",
+        "light hover item 10",
+        "light hover item 13",
+        "light open recent projects",
+        "light open notification types",
+        "dark hover item 2",
+        "dark hover item 7",
+        "dark hover item 10",
+        "dark hover item 13",
+        "dark open recent projects",
+        "dark open notification types"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 4
+      },
+      "gap": "A few pixels on the edge of the last letter of \"⇧⌘P\". Nuxt UI puts each key in an element of its own, and the browser rounds where each one starts. shadcn/ui draws one string."
+    },
+    {
       "part": "trigger",
       "property": "background",
       "examples": [
         "Demo",
         "Basic",
-        "Icons",
-        "Checkboxes Icons",
-        "Radio Icons",
-        "Complex",
         "Submenu",
-        "Radio Group",
-        "Avatar",
         "Shortcuts",
+        "Icons",
         "Checkboxes",
+        "Checkboxes Icons",
+        "Radio Group",
+        "Radio Icons",
         "Destructive",
+        "Avatar",
+        "Complex",
         "Long Text"
       ],
       "states": [
@@ -309,12 +293,12 @@
       "property": "pixels",
       "examples": [
         "Basic",
-        "Icons",
-        "Checkboxes Icons",
-        "Radio Icons",
         "Submenu",
-        "Radio Group",
+        "Icons",
         "Checkboxes",
+        "Checkboxes Icons",
+        "Radio Group",
+        "Radio Icons",
         "Destructive",
         "Long Text"
       ],
@@ -326,6 +310,22 @@
         "skinned": 1331
       },
       "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "icon",
+      "property": "count",
+      "examples": [
+        "Avatar"
+      ],
+      "states": [
+        "light press trigger",
+        "dark press trigger"
+      ],
+      "sample": {
+        "reference": 4,
+        "skinned": 0
+      },
+      "gap": "shadcn/ui's menu opens as soon as the mouse button goes down, Nuxt UI's once it is released."
     }
   ]
 }

@@ -101,8 +101,8 @@
       "part": "item",
       "property": "background",
       "examples": [
-        "Checked",
-        "Demo"
+        "Demo",
+        "Checked"
       ],
       "states": [
         "light focus input 0",
@@ -118,8 +118,8 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Checked",
-        "Demo"
+        "Demo",
+        "Checked"
       ],
       "states": [
         "light focus input 0",
@@ -127,7 +127,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 11165
+        "skinned": 11013
       },
       "gap": "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was."
     },

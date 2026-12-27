@@ -116,938 +116,6 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "menuButton",
-      "property": "textWidth",
-      "examples": [
-        "Badge"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 1",
-        "light press menuButton 1",
-        "light focus menuButton 1",
-        "dark rest",
-        "dark hover menuButton 1",
-        "dark press menuButton 1",
-        "dark focus menuButton 1"
-      ],
-      "sample": {
-        "reference": 36.86,
-        "skinned": 198
-      },
-      "gap": "Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge."
-    },
-    {
-      "part": "container",
-      "property": "textX",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 68
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textY",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 32
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textWidth",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textHeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 116
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "color",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontFamily",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontSize",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "fontWeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "lineHeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "letterSpacing",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "container",
-      "property": "textDecoration",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textX",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 68
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textY",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 32
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textWidth",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textHeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 116
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "color",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontFamily",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontSize",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "fontWeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "lineHeight",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "letterSpacing",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "panel",
-      "property": "textDecoration",
-      "examples": [
-        "Floating"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textX",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 68
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textY",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 32
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textWidth",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 150.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textHeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 116
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "color",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontFamily",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontSize",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "16px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "fontWeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "400"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "lineHeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "24px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "letterSpacing",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "body",
-      "property": "textDecoration",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textX",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 88
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textY",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 63
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textWidth",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 130.3
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textHeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": 17
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "color",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "[23 23 23 / 23 23 23]"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontFamily",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "Inter Variable"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontSize",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "14px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "fontWeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "500"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "lineHeight",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "20px"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "letterSpacing",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "normal"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "menuButton",
-      "property": "textDecoration",
-      "examples": [
-        "Floating",
-        "Demo"
-      ],
-      "states": [
-        "light collapsed by rail",
-        "light hover collapsed rail",
-        "light collapsed",
-        "light collapsed with tooltip",
-        "dark collapsed",
-        "dark collapsed with tooltip",
-        "dark collapsed by rail",
-        "dark hover collapsed rail"
-      ],
-      "sample": {
-        "reference": "none"
-      },
-      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "separator",
-      "property": "width",
-      "examples": [
-        "Separator"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4"
-      ],
-      "sample": {
-        "reference": 256,
-        "skinned": 248
-      },
-      "gap": "Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge."
-    },
-    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
@@ -1183,6 +251,942 @@
         "skinned": "[245 245 245 / 245 245 245]"
       },
       "gap": "The button of the open project menu. The skin keeps the background of an open ghost button. shadcn/ui's sidebar blocks ask for it with a class, but this example does not, and an app config cannot tell the two apart."
+    },
+    {
+      "part": "container",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60,
+        "skinned": 88
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60,
+        "skinned": 88
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 125.91,
+        "skinned": 97.91
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 60
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textY",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 72
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 120.63
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 150
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "color",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontFamily",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontSize",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "fontWeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "lineHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "letterSpacing",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "body",
+      "property": "textDecoration",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textX",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 80
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textY",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 103
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 74.73
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 17
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "color",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontFamily",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontSize",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "14px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "fontWeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "lineHeight",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "20px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "letterSpacing",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "menuButton",
+      "property": "textDecoration",
+      "examples": [
+        "Demo",
+        "Floating"
+      ],
+      "states": [
+        "light collapsed",
+        "light collapsed with tooltip",
+        "dark collapsed",
+        "dark collapsed with tooltip",
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "separator",
+      "property": "width",
+      "examples": [
+        "Separator"
+      ],
+      "states": [
+        "light rest",
+        "light hover menuButton 0",
+        "light press menuButton 0",
+        "light focus menuButton 0",
+        "light hover menuButton 3",
+        "light press menuButton 3",
+        "light focus menuButton 3",
+        "light hover menuButton 4",
+        "light press menuButton 4",
+        "dark rest",
+        "dark hover menuButton 0",
+        "dark press menuButton 0",
+        "dark focus menuButton 0",
+        "dark hover menuButton 3",
+        "dark press menuButton 3",
+        "dark focus menuButton 3",
+        "dark hover menuButton 4",
+        "dark press menuButton 4"
+      ],
+      "sample": {
+        "reference": 256,
+        "skinned": 248
+      },
+      "gap": "Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge."
+    },
+    {
+      "part": "menuButton",
+      "property": "textWidth",
+      "examples": [
+        "Badge"
+      ],
+      "states": [
+        "light rest",
+        "light hover menuButton 1",
+        "light press menuButton 1",
+        "light focus menuButton 1",
+        "dark rest",
+        "dark hover menuButton 1",
+        "dark press menuButton 1",
+        "dark focus menuButton 1"
+      ],
+      "sample": {
+        "reference": 36.86,
+        "skinned": 198
+      },
+      "gap": "Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge."
+    },
+    {
+      "part": "container",
+      "property": "textY",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 32
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 116
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "color",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontFamily",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontSize",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "fontWeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "lineHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "letterSpacing",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "container",
+      "property": "textDecoration",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textY",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 32
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": 116
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "color",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "[10 10 10 / 10 10 10]"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontFamily",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "Inter Variable"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontSize",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "16px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "fontWeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "400"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "lineHeight",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "24px"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "letterSpacing",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "normal"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
+    },
+    {
+      "part": "panel",
+      "property": "textDecoration",
+      "examples": [
+        "Floating"
+      ],
+      "states": [
+        "light collapsed by rail",
+        "light hover collapsed rail",
+        "dark collapsed by rail",
+        "dark hover collapsed rail"
+      ],
+      "sample": {
+        "reference": "none"
+      },
+      "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
     }
   ]
 }

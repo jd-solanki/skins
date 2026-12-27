@@ -106,25 +106,10 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Controlled"
-      ],
-      "states": [
-        "light focused, typed"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1
-      },
-      "gap": "One pixel at the edge of a digit: the browser places text in an input differently."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Four Digits",
+        "Pattern",
         "Separator",
-        "Form",
-        "Pattern"
+        "Four Digits",
+        "Form"
       ],
       "states": [
         "light focused, empty",
@@ -137,6 +122,21 @@
         "skinned": 16
       },
       "gap": "shadcn/ui draws its own caret in the empty slot, 16px high. Nuxt UI shows the browser's caret there, which screenshots leave out. No other pixel differs."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Controlled"
+      ],
+      "states": [
+        "light focused, typed"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1
+      },
+      "gap": "One pixel at the edge of a digit: the browser places text in an input differently."
     },
     {
       "part": "slot",
@@ -167,6 +167,7 @@
       "states": [
         "light rest",
         "light hover slot",
+        "dark rest",
         "dark hover slot"
       ],
       "sample": {

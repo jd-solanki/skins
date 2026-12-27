@@ -92,8 +92,8 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Dropdown",
-        "Demo"
+        "Demo",
+        "Dropdown"
       ],
       "states": [
         "light press menuTrigger 0",

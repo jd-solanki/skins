@@ -1355,10 +1355,10 @@
       "states": [
         "light nested open",
         "light nested open three deep",
-        "light open",
-        "dark open",
         "dark nested open",
-        "dark nested open three deep"
+        "dark nested open three deep",
+        "light open",
+        "dark open"
       ],
       "sample": {
         "reference": 0,

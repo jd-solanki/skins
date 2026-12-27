@@ -28,7 +28,7 @@
       "states": 290,
       "matchingStates": 0,
       "checks": 78648,
-      "matchingChecks": 49783,
+      "matchingChecks": 50167,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -338,62 +338,6 @@
       "gap": "shadcn/ui's docs colour the fill and stroke of the star. Nuxt UI draws an icon as a mask, which only has a text colour. The screenshots match."
     },
     {
-      "part": "control",
-      "property": "placeholderColor",
-      "examples": [
-        "Custom Input"
-      ],
-      "states": [
-        "light rest",
-        "light hover control 0",
-        "light press control 0",
-        "light focus control 0",
-        "light hover endButton 0",
-        "light press endButton 0",
-        "light focus endButton 0",
-        "dark rest",
-        "dark hover control 0",
-        "dark press control 0",
-        "dark focus control 0",
-        "dark hover endButton 0",
-        "dark press endButton 0",
-        "dark focus endButton 0"
-      ],
-      "sample": {
-        "reference": "[132 132 132 / 5 5 5]",
-        "skinned": "[115 115 115 / 115 115 115]"
-      },
-      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Custom Input"
-      ],
-      "states": [
-        "light rest",
-        "light hover control 0",
-        "light press control 0",
-        "light focus control 0",
-        "light hover endButton 0",
-        "light press endButton 0",
-        "light focus endButton 0",
-        "dark rest",
-        "dark hover control 0",
-        "dark press control 0",
-        "dark focus control 0",
-        "dark hover endButton 0",
-        "dark press endButton 0",
-        "dark focus endButton 0"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 205
-      },
-      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
-    },
-    {
       "part": "menu",
       "property": "count",
       "examples": [
@@ -462,6 +406,62 @@
         "skinned": "[38 38 38 / 38 38 38]"
       },
       "gap": "In dark mode, shadcn/ui's trigger keeps its hover background under the pointer. Nuxt UI turns off pointer events on the page while a menu is open, so its trigger is not hovered."
+    },
+    {
+      "part": "control",
+      "property": "placeholderColor",
+      "examples": [
+        "Custom Input"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light focus control 0",
+        "light hover endButton 0",
+        "light press endButton 0",
+        "light focus endButton 0",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark focus control 0",
+        "dark hover endButton 0",
+        "dark press endButton 0",
+        "dark focus endButton 0"
+      ],
+      "sample": {
+        "reference": "[132 132 132 / 5 5 5]",
+        "skinned": "[115 115 115 / 115 115 115]"
+      },
+      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Custom Input"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light focus control 0",
+        "light hover endButton 0",
+        "light press endButton 0",
+        "light focus endButton 0",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark focus control 0",
+        "dark hover endButton 0",
+        "dark press endButton 0",
+        "dark focus endButton 0"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 205
+      },
+      "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
     }
   ]
 }

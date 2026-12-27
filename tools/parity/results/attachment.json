@@ -107,22 +107,6 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Group"
-      ],
-      "states": [
-        "light rest",
-        "dark rest"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 153
-      },
-      "gap": "Nuxt UI has no row of attachments. Its scroll area fades the end of the row the same way, but its mask blends the first icon and the left edge of the first card slightly differently."
-    },
-    {
       "part": "root",
       "property": "border-top",
       "examples": [
@@ -195,9 +179,9 @@
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light trigger hovered",
         "light dialog open",
-        "dark rest",
         "dark trigger hovered",
         "dark dialog open"
       ],
@@ -216,9 +200,9 @@
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light trigger hovered",
         "light dialog open",
-        "dark rest",
         "dark trigger hovered",
         "dark dialog open"
       ],
@@ -237,9 +221,9 @@
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light trigger hovered",
         "light dialog open",
-        "dark rest",
         "dark trigger hovered",
         "dark dialog open"
       ],
@@ -258,9 +242,9 @@
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light trigger hovered",
         "light dialog open",
-        "dark rest",
         "dark trigger hovered",
         "dark dialog open"
       ],
@@ -279,9 +263,9 @@
       ],
       "states": [
         "light rest",
+        "dark rest",
         "light trigger hovered",
         "light dialog open",
-        "dark rest",
         "dark trigger hovered",
         "dark dialog open"
       ],
@@ -290,6 +274,22 @@
         "skinned": 194
       },
       "gap": "The missing buttons and the dashed border, as above. Nuxt UI also has no processing status, so that file shows the spinner of an upload."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 153
+      },
+      "gap": "Nuxt UI has no row of attachments. Its scroll area fades the end of the row the same way, but its mask blends the first icon and the left edge of the first card slightly differently."
     }
   ]
 }

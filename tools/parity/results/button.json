@@ -115,22 +115,6 @@
   "pixelsOnly": [],
   "remaining": [
     {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Group Demo"
-      ],
-      "states": [
-        "light press root 4",
-        "dark press root 4"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 5801
-      },
-      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
-    },
-    {
       "part": "root",
       "property": "textX",
       "examples": [
@@ -201,6 +185,22 @@
         "skinned": 267
       },
       "gap": "The docs mark the spinner after \"Downloading\" as an icon at the start, which trims the padding on the side without the icon. Nuxt UI knows where its icon is, so the skin trims the side of the icon, as shadcn/ui does for a correctly marked one."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group Demo"
+      ],
+      "states": [
+        "light press root 4",
+        "dark press root 4"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 5801
+      },
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
     }
   ]
 }
