@@ -11,9 +11,9 @@ const read = (path: string) => readFileSync(new URL(path, workspace), "utf8");
 
 describe.each(catalog.map(({ slug }) => slug))("%s", (slug) => {
   const referencePage = `apps/shadcn/src/pages/components/${slug}.tsx`;
-  const skinnedPage = `apps/nuxt-ui/app/pages/components/${slug}.vue`;
+  const skinnedPage = `apps/nuxt-ui/app/pages/parity/components/${slug}.vue`;
 
-  test("has a component page in both apps, a parity spec and a result", () => {
+  test("has a parity page in both apps, a parity spec and a result", () => {
     const files = [
       referencePage,
       skinnedPage,
@@ -25,14 +25,14 @@ describe.each(catalog.map(({ slug }) => slug))("%s", (slug) => {
 
   test("shows the same examples in the same order", () => {
     const exampleNames = (path: string) =>
-      [...read(path).matchAll(/<Example\s+name="([^"]+)"/g)].map(([, name]) => name);
+      [...read(path).matchAll(/<(?:Parity)?Example\s+name="([^"]+)"/g)].map(([, name]) => name);
     expect(exampleNames(referencePage)).not.toEqual([]);
     expect(exampleNames(skinnedPage)).toEqual(exampleNames(referencePage));
   });
 
   test("starts with the examples of the shadcn/ui docs, in their order", () => {
     const examples = (path: string) =>
-      [...read(path).matchAll(/<Example\s+name="([^"]+)"(?:\s+docs="([^"]+)")?/g)].map(
+      [...read(path).matchAll(/<(?:Parity)?Example\s+name="([^"]+)"(?:\s+docs="([^"]+)")?/g)].map(
         ([, name, id]) => ({ name, id }),
       );
     for (const page of [referencePage, skinnedPage]) {
@@ -52,7 +52,7 @@ test.each(blocks.map(({ slug }) => slug))(
   (slug) => {
     const files = [
       `apps/shadcn/src/blocks/${slug}/page.tsx`,
-      `apps/nuxt-ui/app/pages/blocks/${slug}.vue`,
+      `apps/nuxt-ui/app/pages/parity/blocks/${slug}.vue`,
       `tools/parity/specs/${slug}.ts`,
       `tools/parity/results/${slug}.json`,
     ];
@@ -60,11 +60,14 @@ test.each(blocks.map(({ slug }) => slug))(
   },
 );
 
-test("every component page is in the catalog", () => {
+test("every parity page is in the catalog", () => {
   const slugs = catalog.map(({ slug }) => slug).sort();
   const pages = (folder: string) =>
     readdirSync(new URL(folder, workspace)).map((file) => file.replace(/\.\w+$/, ""));
-  for (const folder of ["apps/shadcn/src/pages/components/", "apps/nuxt-ui/app/pages/components/"])
+  for (const folder of [
+    "apps/shadcn/src/pages/components/",
+    "apps/nuxt-ui/app/pages/parity/components/",
+  ])
     expect(slugs).toEqual(expect.arrayContaining(pages(folder).filter((page) => page !== "index")));
 });
 

@@ -21,11 +21,19 @@ What the skinned app shows at one moment: Nuxt UI as shipped, or Nuxt UI wearing
 _Avoid_: Theme, mode
 
 **Component page**:
-The page in either app that shows every example of one component.
-_Avoid_: Story, demo page
+The page in the skinned app that shows one Nuxt UI component with its demos.
+_Avoid_: Story, docs page
+
+**Demo**:
+One live piece of a component page, taken from the Nuxt UI docs as it is.
+_Avoid_: Example, sample
+
+**Parity page**:
+The page in both apps that shows every example of one shadcn/ui component, so the two can be compared.
+_Avoid_: Component page, comparison page
 
 **Example**:
-One named state or variation of a component, present under the same name in both apps.
+One named state or variation on a parity page, present under the same name in both apps.
 _Avoid_: Demo, variant
 
 **Docs example**:
@@ -33,8 +41,9 @@ An example the shadcn/ui docs also show, under the same name, with the same cont
 _Avoid_: Official example
 
 **Block**:
-A whole page that shadcn/ui offers for copying, present in both apps.
-_Avoid_: Template, layout
+A whole page made of a library's components: a page of an official Nuxt UI template, or, on the parity
+pages, a block of shadcn/ui.
+_Avoid_: Layout, screen
 
 **Parity**:
 An example that looks the same in the reference app and the skinned app, in every

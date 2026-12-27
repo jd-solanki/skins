@@ -1,3 +1,7 @@
+<script setup lang="ts">
+definePageMeta({ redirect: "/docs/components" });
+</script>
+
 <template>
-  <ComponentIndex />
+  <div />
 </template>

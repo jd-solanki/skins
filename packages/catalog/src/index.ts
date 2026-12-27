@@ -14,7 +14,7 @@ export interface UnmatchedComponent {
   reason: string;
 }
 
-/** Each entry is one component page in both apps. */
+/** Each entry is one parity page in both apps. */
 export const catalog = [
   { slug: "accordion", shadcn: "Accordion", nuxt: ["Accordion"] },
   { slug: "alert", shadcn: "Alert", nuxt: ["Alert"] },

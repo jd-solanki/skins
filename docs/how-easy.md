@@ -13,7 +13,7 @@ flowchart LR
 
 ## What was measured
 
-Both apps show the same 55 component pages, with 355 examples from the shadcn/ui docs plus our own,
+Both apps show the same 55 parity pages, with 355 examples from the shadcn/ui docs plus our own,
 and the same 27 blocks. A tool opens every example in both, hovers, presses and focuses it, in light
 and dark mode, and compares the resolved styles and the pixels.
 
@@ -96,6 +96,9 @@ For an app that already uses Nuxt UI: yes, the look carries over. Before you do,
 
 ## Limits of these numbers
 
+- The comparison only sees what shadcn/ui's own examples do. Nuxt UI's demos, which it does not measure,
+  showed three more faults: a separator pushed its row off the page, a table with fixed columns made them
+  all equal, and a banner's button was unreadable in dark mode. All three are fixed.
 - Chromium only, at one desktop size. Phone sizes and animations are not measured, and shadcn/ui's
   small slide of menus and tooltips is missing.
 - The right-to-left examples of the docs are left out. shadcn/ui builds other components for them.

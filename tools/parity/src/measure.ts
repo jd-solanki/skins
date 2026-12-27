@@ -55,7 +55,7 @@ export async function listExamples(browser: Browser, url: string, slug: string) 
 
 const PAGES_PER_SCHEME = 4;
 
-/** Captures every example of a component page in every state, light and dark. */
+/** Captures every example of a parity page in every state, light and dark. */
 export async function captureApp(
   browser: Browser,
   url: string,

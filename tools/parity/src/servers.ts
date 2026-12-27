@@ -21,10 +21,11 @@ export async function startSkinnedApp(): Promise<AppServer> {
   const cwd = `${workspaceRoot}apps/nuxt-ui`;
   await run("vp", ["exec", "nuxt", "build"], cwd, { PARITY: "1" });
   const port = await findFreePort();
-  return serve("node", [".output/parity/server/index.mjs"], cwd, port, {
+  const server = await serve("node", [".output/parity/server/index.mjs"], cwd, port, {
     PORT: String(port),
     HOST: "localhost",
   });
+  return { ...server, url: `${server.url}/parity` };
 }
 
 async function run(command: string, args: string[], cwd: string, env = {}) {

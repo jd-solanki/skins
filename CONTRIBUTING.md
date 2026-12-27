@@ -3,9 +3,9 @@
 ## What this is
 
 An experiment that measures how easy it is to give Nuxt UI the look of shadcn/ui through
-`defineAppConfig.ui`. Two apps show the same component examples side by side, and a skin
-package closes the visual gap between them. It serves JD Solanki, who builds with Nuxt UI
-and prefers the look of shadcn/ui.
+`defineAppConfig.ui`. One app shows everything Nuxt UI offers in the look the visitor picks. A second
+shows the real shadcn/ui, and a skin package closes the visual gap between the two. It serves JD
+Solanki, who builds with Nuxt UI and prefers the look of shadcn/ui.
 
 ## Status
 
