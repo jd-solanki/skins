@@ -4,7 +4,9 @@ export const table = {
   slots: {
     // The browser's own focus outline, as in shadcn/ui.
     root: "w-full overflow-x-auto outline-ring/50 focus-visible:outline-1 focus-visible:[outline-style:auto]",
-    base: "w-full caption-bottom text-sm",
+    // Without shadcn/ui's `w-full`: beside an app's `table-fixed` it would make all columns equal.
+    // Nuxt UI's own `min-w-full` fills the same width.
+    base: "caption-bottom text-sm",
     caption: "not-sr-only mt-4 text-sm text-muted-foreground",
     // Not positioned or isolated by default: a section that is paints its rows over their borders.
     thead: "static [&_tr]:border-b",

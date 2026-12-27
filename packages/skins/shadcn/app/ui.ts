@@ -4,6 +4,7 @@ import { alert } from "./ui/alert";
 import { avatar } from "./ui/avatar";
 import { avatarGroup } from "./ui/avatar-group";
 import { badge } from "./ui/badge";
+import { banner } from "./ui/banner";
 import { breadcrumb } from "./ui/breadcrumb";
 import { button } from "./ui/button";
 import { calendar } from "./ui/calendar";
@@ -67,6 +68,7 @@ export const ui = {
   avatar,
   avatarGroup,
   badge,
+  banner,
   breadcrumb,
   button,
   calendar,

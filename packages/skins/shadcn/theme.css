@@ -9,7 +9,7 @@
 :root:is(:not([data-skin]), [data-skin="shadcn"]) {
   --font-sans: "Inter Variable", sans-serif;
 
-  --radius-factor-xs: 0.2;
+  --radius-smallest: 0.125rem;
   --radius-factor-sm: 0.6;
   --radius-factor-md: 0.8;
   --radius-factor-lg: 1;

@@ -2,14 +2,13 @@ import type { SkinConfig } from "../../types";
 
 export const separator = {
   slots: {
-    root: "shrink-0",
     label: "font-normal text-muted-foreground",
   },
   variants: {
     orientation: {
       // A flex row stretches the line, as in shadcn/ui. Any other parent gives it its own height,
       // unless the app sets one, which takes `h-auto` out.
-      vertical: { root: "h-auto self-stretch [&.h-auto]:min-h-full", border: "grow" },
+      vertical: { root: "h-auto shrink-0 self-stretch [&.h-auto]:min-h-full", border: "grow" },
     },
   },
   compoundVariants: [

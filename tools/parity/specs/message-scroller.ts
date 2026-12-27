@@ -117,12 +117,12 @@ export default defineParity({
       reason: "The next message in the read-only textarea, as above.",
     },
     {
-      parts: ["card", "bubble", "marker", "screenshot"],
+      parts: ["card", "bubble", "marker", "button", "buttonIcon", "screenshot"],
       examples: opensAtTheEnd,
       states: ["rest", "outline", "menu", "back"],
-      properties: ["y", "textY", "textHeight", "pixels"],
+      properties: ["y", "textY", "textHeight", "count", "pixels"],
       reason:
-        "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end.",
+        "shadcn/ui scrolls to the end once. When its font arrives later, the text grows and the transcript stands before the end, with the button to scroll there. Nuxt UI scrolls again after 100ms and reaches the end.",
     },
     {
       examples: ["Group Chat"],

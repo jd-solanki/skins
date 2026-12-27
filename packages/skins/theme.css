@@ -39,7 +39,7 @@
 
   /* A base and a factor instead of a finished size: an element can then set `--radius` and scale
    * the corners of everything inside it, as shadcn/ui's sidebar does. */
-  --radius-xs: calc(var(--radius) * var(--radius-factor-xs));
+  --radius-xs: var(--radius-smallest);
   --radius-sm: calc(var(--radius) * var(--radius-factor-sm));
   --radius-md: calc(var(--radius) * var(--radius-factor-md));
   --radius-lg: calc(var(--radius) * var(--radius-factor-lg));
@@ -88,7 +88,8 @@
 
   :root {
     --radius: var(--ui-radius);
-    --radius-factor-xs: 0.5;
+    /* Apart from the others: a skin may fix it, as shadcn/ui does. */
+    --radius-smallest: calc(var(--radius) * 0.5);
     --radius-factor-sm: 1;
     --radius-factor-md: 1.5;
     --radius-factor-lg: 2;
