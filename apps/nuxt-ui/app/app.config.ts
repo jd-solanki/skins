@@ -1,5 +1,5 @@
 export default defineAppConfig({
-  // The examples of the toaster change these.
+  // Nuxt UI's own defaults, written out because the demos of the toaster read and change them.
   toaster: { position: "bottom-right" as const, duration: 5000, max: 5, expand: true },
   ui: {
     badge: {
