@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 
 import { type Difference, findGap } from "./compare.ts";
 import type { ExampleList } from "./measure.ts";
-import type { SkinMode } from "./servers.ts";
+import type { SkinMode } from "./modes.ts";
 import type { ParitySpec } from "./spec.ts";
 
 export interface RemainingDifference {

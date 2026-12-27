@@ -333,6 +333,9 @@ importers:
       date-fns:
         specifier: 'catalog:'
         version: 4.4.0
+      defu:
+        specifier: ^6.1.7
+        version: 6.1.7
       nuxt:
         specifier: 'catalog:'
         version: 4.7.1(d029912c79cc69ab752fd7ff9be42eb9)

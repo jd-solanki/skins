@@ -7,7 +7,8 @@ import { PNG } from "pngjs";
 
 import { compareSnapshots, type Difference, findGap } from "./compare.ts";
 import { comparePixels, type PixelBox } from "./pixels.ts";
-import { type SkinMode, waitUntilReady } from "./servers.ts";
+import type { SkinMode } from "./modes.ts";
+import { waitUntilReady } from "./servers.ts";
 import { type Snapshot, takeSnapshot } from "./snapshot.ts";
 import type { AppName, ParitySpec } from "./spec.ts";
 
@@ -61,6 +62,7 @@ export async function captureApp(
   app: AppName,
   spec: ParitySpec,
   examples: readonly string[],
+  query: Record<string, string> = {},
 ): Promise<Capture[]> {
   const captures = await Promise.all(
     colorSchemes.map(async (scheme) => {
@@ -76,7 +78,9 @@ export async function captureApp(
         const page = await context.newPage();
         const pageCaptures: Capture[] = [];
         for (let example = queue.shift(); example !== undefined; example = queue.shift()) {
-          pageCaptures.push(...(await captureExample(page, url, app, spec, example, scheme)));
+          pageCaptures.push(
+            ...(await captureExample(page, url, app, spec, example, scheme, query)),
+          );
         }
         return pageCaptures;
       };
@@ -85,7 +89,10 @@ export async function captureApp(
       return perPage.flat();
     }),
   );
-  return captures.flat();
+  // The pages finish in any order. The results keep the order of the examples.
+  return captures
+    .flat()
+    .sort((left, right) => examples.indexOf(left.example) - examples.indexOf(right.example));
 }
 
 async function captureExample(
@@ -95,10 +102,11 @@ async function captureExample(
   spec: ParitySpec,
   name: string,
   scheme: ColorScheme,
+  modeQuery: Record<string, string>,
 ): Promise<Capture[]> {
   const captures: Capture[] = [];
   const open = async () => {
-    const query = new URLSearchParams({ example: name });
+    const query = new URLSearchParams({ example: name, ...modeQuery });
     await openPage(page, `${url}${pagePath(spec.slug)}?${query}`);
     return page.locator("[data-example]");
   };

@@ -5,10 +5,6 @@ import { fileURLToPath } from "node:url";
 
 const workspaceRoot = fileURLToPath(new URL("../../..", import.meta.url));
 
-/** `stock`: Nuxt UI as shipped. `config`: the skin's app config. `skin`: that and its theme CSS. */
-export const skinModes = ["stock", "config", "skin"] as const;
-export type SkinMode = (typeof skinModes)[number];
-
 export interface AppServer {
   url: string;
   stop: () => void;
@@ -21,11 +17,11 @@ export async function startReferenceApp(): Promise<AppServer> {
   return serve("vp", ["preview", "--port", String(port), "--strictPort"], cwd, port);
 }
 
-export async function startSkinnedApp(mode: SkinMode): Promise<AppServer> {
+export async function startSkinnedApp(): Promise<AppServer> {
   const cwd = `${workspaceRoot}apps/nuxt-ui`;
-  await run("vp", ["exec", "nuxt", "build"], cwd, { SKIN_MODE: mode });
+  await run("vp", ["exec", "nuxt", "build"], cwd, { PARITY: "1" });
   const port = await findFreePort();
-  return serve("node", [`.output/${mode}/server/index.mjs`], cwd, port, {
+  return serve("node", [".output/parity/server/index.mjs"], cwd, port, {
     PORT: String(port),
     HOST: "localhost",
   });

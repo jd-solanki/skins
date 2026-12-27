@@ -1,6 +1,6 @@
 /* shadcn/ui's own tokens, copied from what shadcn/create generates. The package test compares them to the reference app. */
-:root,
-.light {
+:root:is(:not([data-skin]), [data-skin="shadcn"]),
+:root:is(:not([data-skin]), [data-skin="shadcn"]) .light {
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -35,7 +35,8 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-.dark {
+:root:is(:not([data-skin]), [data-skin="shadcn"]).dark,
+:root:is(:not([data-skin]), [data-skin="shadcn"]) .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);

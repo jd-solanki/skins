@@ -5,6 +5,7 @@ import { type Browser, chromium } from "playwright";
 
 import type { Difference } from "./compare.ts";
 import { captureApp, compareCaptures, findIdleParts, listExamples } from "./measure.ts";
+import { modeQuery, type SkinMode, skinModes } from "./modes.ts";
 import { writeReport } from "./report.ts";
 import {
   type ComponentResult,
@@ -16,13 +17,7 @@ import {
   summarizeMode,
   writeResult,
 } from "./results.ts";
-import {
-  type AppServer,
-  type SkinMode,
-  skinModes,
-  startReferenceApp,
-  startSkinnedApp,
-} from "./servers.ts";
+import { startReferenceApp, startSkinnedApp } from "./servers.ts";
 import type { ParitySpec } from "./spec.ts";
 
 const { values: options, positionals } = parseArgs({
@@ -37,9 +32,7 @@ const specs = await loadSpecs(positionals);
 const modes: readonly SkinMode[] = options.quick ? ["skin"] : skinModes;
 
 const reference = await startReferenceApp();
-// One at a time: the builds share the generated types of the skin layer.
-const skinned = new Map<SkinMode, AppServer>();
-for (const mode of modes) skinned.set(mode, await startSkinnedApp(mode));
+const skinned = await startSkinnedApp();
 
 const browser = await chromium.launch();
 let unexplained = 0;
@@ -47,7 +40,7 @@ try {
   for (const spec of specs) unexplained += await measureComponent(browser, spec);
 } finally {
   await browser.close();
-  for (const server of [reference, ...skinned.values()]) server.stop();
+  for (const server of [reference, skinned]) server.stop();
 }
 
 if (!options.quick) await writeReport();
@@ -86,14 +79,21 @@ async function measureComponent(browser: Browser, spec: ParitySpec): Promise<num
 
   const results: Partial<Record<SkinMode, ModeResult>> = {};
   let differences: Difference[] = [];
-  for (const [mode, { url }] of skinned) {
-    const skinnedExamples = await listExamples(browser, url, spec.slug);
-    if (JSON.stringify(skinnedExamples) !== JSON.stringify(examples)) {
-      throw new Error(
-        `${spec.slug}: the apps list different examples\n${JSON.stringify({ reference: examples, skinned: skinnedExamples }, null, 2)}`,
-      );
-    }
-    const captures = await captureApp(browser, url, "skinned", spec, examples.compared);
+  const skinnedExamples = await listExamples(browser, skinned.url, spec.slug);
+  if (JSON.stringify(skinnedExamples) !== JSON.stringify(examples)) {
+    throw new Error(
+      `${spec.slug}: the apps list different examples\n${JSON.stringify({ reference: examples, skinned: skinnedExamples }, null, 2)}`,
+    );
+  }
+  for (const mode of modes) {
+    const captures = await captureApp(
+      browser,
+      skinned.url,
+      "skinned",
+      spec,
+      examples.compared,
+      modeQuery[mode],
+    );
     if (mode === "skin") idleParts.push(...findIdleParts(spec, "skinned", captures));
     const comparison = await compareCaptures(spec, mode, referenceCaptures, captures);
     results[mode] = summarizeMode(examples.compared, referenceCaptures.length, comparison);

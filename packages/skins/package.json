@@ -3,11 +3,13 @@
   "version": "0.0.0",
   "description": "Skins that give Nuxt UI the look of another design system",
   "files": [
-    "shadcn"
+    "shadcn",
+    "theme.css"
   ],
   "type": "module",
   "exports": {
     "./shadcn": "./shadcn/nuxt.config.ts",
+    "./shadcn/ui": "./shadcn/app/ui.ts",
     "./shadcn/theme.css": "./shadcn/theme.css"
   },
   "scripts": {

@@ -13,8 +13,12 @@ The app that shows the real shadcn/ui components, and so defines what a skin mus
 _Avoid_: Source app, original
 
 **Skinned app**:
-The app that shows Nuxt UI components wearing a skin.
+The app that shows Nuxt UI components in the look the visitor picks.
 _Avoid_: Target app, clone
+
+**Look**:
+What the skinned app shows at one moment: Nuxt UI as shipped, or Nuxt UI wearing one skin.
+_Avoid_: Theme, mode
 
 **Component page**:
 The page in either app that shows every example of one component.

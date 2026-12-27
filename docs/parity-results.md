@@ -53,7 +53,7 @@ Written by the parity tool from `tools/parity/results`. Run `vp run parity` to m
 | [Select](#select) | 63% | 82% | 99% | 98 of 118 | 6 of 10 | Yes | 4 |
 | [Separator](#separator) | 86% | 94% | 100% | 8 of 8 | 4 of 4 | No | 0 |
 | [Sheet](#sheet) | 60% | 85% | 99% | 80 of 82 | 3 of 4 | Yes | 1 |
-| [Sidebar](#sidebar) | 60% | 83% | 99% | 76 of 122 | 3 of 7 | No | 7 |
+| [Sidebar](#sidebar) | 60% | 88% | 99% | 76 of 122 | 3 of 7 | No | 7 |
 | [Skeleton](#skeleton) | 72% | 96% | 100% | 12 of 12 | 6 of 6 | No | 0 |
 | [Slider](#slider) | 74% | 94% | 99% | 66 of 104 | 1 of 8 | No | 2 |
 | [Switch](#switch) | 74% | 90% | 99% | 72 of 86 | 6 of 9 | No | 2 |
@@ -707,13 +707,13 @@ With the app config only, these still differ: background, border-bottom, border-
 
 Gaps:
 
+- Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge.
+- Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.
+- Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge.
 - The chevron of the open submenu. The docs example asks for a turned one with `data-[state=open]`, which Base UI never sets, so shadcn/ui's keeps pointing right. Nuxt UI's turns.
 - The icon of the hovered "More" item. Nuxt UI sets the colour of an icon again on hover, so the faded colour the example gives it does not hold there.
 - The button of the open team menu. The docs example highlights it with `data-[state=open]`, which Base UI never sets, so shadcn/ui's is plain. Nuxt UI's is highlighted.
 - The button of the open project menu. The skin keeps the background of an open ghost button. shadcn/ui's sidebar blocks ask for it with a class, but this example does not, and an app config cannot tell the two apart.
-- Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it.
-- Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge.
-- Nothing to see: Nuxt UI puts the badge inside the link, shadcn/ui beside it, so the link's text includes the badge.
 
 No counterpart:
 

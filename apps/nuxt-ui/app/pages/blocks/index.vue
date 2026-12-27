@@ -10,17 +10,8 @@ import { blockCategories, blocks } from "@skins/catalog";
         The blocks of
         <a class="underline" href="https://ui.shadcn.com/blocks" target="_blank" rel="noreferrer"
           >ui.shadcn.com/blocks</a
-        >, built with Nuxt UI and the skin.
+        >, built with Nuxt UI.
       </p>
-      <nav class="mt-4 flex gap-4 text-sm">
-        <a
-          v-for="category in blockCategories"
-          :key="category"
-          :href="`#${category}`"
-          class="underline"
-          >{{ category }}</a
-        >
-      </nav>
     </header>
     <section
       v-for="category in blockCategories"
@@ -39,12 +30,7 @@ import { blockCategories, blocks } from "@skins/catalog";
           <a :href="`/blocks/${slug}`" target="_blank" rel="noreferrer">{{ slug }}</a>
           <span class="font-normal text-muted">{{ ` ${description}` }}</span>
         </h3>
-        <iframe
-          :src="`/blocks/${slug}`"
-          :title="slug"
-          loading="lazy"
-          class="h-[800px] w-full rounded-xl border border-default"
-        />
+        <BlockPreview :slug="slug" />
       </article>
     </section>
   </div>

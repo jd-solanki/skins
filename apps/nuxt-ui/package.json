@@ -21,6 +21,7 @@
     "ai": "catalog:",
     "chrono-node": "catalog:",
     "date-fns": "catalog:",
+    "defu": "^6.1.7",
     "nuxt": "catalog:",
     "tailwindcss": "catalog:"
   },

@@ -7,7 +7,8 @@ import { catalog, shadcnOnly } from "@skins/catalog";
     <header>
       <h1 class="text-2xl font-semibold">Skinned app</h1>
       <p class="text-sm text-muted">
-        Nuxt UI wearing the shadcn skin. The reference app shows the same examples in shadcn/ui.
+        Nuxt UI, as shipped or wearing a skin: pick the look in the header. The reference app shows
+        the same examples in the real shadcn/ui.
       </p>
     </header>
     <section>

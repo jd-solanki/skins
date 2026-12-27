@@ -17,13 +17,6 @@ export function BlocksPage() {
           </a>
           , as the shadcn CLI installs them.
         </p>
-        <nav className="mt-4 flex gap-4 text-sm">
-          {blockCategories.map((category) => (
-            <a key={category} href={`#${category}`} className="underline">
-              {category}
-            </a>
-          ))}
-        </nav>
       </header>
       {blockCategories.map((category) => (
         <section key={category} id={category} className="flex scroll-mt-20 flex-col gap-10">
