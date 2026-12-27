@@ -129,6 +129,7 @@
   "beyondAppConfig": [
     "Nuxt UI has no prop that puts a slot of an Input above or below the text. The skin does it when the app gives the Input the class `h-auto`, which shadcn/ui's docs also put on such an Input Group."
   ],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "startAddon",
@@ -337,60 +338,6 @@
       "gap": "shadcn/ui's docs colour the fill and stroke of the star. Nuxt UI draws an icon as a mask, which only has a text colour. The screenshots match."
     },
     {
-      "part": "menu",
-      "property": "count",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press endButton 0",
-        "light press endButton 1",
-        "dark press endButton 0",
-        "dark press endButton 1"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
-    },
-    {
-      "part": "menuItem",
-      "property": "count",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press endButton 0",
-        "light press endButton 1",
-        "dark press endButton 0",
-        "dark press endButton 1"
-      ],
-      "sample": {
-        "reference": 3,
-        "skinned": 0
-      },
-      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Dropdown"
-      ],
-      "states": [
-        "light press endButton 0",
-        "light press endButton 1",
-        "dark press endButton 0",
-        "dark press endButton 1"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 6301
-      },
-      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
-    },
-    {
       "part": "control",
       "property": "placeholderColor",
       "examples": [
@@ -445,6 +392,60 @@
         "skinned": 205
       },
       "gap": "The docs put a bare textarea from another package in the group, which has the browser's placeholder colour. Nuxt UI's Input Group is its Textarea, so the placeholder has the colour of every other field."
+    },
+    {
+      "part": "menu",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
+    },
+    {
+      "part": "menuItem",
+      "property": "count",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 3,
+        "skinned": 0
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Dropdown"
+      ],
+      "states": [
+        "light press endButton 0",
+        "light press endButton 1",
+        "dark press endButton 0",
+        "dark press endButton 1"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 6301
+      },
+      "gap": "Base UI opens a menu when the pointer goes down, Reka UI when it comes up again. A skin cannot change a script."
     },
     {
       "part": "endButton",

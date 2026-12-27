@@ -32,7 +32,7 @@ export const formField = {
     },
     orientation: {
       vertical: {
-        label: "only:flex-auto",
+        label: "group-not-has-[fieldset]/field:only:flex-auto",
         description: "-mt-1",
         // shadcn/ui stacks a field with gaps, so a margin on the control adds to its distance.
         container: "mt-3 flow-root *:w-full",

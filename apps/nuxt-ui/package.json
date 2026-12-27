@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "nuxt dev --port ${PORT:-3100}",
+    "dev": "nuxt dev --port 3100",
     "build": "nuxt build",
-    "preview": "nuxt preview --port ${PORT:-3100}",
+    "preview": "nuxt preview --port 3100",
     "postinstall": "nuxt prepare",
     "test": "nuxt typecheck"
   },

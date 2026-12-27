@@ -107,14 +107,15 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "example",
       "property": "state",
       "examples": [
-        "Disabled Checked",
         "Disabled",
-        "Demo"
+        "Demo",
+        "Disabled Checked"
       ],
       "states": [
         "light focus control 0",

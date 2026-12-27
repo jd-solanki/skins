@@ -52,7 +52,7 @@
       "states": 24,
       "matchingStates": 0,
       "checks": 4860,
-      "matchingChecks": 4383,
+      "matchingChecks": 4381,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -76,11 +76,16 @@
     },
     "skin": {
       "states": 24,
-      "matchingStates": 2,
+      "matchingStates": 20,
       "checks": 4860,
-      "matchingChecks": 4830,
+      "matchingChecks": 4852,
       "examplesAtParity": [
-        "Header and Footer with Avatar"
+        "Avatar",
+        "Group",
+        "Header and Footer",
+        "Actions",
+        "Header and Footer with Avatar",
+        "Unframed"
       ],
       "differingProperties": [
         "pixels",
@@ -91,36 +96,8 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
-    {
-      "part": "bubble",
-      "property": "textWidth",
-      "examples": [
-        "Group",
-        "Attachment",
-        "Header and Footer",
-        "Unframed",
-        "Avatar",
-        "Actions"
-      ],
-      "states": [
-        "light rest",
-        "light hover action 0",
-        "light press action 0",
-        "light hover action 3",
-        "light press action 3",
-        "dark rest",
-        "dark hover action 0",
-        "dark press action 0",
-        "dark hover action 3",
-        "dark press action 3"
-      ],
-      "sample": {
-        "reference": 234.81,
-        "skinned": 238.75
-      },
-      "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
-    },
     {
       "part": "attachment",
       "property": "width",

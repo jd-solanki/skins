@@ -115,6 +115,7 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "count",

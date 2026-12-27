@@ -99,6 +99,7 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "header",

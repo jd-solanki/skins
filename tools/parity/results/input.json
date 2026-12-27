@@ -110,6 +110,7 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "label",

@@ -126,7 +126,109 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
+    {
+      "part": "trigger",
+      "property": "shadow",
+      "examples": [
+        "Demo",
+        "Swipe Handle"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-top",
+      "examples": [
+        "Demo",
+        "Swipe Handle"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-right",
+      "examples": [
+        "Demo",
+        "Swipe Handle"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-bottom",
+      "examples": [
+        "Demo",
+        "Swipe Handle"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "trigger",
+      "property": "border-left",
+      "examples": [
+        "Demo",
+        "Swipe Handle"
+      ],
+      "states": [
+        "light open by keyboard",
+        "dark open by keyboard"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "1px solid [161 161 161 / 161 161 161]"
+      },
+      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo"
+      ],
+      "states": [
+        "light delivery time confirmed",
+        "dark delivery time confirmed"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 9880
+      },
+      "gap": "The docs confirm with Sonner, a toast library of its own look. The skin gives Nuxt UI's toast the look of shadcn/ui's Toast component."
+    },
     {
       "part": "content",
       "property": "x",
@@ -1265,91 +1367,6 @@
       "gap": "The pixels of the gaps above."
     },
     {
-      "part": "trigger",
-      "property": "shadow",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-top",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-right",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-bottom",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
-      "part": "trigger",
-      "property": "border-left",
-      "examples": [
-        "Swipe Handle",
-        "Demo"
-      ],
-      "states": [
-        "light open by keyboard",
-        "dark open by keyboard"
-      ],
-      "sample": {
-        "reference": "none",
-        "skinned": "1px solid [161 161 161 / 161 161 161]"
-      },
-      "gap": "Vaul, the library under Nuxt UI's Drawer, stops the drawer from taking focus when it opens. The trigger keeps its focus ring behind the overlay. shadcn/ui moves focus into the drawer."
-    },
-    {
       "part": "content",
       "property": "y",
       "examples": [
@@ -1556,22 +1573,6 @@
         "skinned": 990
       },
       "gap": "Vaul places a snap point by its distance from the height of the window, and Base UI by its distance from the height of the drawer. The drawer is 6rem shorter than the window, so it opens 6rem lower. A drawer as tall as the window would leave the screen at the last snap point."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Demo"
-      ],
-      "states": [
-        "light delivery time confirmed",
-        "dark delivery time confirmed"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 9880
-      },
-      "gap": "The docs confirm with Sonner, a toast library of its own look. The skin gives Nuxt UI's toast the look of shadcn/ui's Toast component."
     }
   ]
 }

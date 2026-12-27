@@ -104,6 +104,7 @@
   "beyondAppConfig": [
     "The distance of the popover in \"Input\" and \"Natural Language Picker\". The skin moves every popover 4px towards its trigger, because Nuxt UI's default is 8px and shadcn/ui's 4px. An example with its own `sideOffset` therefore writes 4px more than shadcn/ui's."
   ],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "screenshot",

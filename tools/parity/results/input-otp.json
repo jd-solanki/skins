@@ -21,7 +21,7 @@
     "stock": {
       "states": 58,
       "matchingStates": 0,
-      "checks": 13776,
+      "checks": 11124,
       "matchingChecks": 6304,
       "examplesAtParity": [],
       "differingProperties": [
@@ -31,23 +31,19 @@
         "border-right",
         "border-top",
         "color",
-        "contentX",
         "fontFamily",
         "fontSize",
         "fontWeight",
         "height",
-        "letterSpacing",
         "lineHeight",
         "opacity",
         "outline",
         "pixels",
-        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
-        "textDecoration",
         "textHeight",
         "textWidth",
         "textX",
@@ -60,7 +56,7 @@
     "config": {
       "states": 58,
       "matchingStates": 0,
-      "checks": 13776,
+      "checks": 11124,
       "matchingChecks": 9068,
       "examplesAtParity": [],
       "differingProperties": [
@@ -70,20 +66,13 @@
         "border-right",
         "border-top",
         "color",
-        "contentX",
         "fontFamily",
-        "fontSize",
-        "fontWeight",
-        "letterSpacing",
-        "lineHeight",
         "pixels",
-        "placeholderColor",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
-        "textDecoration",
         "textHeight",
         "textWidth",
         "textX",
@@ -93,403 +82,26 @@
     },
     "skin": {
       "states": 58,
-      "matchingStates": 0,
-      "checks": 13776,
+      "matchingStates": 35,
+      "checks": 11292,
       "matchingChecks": 11258,
-      "examplesAtParity": [],
+      "examplesAtParity": [
+        "Demo",
+        "Disabled",
+        "Alphanumeric"
+      ],
       "differingProperties": [
-        "color",
-        "contentX",
-        "fontFamily",
-        "fontSize",
-        "fontWeight",
-        "letterSpacing",
-        "lineHeight",
         "pixels",
-        "placeholderColor",
-        "shadow",
-        "textDecoration",
-        "textHeight",
-        "textWidth",
-        "textX",
-        "textY"
+        "shadow"
       ]
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [
+    "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots.",
+    "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
+  ],
   "remaining": [
-    {
-      "part": "slot",
-      "property": "textX",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, half typed",
-        "light focused, full",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark rest",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "reference": 53.14
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "textY",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, half typed",
-        "light focused, full",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark rest",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "reference": 47
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "textWidth",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, half typed",
-        "light focused, full",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark rest",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "reference": 5.7
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "textHeight",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, half typed",
-        "light focused, full",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark rest",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "reference": 17
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "placeholderColor",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, empty",
-        "light focused, half typed",
-        "light focused, full",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "skinned": "[115 115 115 / 115 115 115]"
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "contentX",
-      "examples": [
-        "Disabled",
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form",
-        "Demo",
-        "Invalid"
-      ],
-      "states": [
-        "light rest",
-        "light hover slot",
-        "light focused, typed",
-        "light focused, empty",
-        "light focused, half typed",
-        "light focused, full",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark focused, typed",
-        "dark hover slot",
-        "dark focused, full"
-      ],
-      "sample": {
-        "skinned": 41
-      },
-      "gap": "shadcn/ui draws the characters as text over one hidden input. Nuxt UI renders a real input per slot, whose text the tool cannot measure. The characters are the same in the screenshots."
-    },
-    {
-      "part": "slot",
-      "property": "color",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "[10 10 10 / 10 10 10]"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "fontFamily",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "Inter Variable"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "fontSize",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "14px"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "fontWeight",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "400"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "lineHeight",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "20px"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "letterSpacing",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "normal"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
-    {
-      "part": "slot",
-      "property": "textDecoration",
-      "examples": [
-        "Controlled",
-        "Alphanumeric",
-        "Pattern",
-        "Four Digits",
-        "Separator",
-        "Form"
-      ],
-      "states": [
-        "light rest",
-        "light focused, empty",
-        "light focused, half typed",
-        "light hover slot",
-        "dark rest",
-        "dark focused, empty",
-        "dark focused, half typed",
-        "dark hover slot"
-      ],
-      "sample": {
-        "skinned": "none"
-      },
-      "gap": "An empty slot has no text in shadcn/ui, and an empty input in Nuxt UI, so there is no font to compare. Both match once the slot has a character."
-    },
     {
       "part": "screenshot",
       "property": "pixels",
@@ -503,16 +115,16 @@
         "reference": 0,
         "skinned": 1
       },
-      "gap": "The pixels of the gaps above."
+      "gap": "One pixel at the edge of a digit: the browser places text in an input differently."
     },
     {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Pattern",
         "Four Digits",
         "Separator",
-        "Form"
+        "Form",
+        "Pattern"
       ],
       "states": [
         "light focused, empty",
@@ -555,7 +167,6 @@
       "states": [
         "light rest",
         "light hover slot",
-        "dark rest",
         "dark hover slot"
       ],
       "sample": {

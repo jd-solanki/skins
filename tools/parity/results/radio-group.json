@@ -103,7 +103,29 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
+    {
+      "part": "example",
+      "property": "state",
+      "examples": [
+        "Disabled",
+        "Disabled Group"
+      ],
+      "states": [
+        "light focus control 0",
+        "light focus control 1",
+        "light focus control 2",
+        "dark focus control 0",
+        "dark focus control 1",
+        "dark focus control 2"
+      ],
+      "sample": {
+        "reference": "present",
+        "skinned": "missing"
+      },
+      "gap": "Base UI renders a disabled radio as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
+    },
     {
       "part": "control",
       "property": "y",
@@ -355,27 +377,6 @@
         "skinned": 1865
       },
       "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "example",
-      "property": "state",
-      "examples": [
-        "Disabled",
-        "Disabled Group"
-      ],
-      "states": [
-        "light focus control 0",
-        "light focus control 1",
-        "light focus control 2",
-        "dark focus control 0",
-        "dark focus control 1",
-        "dark focus control 2"
-      ],
-      "sample": {
-        "reference": "present",
-        "skinned": "missing"
-      },
-      "gap": "Base UI renders a disabled radio as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
     }
   ]
 }

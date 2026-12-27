@@ -23,10 +23,10 @@
   },
   "modes": {
     "stock": {
-      "states": 32,
+      "states": 250,
       "matchingStates": 0,
-      "checks": 2332,
-      "matchingChecks": 1274,
+      "checks": 28564,
+      "matchingChecks": 14340,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -40,12 +40,14 @@
         "height",
         "lineHeight",
         "opacity",
+        "outline",
         "pixels",
         "radius-bottom-left",
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
         "shadow",
+        "textDecoration",
         "textHeight",
         "textWidth",
         "textX",
@@ -56,10 +58,10 @@
       ]
     },
     "config": {
-      "states": 32,
+      "states": 250,
       "matchingStates": 0,
-      "checks": 2332,
-      "matchingChecks": 1938,
+      "checks": 28564,
+      "matchingChecks": 22866,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -74,6 +76,7 @@
         "radius-bottom-right",
         "radius-top-left",
         "radius-top-right",
+        "shadow",
         "textWidth",
         "textX",
         "width",
@@ -81,10 +84,10 @@
       ]
     },
     "skin": {
-      "states": 32,
-      "matchingStates": 30,
-      "checks": 2332,
-      "matchingChecks": 2328,
+      "states": 250,
+      "matchingStates": 238,
+      "checks": 28564,
+      "matchingChecks": 28544,
       "examplesAtParity": [
         "Demo",
         "Size",
@@ -97,7 +100,6 @@
         "Icon",
         "With Icon",
         "Rounded",
-        "Group Demo",
         "As Link",
         "With Icon Sizes",
         "Disabled"
@@ -110,7 +112,24 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Group Demo"
+      ],
+      "states": [
+        "light press root 4",
+        "dark press root 4"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 5801
+      },
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
+    },
     {
       "part": "root",
       "property": "textX",
@@ -119,7 +138,15 @@
       ],
       "states": [
         "light rest",
-        "dark rest"
+        "light hover root 0",
+        "light press root 0",
+        "light hover root 1",
+        "light press root 1",
+        "dark rest",
+        "dark hover root 0",
+        "dark press root 0",
+        "dark hover root 1",
+        "dark press root 1"
       ],
       "sample": {
         "reference": 179.02,
@@ -135,7 +162,15 @@
       ],
       "states": [
         "light rest",
-        "dark rest"
+        "light hover root 0",
+        "light press root 0",
+        "light hover root 1",
+        "light press root 1",
+        "dark rest",
+        "dark hover root 0",
+        "dark press root 0",
+        "dark hover root 1",
+        "dark press root 1"
       ],
       "sample": {
         "reference": 272.72,
@@ -151,7 +186,15 @@
       ],
       "states": [
         "light rest",
-        "dark rest"
+        "light hover root 0",
+        "light press root 0",
+        "light hover root 1",
+        "light press root 1",
+        "dark rest",
+        "dark hover root 0",
+        "dark press root 0",
+        "dark hover root 1",
+        "dark press root 1"
       ],
       "sample": {
         "reference": 0,

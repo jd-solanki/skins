@@ -24,6 +24,14 @@ _Avoid_: Story, demo page
 One named state or variation of a component, present under the same name in both apps.
 _Avoid_: Demo, variant
 
+**Docs example**:
+An example the shadcn/ui docs also show, under the same name, with the same content.
+_Avoid_: Official example
+
+**Block**:
+A whole page that shadcn/ui offers for copying, present in both apps.
+_Avoid_: Template, layout
+
 **Parity**:
 An example that looks the same in the reference app and the skinned app, in every
 interaction state and in light and dark mode.

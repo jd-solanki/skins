@@ -95,13 +95,14 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "item",
       "property": "background",
       "examples": [
-        "Demo",
-        "Checked"
+        "Checked",
+        "Demo"
       ],
       "states": [
         "light focus input 0",
@@ -117,8 +118,8 @@
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Demo",
-        "Checked"
+        "Checked",
+        "Demo"
       ],
       "states": [
         "light focus input 0",
@@ -126,7 +127,7 @@
       ],
       "sample": {
         "reference": 0,
-        "skinned": 11013
+        "skinned": 11165
       },
       "gap": "Reka UI drops the highlight when the pointer leaves the palette, until a key is pressed. shadcn/ui's cmdk keeps the last highlighted item. A skin cannot tell which item that was."
     },

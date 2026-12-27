@@ -113,6 +113,7 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "screenshot",
@@ -828,6 +829,38 @@
       "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
     },
     {
+      "part": "separator",
+      "property": "width",
+      "examples": [
+        "Separator"
+      ],
+      "states": [
+        "light rest",
+        "light hover menuButton 0",
+        "light press menuButton 0",
+        "light focus menuButton 0",
+        "light hover menuButton 3",
+        "light press menuButton 3",
+        "light focus menuButton 3",
+        "light hover menuButton 4",
+        "light press menuButton 4",
+        "dark rest",
+        "dark hover menuButton 0",
+        "dark press menuButton 0",
+        "dark focus menuButton 0",
+        "dark hover menuButton 3",
+        "dark press menuButton 3",
+        "dark focus menuButton 3",
+        "dark hover menuButton 4",
+        "dark press menuButton 4"
+      ],
+      "sample": {
+        "reference": 256,
+        "skinned": 248
+      },
+      "gap": "Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge."
+    },
+    {
       "part": "menuButton",
       "property": "textWidth",
       "examples": [
@@ -1154,38 +1187,6 @@
         "reference": "none"
       },
       "gap": "Nothing to see: shadcn/ui cuts the text off a sidebar collapsed to icons, Nuxt UI does not render it."
-    },
-    {
-      "part": "separator",
-      "property": "width",
-      "examples": [
-        "Separator"
-      ],
-      "states": [
-        "light rest",
-        "light hover menuButton 0",
-        "light press menuButton 0",
-        "light focus menuButton 0",
-        "light hover menuButton 3",
-        "light press menuButton 3",
-        "light focus menuButton 3",
-        "light hover menuButton 4",
-        "light press menuButton 4",
-        "dark rest",
-        "dark hover menuButton 0",
-        "dark press menuButton 0",
-        "dark focus menuButton 0",
-        "dark hover menuButton 3",
-        "dark press menuButton 3",
-        "dark focus menuButton 3",
-        "dark hover menuButton 4",
-        "dark press menuButton 4"
-      ],
-      "sample": {
-        "reference": 256,
-        "skinned": 248
-      },
-      "gap": "Nothing to see: shadcn/ui's separator is as wide as the sidebar and starts 8px in, so its end is cut off and its content scrolls sideways. The skin ends the line at the edge."
     }
   ]
 }

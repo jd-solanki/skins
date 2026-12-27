@@ -63,7 +63,7 @@
       "states": 60,
       "matchingStates": 0,
       "checks": 22166,
-      "matchingChecks": 18308,
+      "matchingChecks": 18322,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -99,7 +99,7 @@
       "states": 60,
       "matchingStates": 26,
       "checks": 22166,
-      "matchingChecks": 21841,
+      "matchingChecks": 21872,
       "examplesAtParity": [
         "Anchoring Turns",
         "Animating New Messages",
@@ -128,44 +128,27 @@
   "beyondAppConfig": [
     "The thin scrollbar and its reserved room, set on the element around ChatMessages, because the scroll area is the app's own element."
   ],
+  "pixelsOnly": [],
   "remaining": [
-    {
-      "part": "card",
-      "property": "textY",
-      "examples": [
-        "Keeping Context Visible",
-        "Demo"
-      ],
-      "states": [
-        "light rest",
-        "dark rest",
-        "dark scrolled back with the button"
-      ],
-      "sample": {
-        "reference": -1013,
-        "skinned": -1019
-      },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
-    },
     {
       "part": "card",
       "property": "textHeight",
       "examples": [
+        "Demo",
         "Keeping Context Visible",
-        "Following the Live Edge",
-        "Demo"
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled back with the button"
       ],
       "sample": {
-        "reference": 1575,
-        "skinned": 1581
+        "reference": 1526,
+        "skinned": 1471.75
       },
       "gap": "The next message in the read-only textarea, as above."
     },
@@ -173,17 +156,17 @@
       "part": "cardFooter",
       "property": "textX",
       "examples": [
+        "Demo",
         "Keeping Context Visible",
-        "Following the Live Edge",
-        "Demo"
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -192,8 +175,7 @@
         "dark scrolled back with the button"
       ],
       "sample": {
-        "reference": 353,
-        "skinned": 391
+        "reference": 353
       },
       "gap": "The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it."
     },
@@ -201,17 +183,17 @@
       "part": "cardFooter",
       "property": "textY",
       "examples": [
+        "Demo",
         "Keeping Context Visible",
-        "Following the Live Edge",
-        "Demo"
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -220,8 +202,7 @@
         "dark scrolled back with the button"
       ],
       "sample": {
-        "reference": 490,
-        "skinned": 547
+        "reference": 490
       },
       "gap": "The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it."
     },
@@ -229,17 +210,17 @@
       "part": "cardFooter",
       "property": "textWidth",
       "examples": [
+        "Demo",
         "Keeping Context Visible",
-        "Following the Live Edge",
-        "Demo"
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -248,8 +229,7 @@
         "dark scrolled back with the button"
       ],
       "sample": {
-        "reference": 271.5,
-        "skinned": 29.41
+        "reference": 307.42
       },
       "gap": "The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it."
     },
@@ -257,17 +237,17 @@
       "part": "cardFooter",
       "property": "textHeight",
       "examples": [
+        "Demo",
         "Keeping Context Visible",
-        "Following the Live Edge",
-        "Demo"
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -276,79 +256,24 @@
         "dark scrolled back with the button"
       ],
       "sample": {
-        "reference": 72,
-        "skinned": 15
+        "reference": 17
       },
       "gap": "The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it."
-    },
-    {
-      "part": "bubble",
-      "property": "y",
-      "examples": [
-        "Keeping Context Visible",
-        "Demo"
-      ],
-      "states": [
-        "light rest",
-        "dark rest",
-        "dark scrolled back with the button"
-      ],
-      "sample": {
-        "reference": -1026,
-        "skinned": -1032
-      },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
-    },
-    {
-      "part": "bubble",
-      "property": "textY",
-      "examples": [
-        "Keeping Context Visible",
-        "Demo"
-      ],
-      "states": [
-        "light rest",
-        "dark rest",
-        "dark scrolled back with the button"
-      ],
-      "sample": {
-        "reference": -1013,
-        "skinned": -1019
-      },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Keeping Context Visible",
-        "Demo"
-      ],
-      "states": [
-        "light rest",
-        "dark rest",
-        "dark scrolled back with the button"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 19057
-      },
-      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
     },
     {
       "part": "cardFooter",
       "property": "color",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -365,16 +290,16 @@
       "part": "cardFooter",
       "property": "fontFamily",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -391,16 +316,16 @@
       "part": "cardFooter",
       "property": "fontSize",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -417,16 +342,16 @@
       "part": "cardFooter",
       "property": "fontWeight",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -443,16 +368,16 @@
       "part": "cardFooter",
       "property": "lineHeight",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -469,16 +394,16 @@
       "part": "cardFooter",
       "property": "letterSpacing",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -495,16 +420,16 @@
       "part": "cardFooter",
       "property": "textDecoration",
       "examples": [
-        "Following the Live Edge",
-        "Demo"
+        "Demo",
+        "Following the Live Edge"
       ],
       "states": [
         "light rest",
-        "light reset",
         "light scrolled up",
         "light scrolled up, button hovered",
         "light scrolled up, button focused",
         "light scrolled back with the button",
+        "light reset",
         "dark rest",
         "dark reset",
         "dark scrolled up",
@@ -518,26 +443,42 @@
       "gap": "The page shows the next message in a read-only textarea, because Nuxt UI has no field around free content. A textarea's value is no text that can be measured. The screenshots compare it."
     },
     {
-      "part": "card",
-      "property": "textWidth",
-      "examples": [
-        "Following the Live Edge",
-        "Demo"
-      ],
-      "states": [
-        "light reset",
-        "dark reset"
-      ],
-      "sample": {
-        "reference": 311.58,
-        "skinned": 257.36
-      },
-      "gap": "The next message in the read-only textarea, as above."
-    },
-    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
+        "Demo",
+        "Reading Scroll State",
+        "Opening Saved Threads"
+      ],
+      "states": [
+        "light scrolled up",
+        "light scrolled up, button hovered",
+        "light scrolled up, button focused",
+        "light reset",
+        "light rest",
+        "light scrolled halfway",
+        "light opened at the start",
+        "light opened at the last anchor",
+        "dark opened at the start",
+        "dark opened at the last anchor",
+        "dark rest",
+        "dark scrolled halfway",
+        "dark scrolled up",
+        "dark scrolled up, button hovered",
+        "dark scrolled up, button focused",
+        "dark reset"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 2074
+      },
+      "gap": "shadcn/ui fades the messages at the bottom of the scroll area until its end is reached. In Nuxt UI that area is the app's own element and holds the scroll button too, so a fade on it would also fade the button."
+    },
+    {
+      "part": "card",
+      "property": "textWidth",
+      "examples": [
+        "Demo",
         "Following the Live Edge"
       ],
       "states": [
@@ -545,46 +486,10 @@
         "dark reset"
       ],
       "sample": {
-        "reference": 0,
-        "skinned": 55
+        "reference": 311.58,
+        "skinned": 296.63
       },
-      "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Loading Earlier Messages"
-      ],
-      "states": [
-        "light history loaded",
-        "dark history loaded"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 10250
-      },
-      "gap": "The docs announce the loaded history with a Sonner toast. The skin gives Nuxt UI's toast the look of shadcn/ui's own Toast instead."
-    },
-    {
-      "part": "bubble",
-      "property": "textWidth",
-      "examples": [
-        "Group Chat"
-      ],
-      "states": [
-        "light rest",
-        "light marker added",
-        "light reply added",
-        "dark rest",
-        "dark marker added",
-        "dark reply added"
-      ],
-      "sample": {
-        "reference": 237.06,
-        "skinned": 241
-      },
-      "gap": "Nuxt UI keeps the white space of a message, so the space at a line break still counts as text. It does not show, and collapsing it would drop the line breaks a user types."
+      "gap": "The next message in the read-only textarea, as above."
     },
     {
       "part": "card",
@@ -781,36 +686,101 @@
       "gap": "shadcn/ui scrolls any item marked as an anchor to the top, and makes room below it. Nuxt UI does this for a sent user message only, not for a marker."
     },
     {
+      "part": "card",
+      "property": "textY",
+      "examples": [
+        "Keeping Context Visible"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": -1013,
+        "skinned": -1019
+      },
+      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+    },
+    {
+      "part": "bubble",
+      "property": "y",
+      "examples": [
+        "Keeping Context Visible"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": -1026,
+        "skinned": -1032
+      },
+      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+    },
+    {
+      "part": "bubble",
+      "property": "textY",
+      "examples": [
+        "Keeping Context Visible"
+      ],
+      "states": [
+        "light rest",
+        "dark rest"
+      ],
+      "sample": {
+        "reference": -1013,
+        "skinned": -1019
+      },
+      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+    },
+    {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Demo",
-        "Opening Saved Threads",
-        "Reading Scroll State"
+        "Keeping Context Visible",
+        "Loading Earlier Messages"
       ],
       "states": [
-        "light scrolled up",
-        "light scrolled up, button hovered",
-        "light scrolled up, button focused",
-        "light reset",
-        "light opened at the start",
-        "light opened at the last anchor",
         "light rest",
-        "light scrolled halfway",
-        "dark scrolled up",
-        "dark scrolled up, button hovered",
-        "dark scrolled up, button focused",
-        "dark reset",
-        "dark opened at the start",
-        "dark opened at the last anchor",
-        "dark rest",
-        "dark scrolled halfway"
+        "dark rest"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 2074
+        "skinned": 19057
       },
-      "gap": "shadcn/ui fades the messages at the bottom of the scroll area until its end is reached. In Nuxt UI that area is the app's own element and holds the scroll button too, so a fade on it would also fade the button."
+      "gap": "shadcn/ui scrolls to the end once, while the layout still settles, and can stop up to 6px before it. Nuxt UI scrolls again after 100ms and reaches the end."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Following the Live Edge"
+      ],
+      "states": [
+        "light reset",
+        "dark reset"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 55
+      },
+      "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Loading Earlier Messages"
+      ],
+      "states": [
+        "light history loaded",
+        "dark history loaded"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 10256
+      },
+      "gap": "The docs announce the loaded history with a Sonner toast. The skin gives Nuxt UI's toast the look of shadcn/ui's own Toast instead."
     }
   ]
 }

@@ -104,24 +104,8 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
-    {
-      "part": "example",
-      "property": "state",
-      "examples": [
-        "Disabled",
-        "Disabled Checked"
-      ],
-      "states": [
-        "light focus track 0",
-        "dark focus track 0"
-      ],
-      "sample": {
-        "reference": "present",
-        "skinned": "missing"
-      },
-      "gap": "Base UI renders a disabled switch as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
-    },
     {
       "part": "label",
       "property": "x",
@@ -289,6 +273,23 @@
         "skinned": 311
       },
       "gap": "The pixels of the gaps above."
+    },
+    {
+      "part": "example",
+      "property": "state",
+      "examples": [
+        "Disabled",
+        "Disabled Checked"
+      ],
+      "states": [
+        "light focus track 0",
+        "dark focus track 0"
+      ],
+      "sample": {
+        "reference": "present",
+        "skinned": "missing"
+      },
+      "gap": "Base UI renders a disabled switch as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
     }
   ]
 }

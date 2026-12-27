@@ -82,7 +82,7 @@
   },
   "beyondAppConfig": [],
   "pixelsOnly": [
-    "The link of the breadcrumb. The block shows its item with `md:block`, which leaves shadcn/ui's link inline, so its box is as tall as the letters (17px). Nuxt UI's link is a flex box, as tall as the line (20px). The text is at the same place, and only the focus outline shows the box."
+    "The block shows the first item of its breadcrumb with `md:block`, which leaves shadcn/ui's link inline and its box 17px high. Nuxt UI's link is a flex box of 20px around the same text."
   ],
   "remaining": [
     {

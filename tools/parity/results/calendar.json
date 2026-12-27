@@ -120,15 +120,39 @@
     "The month and year dropdowns, which the examples write as two Selects in the `heading` slot. Nuxt UI's Calendar has none of its own. The skin gives those Selects the look of shadcn/ui's, but their menu is Nuxt UI's, where shadcn/ui opens the browser's.",
     "The small Card around \"Presets\" and \"Date and Time Picker\". Nuxt UI's Card has no `size`, so the examples set the skin's `--card-spacing` themselves."
   ],
+  "pixelsOnly": [],
   "remaining": [
     {
-      "part": "caption",
-      "property": "count",
+      "part": "day",
+      "property": "shadow",
       "examples": [
-        "Range Calendar"
+        "Booked dates"
       ],
       "states": [
+        "light focus booked day",
+        "dark focus booked day"
+      ],
+      "sample": {
+        "reference": "none",
+        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+      },
+      "gap": "shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Booked dates",
+        "Week Numbers",
+        "Demo",
+        "Range Calendar",
+        "Persian Calendar"
+      ],
+      "states": [
+        "light focus booked day",
         "light rest",
+        "light press outside day",
+        "light focus outside day",
         "light hover range start",
         "light press range start",
         "light focus range start",
@@ -149,75 +173,16 @@
         "dark hover range end",
         "dark press range end",
         "dark focus range end",
-        "dark next month"
-      ],
-      "sample": {
-        "reference": 2,
-        "skinned": 1
-      },
-      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"June - July 2025\", and a skin cannot split it."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Range Calendar",
-        "Booked dates",
-        "Week Numbers",
-        "Demo",
-        "Persian Calendar"
-      ],
-      "states": [
-        "light rest",
-        "light hover range start",
-        "light press range start",
-        "light focus range start",
-        "light hover range middle",
-        "light press range middle",
-        "light focus range middle",
-        "light hover range end",
-        "light press range end",
-        "light focus range end",
-        "light next month",
-        "light focus booked day",
-        "light press outside day",
-        "light focus outside day",
-        "dark focus booked day",
-        "dark rest",
         "dark next month",
         "dark press outside day",
         "dark focus outside day",
-        "dark hover range start",
-        "dark press range start",
-        "dark focus range start",
-        "dark hover range middle",
-        "dark press range middle",
-        "dark focus range middle",
-        "dark hover range end",
-        "dark press range end",
-        "dark focus range end"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 1867
-      },
-      "gap": "The pixels of the gaps above."
-    },
-    {
-      "part": "day",
-      "property": "shadow",
-      "examples": [
-        "Booked dates"
-      ],
-      "states": [
-        "light focus booked day",
         "dark focus booked day"
       ],
       "sample": {
-        "reference": "none",
-        "skinned": "0px 0px 0px 3px [227 227 227 / 49 49 49]"
+        "reference": 0,
+        "skinned": 311
       },
-      "gap": "shadcn/ui draws a booked day as a disabled button, which cannot take focus. Reka UI lets the keyboard reach an unavailable day, so a screen reader can announce it, and the skin keeps the ring that shows where the keyboard is."
+      "gap": "The pixels of the gaps above."
     },
     {
       "part": "root",
@@ -332,6 +297,42 @@
         "skinned": "none"
       },
       "gap": "A day of the next or previous month takes focus in shadcn/ui when it is clicked, and shows the ring. Reka UI gives such a day no tab index, so it can be clicked but not focused."
+    },
+    {
+      "part": "caption",
+      "property": "count",
+      "examples": [
+        "Range Calendar"
+      ],
+      "states": [
+        "light rest",
+        "light hover range start",
+        "light press range start",
+        "light focus range start",
+        "light hover range middle",
+        "light press range middle",
+        "light focus range middle",
+        "light hover range end",
+        "light press range end",
+        "light focus range end",
+        "light next month",
+        "dark rest",
+        "dark hover range start",
+        "dark press range start",
+        "dark focus range start",
+        "dark hover range middle",
+        "dark press range middle",
+        "dark focus range middle",
+        "dark hover range end",
+        "dark press range end",
+        "dark focus range end",
+        "dark next month"
+      ],
+      "sample": {
+        "reference": 2,
+        "skinned": 1
+      },
+      "gap": "shadcn/ui writes a caption above each month. Nuxt UI writes one heading for all of them, such as \"June - July 2025\", and a skin cannot split it."
     },
     {
       "part": "weekday",

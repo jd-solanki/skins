@@ -1,11 +1,14 @@
 # Component pages
 
-confidence: provisional — the two-app comparison is decided; the list of examples is not.
+confidence: provisional — the comparison and the docs examples are decided; this project's own
+examples are not.
 
 ## Rules
 
 - Both apps carry the same component pages with the same examples, under the same names and
   in the same order. An example in only one app cannot be compared.
+- A page starts with the docs examples, in the order of the docs, and then shows this project's own.
+  The owner compares a page with the shadcn/ui docs side by side.
 - When a component or example has no counterpart in the other library, say so on the page.
   Leaving it out silently overstates parity.
 - An example uses the props a Nuxt UI user would reach for: shadcn/ui's `outline` button is
@@ -21,8 +24,10 @@ confidence: provisional — the two-app comparison is decided; the list of examp
 
 ## Fences
 
-- **The reference app's shadcn/ui components stay as the CLI generates them.** Editing one to
-  make parity easier changes what is being measured. `apps/shadcn`
+- **The reference app's shadcn/ui components and blocks stay as the CLI generates them, bugs
+  included.** Editing one to make parity easier changes what is being measured. `apps/shadcn`
+- **Right-to-left examples are left out.** shadcn/ui generates other components for them, so they
+  need a reference app of their own.
 
 ## Where it lives
 

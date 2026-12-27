@@ -86,5 +86,6 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": []
 }

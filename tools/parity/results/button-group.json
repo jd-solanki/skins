@@ -20,10 +20,10 @@
   },
   "modes": {
     "stock": {
-      "states": 78,
+      "states": 276,
       "matchingStates": 0,
-      "checks": 10790,
-      "matchingChecks": 6560,
+      "checks": 48140,
+      "matchingChecks": 28997,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -57,10 +57,10 @@
       ]
     },
     "config": {
-      "states": 78,
+      "states": 276,
       "matchingStates": 0,
-      "checks": 10862,
-      "matchingChecks": 8915,
+      "checks": 48644,
+      "matchingChecks": 41069,
       "examplesAtParity": [],
       "differingProperties": [
         "background",
@@ -70,6 +70,7 @@
         "border-top",
         "color",
         "contentX",
+        "count",
         "fontFamily",
         "height",
         "opacity",
@@ -89,12 +90,11 @@
       ]
     },
     "skin": {
-      "states": 78,
-      "matchingStates": 70,
-      "checks": 10862,
-      "matchingChecks": 10786,
+      "states": 276,
+      "matchingStates": 264,
+      "checks": 48644,
+      "matchingChecks": 48558,
       "examplesAtParity": [
-        "Demo",
         "Orientation",
         "Size",
         "Separator",
@@ -106,9 +106,9 @@
       ],
       "differingProperties": [
         "contentX",
+        "count",
         "opacity",
         "pixels",
-        "textWidth",
         "textX",
         "textY",
         "x",
@@ -117,86 +117,83 @@
     }
   },
   "beyondAppConfig": [],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "popup",
-      "property": "x",
+      "property": "count",
       "examples": [
-        "Nested"
+        "Dropdown Menu",
+        "Demo"
       ],
       "states": [
-        "light tooltip",
-        "dark tooltip"
+        "light press button 1",
+        "light press button 4",
+        "dark press button 4",
+        "dark press button 1"
       ],
       "sample": {
-        "reference": 229,
-        "skinned": 225
+        "reference": 1,
+        "skinned": 0
       },
-      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
     },
     {
-      "part": "popup",
-      "property": "y",
+      "part": "menuItem",
+      "property": "count",
       "examples": [
-        "Nested"
+        "Dropdown Menu",
+        "Demo"
       ],
       "states": [
-        "light tooltip",
-        "dark tooltip"
+        "light press button 1",
+        "light press button 4",
+        "dark press button 4",
+        "dark press button 1"
       ],
       "sample": {
-        "reference": 10,
-        "skinned": 16
+        "reference": 7,
+        "skinned": 0
       },
-      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
     },
     {
-      "part": "popup",
-      "property": "textX",
+      "part": "menuIcon",
+      "property": "count",
       "examples": [
-        "Nested"
+        "Dropdown Menu",
+        "Demo"
       ],
       "states": [
-        "light tooltip",
-        "dark tooltip"
+        "light press button 1",
+        "light press button 4",
+        "dark press button 4",
+        "dark press button 1"
       ],
       "sample": {
-        "reference": 241,
-        "skinned": 237
+        "reference": 7,
+        "skinned": 0
       },
-      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
-    },
-    {
-      "part": "popup",
-      "property": "textY",
-      "examples": [
-        "Nested"
-      ],
-      "states": [
-        "light tooltip",
-        "dark tooltip"
-      ],
-      "sample": {
-        "reference": 16,
-        "skinned": 22
-      },
-      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
     },
     {
       "part": "screenshot",
       "property": "pixels",
       "examples": [
-        "Nested"
+        "Dropdown Menu",
+        "Demo"
       ],
       "states": [
-        "light tooltip",
-        "dark tooltip"
+        "light press button 1",
+        "light press button 4",
+        "dark press button 4",
+        "dark press button 1"
       ],
       "sample": {
         "reference": 0,
-        "skinned": 1772
+        "skinned": 7711
       },
-      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+      "gap": "shadcn/ui opens a menu as soon as the mouse button goes down, Nuxt UI once it is released. The scripts of Base UI and Reka UI decide this."
     },
     {
       "part": "popup",
@@ -304,22 +301,6 @@
       "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
     },
     {
-      "part": "popup",
-      "property": "textWidth",
-      "examples": [
-        "Popover"
-      ],
-      "states": [
-        "light open popover",
-        "dark open popover"
-      ],
-      "sample": {
-        "reference": 226.72,
-        "skinned": 225.72
-      },
-      "gap": "shadcn/ui's hidden label sits 1px left of the visible text. The Nuxt UI example names the textarea with `aria-label`, because a FormField keeps a gap below a label nobody sees."
-    },
-    {
       "part": "title",
       "property": "x",
       "examples": [
@@ -414,6 +395,86 @@
         "skinned": 24
       },
       "gap": "Without room to align with the end of its trigger, Base UI's script aligns a popup with the start instead. Reka UI's script keeps the end and moves the popup into the window. In the middle of a page both sit in the same place."
+    },
+    {
+      "part": "popup",
+      "property": "x",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 229,
+        "skinned": 225
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "y",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 10,
+        "skinned": 16
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "textX",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 241,
+        "skinned": 237
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "popup",
+      "property": "textY",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 16,
+        "skinned": 22
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Nested"
+      ],
+      "states": [
+        "light tooltip",
+        "dark tooltip"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 1772
+      },
+      "gap": "The docs open the tooltip from the whole addon. Nuxt UI's Input renders that box itself, so the app can only put a Tooltip on the icon inside it, and the tooltip sits closer to that icon."
     },
     {
       "part": "icon",

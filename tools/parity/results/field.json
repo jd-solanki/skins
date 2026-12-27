@@ -133,6 +133,7 @@
   "beyondAppConfig": [
     "Nuxt UI has no component for shadcn/ui's FieldSet, FieldLegend, FieldGroup and FieldSeparator. The skinned app writes them as plain elements with layout and text classes, around Nuxt UI's fields."
   ],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "menu",
@@ -395,86 +396,6 @@
       "gap": "Nuxt UI's FormField is vertical or horizontal. It has no orientation that switches with the width of its container, as shadcn/ui's Field has."
     },
     {
-      "part": "label",
-      "property": "opacity",
-      "examples": [
-        "Field Group"
-      ],
-      "states": [
-        "light rest",
-        "light hover control 0",
-        "light press control 0",
-        "light hover control 1",
-        "light press control 1",
-        "light focus control 1",
-        "light hover control 2",
-        "light press control 2",
-        "light focus control 2",
-        "dark rest",
-        "dark hover control 0",
-        "dark press control 0",
-        "dark hover control 1",
-        "dark press control 1",
-        "dark focus control 1",
-        "dark hover control 2",
-        "dark press control 2",
-        "dark focus control 2"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0.5
-      },
-      "gap": "shadcn/ui fades the label of a disabled checkbox only when the app also marks the field as disabled, which the docs leave out here. Nuxt UI knows it from the checkbox, so its label always fades."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Field Group"
-      ],
-      "states": [
-        "light rest",
-        "light hover control 0",
-        "light press control 0",
-        "light hover control 1",
-        "light press control 1",
-        "light focus control 1",
-        "light hover control 2",
-        "light press control 2",
-        "light focus control 2",
-        "dark rest",
-        "dark hover control 0",
-        "dark press control 0",
-        "dark hover control 1",
-        "dark press control 1",
-        "dark focus control 1",
-        "dark hover control 2",
-        "dark press control 2",
-        "dark focus control 2"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 360
-      },
-      "gap": "shadcn/ui fades the label of a disabled checkbox only when the app also marks the field as disabled, which the docs leave out here. Nuxt UI knows it from the checkbox, so its label always fades."
-    },
-    {
-      "part": "example",
-      "property": "state",
-      "examples": [
-        "Field Group"
-      ],
-      "states": [
-        "light focus control 0",
-        "dark focus control 0"
-      ],
-      "sample": {
-        "reference": "present",
-        "skinned": "missing"
-      },
-      "gap": "Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
-    },
-    {
       "part": "root",
       "property": "height",
       "examples": [
@@ -631,6 +552,86 @@
         "skinned": 165
       },
       "gap": "On purpose: shadcn/ui's thumb has a focus ring in its classes, but Base UI focuses an input inside the thumb, so the ring never shows. The skin shows it, because without it keyboard users cannot see where they are."
+    },
+    {
+      "part": "label",
+      "property": "opacity",
+      "examples": [
+        "Field Group"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light hover control 1",
+        "light press control 1",
+        "light focus control 1",
+        "light hover control 2",
+        "light press control 2",
+        "light focus control 2",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark hover control 1",
+        "dark press control 1",
+        "dark focus control 1",
+        "dark hover control 2",
+        "dark press control 2",
+        "dark focus control 2"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0.5
+      },
+      "gap": "shadcn/ui fades the label of a disabled checkbox only when the app also marks the field as disabled, which the docs leave out here. Nuxt UI knows it from the checkbox, so its label always fades."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Field Group"
+      ],
+      "states": [
+        "light rest",
+        "light hover control 0",
+        "light press control 0",
+        "light hover control 1",
+        "light press control 1",
+        "light focus control 1",
+        "light hover control 2",
+        "light press control 2",
+        "light focus control 2",
+        "dark rest",
+        "dark hover control 0",
+        "dark press control 0",
+        "dark hover control 1",
+        "dark press control 1",
+        "dark focus control 1",
+        "dark hover control 2",
+        "dark press control 2",
+        "dark focus control 2"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 360
+      },
+      "gap": "shadcn/ui fades the label of a disabled checkbox only when the app also marks the field as disabled, which the docs leave out here. Nuxt UI knows it from the checkbox, so its label always fades."
+    },
+    {
+      "part": "example",
+      "property": "state",
+      "examples": [
+        "Field Group"
+      ],
+      "states": [
+        "light focus control 0",
+        "dark focus control 0"
+      ],
+      "sample": {
+        "reference": "present",
+        "skinned": "missing"
+      },
+      "gap": "Base UI renders a disabled checkbox as a span with tabindex=-1, which a script can focus. Reka UI renders a disabled button, which nothing can focus. Neither is in the tab order, so keyboard users never see the difference."
     }
   ]
 }

@@ -96,6 +96,7 @@
   "beyondAppConfig": [
     "The keyframes that fade the sheet in over a short distance. Nuxt UI only has keyframes that slide it in from off the screen."
   ],
+  "pixelsOnly": [],
   "remaining": [
     {
       "part": "footerButton",

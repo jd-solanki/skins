@@ -10,6 +10,8 @@ can carry it, are what the experiment is finding out.
   spec: they are the experiment's answer.
 - Keep shadcn/ui's class strings recognisable in the app config, so an upstream change can be
   carried over by comparing the two. Only the selectors that depend on Base UI's markup change.
+- Keep keyboard focus visible and Nuxt UI's features working, even where shadcn/ui does not, and
+  record the gap. shadcn/ui's slider shows no focus; the skin's does.
 - Fix parity in the skin, never in the skinned app's examples. A class added to an example
   hides a gap from the result.
 
@@ -27,6 +29,12 @@ can carry it, are what the experiment is finding out.
   that no skin class conflicts with stays: `ring-inset` turns a copied focus ring inside out, and
   `active:`, `disabled:` and `focus-visible:` colours survive a skin that only sets the resting one.
   `packages/skins/shadcn/app/ui/button.ts`
+- **A variant's class beats a slot's, and a compound variant's beats both.** An override written in
+  a slot silently loses to a default written in a variant, so put it where the default lives.
+- **A string where Nuxt UI has an object renders the class `[object Object]`.** The types accept it.
+  `packages/skins/test/shapes.test.ts`
+- **The skin does not set the browser's colour scheme.** Nuxt UI does and shadcn/ui leaves it to
+  the app, so a difference in native controls there is not the skin's to close.
 - **Never set a slot to a function in the skin.** It does replace the defaults, but Nuxt merges
   layers by calling it with the app's own value for that slot, so the app's customisation is lost.
 - **`secondary` is Nuxt UI's name for a brand colour, not shadcn/ui's grey.** Write

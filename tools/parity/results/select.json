@@ -109,7 +109,56 @@
   "beyondAppConfig": [
     "The scroll arrows of a long menu, drawn as pseudo-elements by the scroll-arrows utility, because Nuxt UI renders none. They show only in browsers with scroll-state container queries, and hovering them does not scroll."
   ],
+  "pixelsOnly": [],
   "remaining": [
+    {
+      "part": "check",
+      "property": "count",
+      "examples": [
+        "Demo",
+        "Invalid"
+      ],
+      "states": [
+        "light press trigger 0",
+        "light open",
+        "light open, last item hovered",
+        "dark press trigger 0",
+        "dark open",
+        "dark open, last item hovered"
+      ],
+      "sample": {
+        "reference": 1,
+        "skinned": 0
+      },
+      "gap": "With no value, shadcn/ui checks the item whose value is null and still shows its label in the placeholder colour. Nuxt UI shows a chosen null item as a value, in the full text colour, so the example leaves it unchosen and uses a placeholder."
+    },
+    {
+      "part": "screenshot",
+      "property": "pixels",
+      "examples": [
+        "Demo",
+        "Scrollable",
+        "Invalid",
+        "With Icon"
+      ],
+      "states": [
+        "light press trigger 0",
+        "light open",
+        "light open, last item hovered",
+        "light open, scrolled to the end",
+        "light reopened on the second item",
+        "dark press trigger 0",
+        "dark open",
+        "dark open, scrolled to the end",
+        "dark open, last item hovered",
+        "dark reopened on the second item"
+      ],
+      "sample": {
+        "reference": 0,
+        "skinned": 23
+      },
+      "gap": "The pixels of the gaps above."
+    },
     {
       "part": "content",
       "property": "height",
@@ -129,33 +178,6 @@
         "skinned": 746
       },
       "gap": "Base UI caps a menu over the trigger at the space below the trigger, which its script measures. Reka UI lets the menu run to the window's edge and gives CSS no such measurement in this position."
-    },
-    {
-      "part": "screenshot",
-      "property": "pixels",
-      "examples": [
-        "Scrollable",
-        "Invalid",
-        "Demo",
-        "With Icon"
-      ],
-      "states": [
-        "light press trigger 0",
-        "light open",
-        "light open, scrolled to the end",
-        "light open, last item hovered",
-        "light reopened on the second item",
-        "dark press trigger 0",
-        "dark open",
-        "dark open, last item hovered",
-        "dark reopened on the second item",
-        "dark open, scrolled to the end"
-      ],
-      "sample": {
-        "reference": 0,
-        "skinned": 6377
-      },
-      "gap": "The pixels of the gaps above."
     },
     {
       "part": "content",
@@ -252,27 +274,6 @@
         "skinned": -231
       },
       "gap": "Reka UI's script grows the menu to the full window height as it scrolls. Base UI's menu is already at its height cap, so it stays in place."
-    },
-    {
-      "part": "check",
-      "property": "count",
-      "examples": [
-        "Invalid",
-        "Demo"
-      ],
-      "states": [
-        "light press trigger 0",
-        "light open",
-        "light open, last item hovered",
-        "dark press trigger 0",
-        "dark open",
-        "dark open, last item hovered"
-      ],
-      "sample": {
-        "reference": 1,
-        "skinned": 0
-      },
-      "gap": "With no value, shadcn/ui checks the item whose value is null and still shows its label in the placeholder colour. Nuxt UI shows a chosen null item as a value, in the full text colour, so the example leaves it unchosen and uses a placeholder."
     },
     {
       "part": "content",
