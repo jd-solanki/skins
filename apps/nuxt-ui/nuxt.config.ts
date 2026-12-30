@@ -17,6 +17,8 @@ export default defineNuxtConfig({
   css: ["~/assets/css/main.css"],
   // Icons inside a closed menu would otherwise load only once it opens.
   icon: { clientBundle: { scan: true } },
+  // The build writes the config `wrangler deploy` reads, on top of `wrangler.jsonc`.
+  nitro: { preset: "cloudflare_module", cloudflare: { deployConfig: true } },
   // Found up front, so the first visit to a page that needs one does not reload it.
   vite: {
     optimizeDeps: {

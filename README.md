@@ -68,6 +68,12 @@ listed in [`template-list.ts`](./tools/nuxt-ui-sync/src/template-list.ts).
 
 - `vp run ready` checks, tests and builds everything.
 
+## Deploy
+
+Cloudflare Workers Builds builds and deploys the skinned app on every push to `main`. The Worker's
+config is [`wrangler.jsonc`](./apps/nuxt-ui/wrangler.jsonc). By hand, in `apps/nuxt-ui`:
+`pnpm run build && pnpm run deploy`.
+
 ## More
 
 - Contributing and project status: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
