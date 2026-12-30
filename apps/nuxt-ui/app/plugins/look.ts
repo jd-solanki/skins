@@ -4,7 +4,7 @@ import { defu } from "defu";
 export default defineNuxtPlugin(() => {
   const appConfig = useAppConfig();
   const { ui: stockUi, toaster: stockToaster } = appConfig;
-  const { look, theme } = useLook();
+  const look = useLook();
 
   watch(
     look,
@@ -19,5 +19,5 @@ export default defineNuxtPlugin(() => {
     },
     { immediate: true, flush: "sync" },
   );
-  useHead({ htmlAttrs: { "data-skin": theme } });
+  useHead({ htmlAttrs: { "data-skin": look } });
 });

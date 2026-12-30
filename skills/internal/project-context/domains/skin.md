@@ -6,17 +6,20 @@ can carry it, are what the experiment is finding out.
 ## Rules
 
 - Close a visual difference through `defineAppConfig.ui` first, then through theme CSS. Record
-  every component rule the theme CSS had to take on, and every gap, in the component's parity
-  spec: they are the experiment's answer.
+  every component rule the theme CSS had to take on, and every gap, in
+  `docs/how-easy.md`: they are the experiment's answer.
 - Keep shadcn/ui's class strings recognisable in the app config, so an upstream change can be
   carried over by comparing the two. Only the selectors that depend on Base UI's markup change.
 - Keep keyboard focus visible and Nuxt UI's features working, even where shadcn/ui does not, and
   record the gap. shadcn/ui's slider shows no focus; the skin's does.
-- Fix parity in the skin, never in the skinned app's examples. A class added to an example
-  hides a gap from the result.
+- Close a visual difference in the skin, never in the skinned app's demos. A class added to a demo
+  hides the gap.
 
 ## Reasons
 
+- The shadcn skin copies what shadcn/create generates with Base UI and its default style, Rhea,
+  because that is the look the owner wants. The shadcn CLI's own default is a different style, so
+  classes or tokens taken from it move the target.
 - The skin is a package of its own, apart from the app that shows it, so any Nuxt UI app can
   wear it.
 - An app that wears one skin extends it as a Nuxt layer. The skinned app shows several, so it reads
@@ -49,4 +52,4 @@ can carry it, are what the experiment is finding out.
 
 ## Where it lives
 
-`packages/skins`, `tools/parity`
+`packages/skins`

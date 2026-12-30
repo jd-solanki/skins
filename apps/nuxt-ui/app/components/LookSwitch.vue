@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { look } = useLook();
+const look = useLook();
 const items = looks.map(({ value, label }) => ({ value, label }));
 </script>
 

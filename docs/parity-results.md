@@ -1,6 +1,6 @@
 # Parity results
 
-Written by the parity tool from `tools/parity/results`. Run `vp run parity` to measure again. What the numbers mean for the experiment is in [`how-easy.md`](./how-easy.md).
+A record of one measurement against the real shadcn/ui. This repository does not hold the tool that made it. What the numbers mean for the experiment is in [`how-easy.md`](./how-easy.md).
 
 - **Check**: one look of one element in one state, such as its background while hovered in dark mode.
 - **State**: one example in one interaction state and colour mode. It matches when every check and every pixel does.

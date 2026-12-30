@@ -5,7 +5,6 @@
   "type": "module",
   "scripts": {
     "dev": "vp run -r --parallel dev",
-    "parity": "vp run @skins/parity#parity",
     "sync-nuxt-ui": "vp run @skins/nuxt-ui-sync#sync",
     "ready": "vp check && vp run -r test && vp run -r build",
     "prepare": "vp config"

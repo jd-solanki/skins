@@ -6,16 +6,13 @@ export default defineConfig({
   },
   fmt: {
     // The skills CLI hashes every installed skill, so formatting one marks it as edited.
-    // The shadcn CLI owns the reference app's components and blocks, the parity tool its results and
-    // report, and `vp run sync-nuxt-ui` what it copies from Nuxt UI.
+    // `vp run sync-nuxt-ui` owns what it copies from Nuxt UI.
+    // The parity results are a record, kept as they were measured.
     ignorePatterns: [
       "skills/**",
       ".agents/**",
       ".claude/**",
       "skills-lock.json",
-      "apps/shadcn/src/components/ui/**",
-      "apps/shadcn/src/blocks/**",
-      "tools/parity/results/**",
       "docs/parity-results.md",
       "apps/nuxt-ui/app/docs/**",
       "apps/nuxt-ui/app/templates/**",
@@ -29,8 +26,6 @@ export default defineConfig({
     ignorePatterns: [
       ".agents/**",
       ".claude/**",
-      "apps/shadcn/src/components/ui/**",
-      "apps/shadcn/src/blocks/**",
       "apps/nuxt-ui/app/docs/**",
       "apps/nuxt-ui/app/templates/**",
       "apps/nuxt-ui/app/layouts/*/**",

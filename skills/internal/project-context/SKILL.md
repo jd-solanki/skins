@@ -57,4 +57,3 @@ governs.
 | `glossary.md` | always |
 | `domains/skin.md` | writing or changing a skin, closing a visual difference, or recording a gap |
 | `domains/component-pages.md` | changing what the skinned app shows a visitor: component pages, demos, blocks or navigation, or updating Nuxt UI |
-| `domains/parity-pages.md` | adding or changing a parity page or an example in either app, or touching the shadcn/ui components |

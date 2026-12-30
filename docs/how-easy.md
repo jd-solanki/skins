@@ -13,9 +13,10 @@ flowchart LR
 
 ## What was measured
 
-Both apps show the same 55 parity pages, with 355 examples from the shadcn/ui docs plus our own,
-and the same 27 blocks. A tool opens every example in both, hovers, presses and focuses it, in light
-and dark mode, and compares the resolved styles and the pixels.
+Two apps, one with the real shadcn/ui and one with Nuxt UI, showed the same 55 pages, with 355 examples
+from the shadcn/ui docs plus our own, and the same 27 blocks. A tool opened every example in both,
+hovered, pressed and focused it, in light and dark mode, and compared the resolved styles and the
+pixels. The numbers are a record: this repository holds neither the tool nor the shadcn/ui app.
 
 |                                          | Nuxt UI as shipped | App config only | Whole skin   |
 | ---------------------------------------- | ------------------ | --------------- | ------------ |
@@ -91,8 +92,8 @@ For an app that already uses Nuxt UI: yes, the look carries over. Before you do,
   that slot. Use the `ui` prop, the `class` prop or `UTheme` to add to them.
 - Some defaults change: a Select opens over its trigger, a Textarea grows with its text and ignores
   `rows`, and at most 3 toasts show.
-- shadcn/ui and Nuxt UI both change often. After an update of either, run `vp run parity`. The full run
-  takes about 90 minutes; one page takes about a minute.
+- shadcn/ui and Nuxt UI both change often. After an update of either, look at the
+  component pages in every look, in light and dark mode.
 
 ## Limits of these numbers
 

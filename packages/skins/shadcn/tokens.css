@@ -1,4 +1,4 @@
-/* shadcn/ui's own tokens, copied from what shadcn/create generates. The package test compares them to the reference app. */
+/* shadcn/ui's own tokens, copied from what shadcn/create generates. */
 :root:is(:not([data-skin]), [data-skin="shadcn"]),
 :root:is(:not([data-skin]), [data-skin="shadcn"]) .light {
   --background: oklch(1 0 0);
