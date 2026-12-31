@@ -169,8 +169,8 @@
       "sourceType": "github"
     },
     "setup-jd-solanki-skills": {
-      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
-      "computedHash": "95dbdac4722677dfd8c17ebcd0415bf30593cf982d223ae10a1b263877ca732d",
+      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
+      "computedHash": "35f2e37dd96b98cf9cd6bb8573c91c2cdde6ecf7d92a7705f7cf94aef029caae",
       "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
