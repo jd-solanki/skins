@@ -57,8 +57,8 @@
       "sourceType": "github"
     },
     "create-pr": {
-      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
-      "computedHash": "5dbc50139e35e320c17cb1c82225ad1e34e20b804b06f08e3a6538b4a5f31826",
+      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
+      "computedHash": "a48d27b817dfc1010b092268ab84cb03934d9faebbc5dbacb298f4c7425aaa1d",
       "skillPath": "skills/engineering/create-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -169,8 +169,8 @@
       "sourceType": "github"
     },
     "setup-jd-solanki-skills": {
-      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
-      "computedHash": "1dd1410aa7cbd8b8c811885afd3439b9448d078f59cee901db9114b875c8364d",
+      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
+      "computedHash": "95dbdac4722677dfd8c17ebcd0415bf30593cf982d223ae10a1b263877ca732d",
       "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -197,8 +197,8 @@
       "sourceType": "github"
     },
     "ui-prototype": {
-      "commit": "f7bfc490f5e39d76f3f36418f5e24b98d88124c1",
-      "computedHash": "560e0c6e057b3407bc52a759a396aaf7924d3f1591d5e947afbb7906b829a28a",
+      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
+      "computedHash": "00ee36f441fb8df4f552d86c2bf935d53471285742f90bd18ed8fbad66837b11",
       "skillPath": "skills/design/ui-prototype/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
